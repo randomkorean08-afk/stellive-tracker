@@ -3,11 +3,11 @@
   "model": "gemini-flash-latest",
   "promptVersion": 2,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-11-28T22:34:07Z",
+  "updatedAt": "2026-11-28T23:31:26Z",
   "usage": {
     "2026-11-28": {
-      "seconds": 1200,
-      "requests": 3
+      "seconds": 1500,
+      "requests": 4
     }
   },
   "videos": {
@@ -50,6 +50,28 @@
             "expression": 8.9,
             "breath": 8.4,
             "live": 4
+          },
+          "confidence": "high"
+        }
+      }
+    },
+    "Z5N_XqM9Nl8": {
+      "scoredAt": "2026-11-28T23:31:26Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 2,
+      "members": {
+        "neneko-mashiro": {
+          "items": {
+            "vocalization": 12.9,
+            "pitch": 8.8,
+            "rhythm": 8.9,
+            "range": 8.8,
+            "volume": 8.1,
+            "tone": 9.3,
+            "technique": 8.5,
+            "expression": 9,
+            "breath": 8.3,
+            "live": 4.1
           },
           "confidence": "high"
         }
