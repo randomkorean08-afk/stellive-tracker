@@ -3,14 +3,36 @@
   "model": "gemini-flash-latest",
   "promptVersion": 2,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-11-28T19:43:37Z",
+  "updatedAt": "2026-11-28T22:34:07Z",
   "usage": {
     "2026-11-28": {
-      "seconds": 900,
-      "requests": 2
+      "seconds": 1200,
+      "requests": 3
     }
   },
   "videos": {
+    "8lD-6Xyq4Lg": {
+      "scoredAt": "2026-11-28T22:34:07Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 2,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.9,
+            "pitch": 9.3,
+            "rhythm": 9.8,
+            "range": 9.4,
+            "volume": 9.2,
+            "tone": 9.4,
+            "technique": 9.3,
+            "expression": 9.4,
+            "breath": 9.5,
+            "live": 4.6
+          },
+          "confidence": "high"
+        }
+      }
+    },
     "QuPmTX-GcAU": {
       "scoredAt": "2026-11-28T19:43:37Z",
       "model": "gemini-flash-latest",
