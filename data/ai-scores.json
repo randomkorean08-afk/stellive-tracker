@@ -3,14 +3,36 @@
   "model": "gemini-flash-latest",
   "promptVersion": 2,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-11-28T14:36:03Z",
+  "updatedAt": "2026-11-28T19:43:37Z",
   "usage": {
     "2026-11-28": {
-      "seconds": 600,
-      "requests": 1
+      "seconds": 900,
+      "requests": 2
     }
   },
   "videos": {
+    "QuPmTX-GcAU": {
+      "scoredAt": "2026-11-28T19:43:37Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 2,
+      "members": {
+        "shizuki-toa": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 8.8,
+            "rhythm": 9.2,
+            "range": 8.7,
+            "volume": 8.8,
+            "tone": 9.1,
+            "technique": 8.7,
+            "expression": 8.9,
+            "breath": 8.4,
+            "live": 4
+          },
+          "confidence": "high"
+        }
+      }
+    },
     "rFOYNcD51S0": {
       "scoredAt": "2026-11-28T14:36:03Z",
       "model": "gemini-flash-latest",
