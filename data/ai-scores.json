@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 2,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-11-29T09:45:00Z",
+  "updatedAt": "2026-11-30T11:01:30Z",
   "usage": {
     "2026-11-28": {
       "seconds": 1500,
@@ -12,6 +12,10 @@
     "2026-11-29": {
       "seconds": 900,
       "requests": 2
+    },
+    "2026-11-30": {
+      "seconds": 300,
+      "requests": 1
     }
   },
   "videos": {
@@ -32,6 +36,28 @@
             "expression": 9.4,
             "breath": 9.5,
             "live": 4.6
+          },
+          "confidence": "high"
+        }
+      }
+    },
+    "FQbUxtR2kuM": {
+      "scoredAt": "2026-11-30T11:01:30Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 2,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.2,
+            "rhythm": 9,
+            "range": 8.7,
+            "volume": 9.3,
+            "tone": 9.2,
+            "technique": 8.8,
+            "expression": 9,
+            "breath": 8.9,
+            "live": 4.4
           },
           "confidence": "high"
         }
