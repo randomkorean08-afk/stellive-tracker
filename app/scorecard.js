@@ -83,7 +83,7 @@ function memberCard(c, openMember) {
       : `B. 곡 평균 ${fmt1(c.songAvg)} (${c.songAvgN}곡)`;
   return h(
     "article",
-    { class: "card member-card", style: `--accent: var(--c-${c.key})` },
+    { class: "card member-card", style: `--accent: var(--c-${c.key}); --accent-edge: var(--e-${c.key}); --grade-fg: var(--on-${c.key}, #090b16)` },
     h(
       "header",
       { class: "card-head" },

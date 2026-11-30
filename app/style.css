@@ -1,6 +1,9 @@
 ﻿/* ==========================================================================
    Member Personal Colors (15 members from data/channels-lock.json)
    Edit hex values here to customize per-member accent & neon glow colors.
+   --e-<key>: outer edge/glow/text-safe companion (defaults to --c-<key>;
+   bright silver/slate for black personal colors so rings & borders stay visible).
+   --on-<key>: foreground text on solid --c-<key> badges (.grade).
    Lines marked TODO verify are best-effort hue assignments.
    ========================================================================== */
 :root {
@@ -9,16 +12,37 @@
   --c-sakihane-fuya: #f472b6;  /* 사키하네 후야 (1기 Everys) */ /* TODO verify */
   --c-akane-lize: #ef4444;     /* 아카네 리제 (2기 Universe) - 크림슨 레드 */
   --c-shirayuki-hina: #fda4af; /* 시라유키 히나 (2기 Universe) */ /* TODO verify */
-  --c-neneko-mashiro: #6ee7b7; /* 네네코 마시로 (2기 Universe) */ /* TODO verify */
+  --c-neneko-mashiro: #2a2a30; /* 네네코 마시로 (2기 Universe) - 블랙 (사용자 지정) */
   --c-arahashi-tabi: #38bdf8;  /* 아라하시 타비 (2기 Universe) - 스카이 블루 */
   --c-tenko-shibuki: #a855f7;  /* 텐코 시부키 (3기 Cliché) - 바이올렛 퍼플 */
   --c-aokumo-rin: #3b82f6;     /* 아오쿠모 린 (3기 Cliché) - 아오 블루 */
   --c-hanako-nana: #ec4899;    /* 하나코 나나 (3기 Cliché) - 핑크 */
-  --c-yuzuha-riko: #facc15;    /* 유즈하 리코 (3기 Cliché) - 유자 옐로우 */
-  --c-tokino-meri: #c084fc;    /* 토키노 메리 (4기 ABYSS) */ /* TODO verify */
-  --c-shizuki-toa: #2dd4bf;    /* 시즈키 토아 (4기 ABYSS) */ /* TODO verify */
-  --c-hanayo-hiyori: #fb923c;  /* 하나요 히요리 (4기 ABYSS) */ /* TODO verify */
+  --c-yuzuha-riko: #22c55e;    /* 유즈하 리코 (3기 Cliché) - 그린 (사용자 지정) */
+  --c-tokino-meri: #facc15;    /* 토키노 메리 (4기 ABYSS) - 옐로우 (사용자 지정) */
+  --c-shizuki-toa: #111114;    /* 시즈키 토아 (4기 ABYSS) - 딥 블랙 (사용자 지정) */
+  --c-hanayo-hiyori: #ff2eb8;  /* 하나요 히요리 (4기 ABYSS) - 네온 마젠타 핑크 (사용자 지정) */
   --c-kogane-rang: #f59e0b;    /* 코가네 랑 (4기 ABYSS) */ /* TODO verify */
+
+  /* Companion edge / glow / readable-accent tokens */
+  --e-airi-kanna: var(--c-airi-kanna);
+  --e-ayatsuno-yuni: var(--c-ayatsuno-yuni);
+  --e-sakihane-fuya: var(--c-sakihane-fuya);
+  --e-akane-lize: var(--c-akane-lize);
+  --e-shirayuki-hina: var(--c-shirayuki-hina);
+  --e-neneko-mashiro: #cbd5e1; /* 밝은 실버 엣지 (블랙 아이덴티티 유지) */
+  --e-arahashi-tabi: var(--c-arahashi-tabi);
+  --e-tenko-shibuki: var(--c-tenko-shibuki);
+  --e-aokumo-rin: var(--c-aokumo-rin);
+  --e-hanako-nana: var(--c-hanako-nana);
+  --e-yuzuha-riko: var(--c-yuzuha-riko);
+  --e-tokino-meri: var(--c-tokino-meri);
+  --e-shizuki-toa: #94a3b8;    /* 차분한 슬레이트 실버 엣지 (마시로와 구분) */
+  --e-hanayo-hiyori: var(--c-hanayo-hiyori);
+  --e-kogane-rang: var(--c-kogane-rang);
+
+  /* Text color on solid member-color pills (.grade) */
+  --on-neneko-mashiro: #f8fafc;
+  --on-shizuki-toa: #f8fafc;
 }
 
 /* ==========================================================================
@@ -34,6 +58,7 @@
   --line: rgba(255, 255, 255, 0.08);
   --line-strong: rgba(255, 255, 255, 0.16);
   --accent: #a855f7;
+  --accent-edge: var(--accent);
   --accent-2: #38bdf8;
   --accent-fg: #ffffff;
   --warn: #fbbf24;
@@ -48,6 +73,7 @@
   --bar-a: #a855f7;
   --bar-b: #38bdf8;
   --radar: #a855f7;
+  --radar-edge: var(--radar);
   --glass-blur: blur(14px);
 }
 
@@ -313,7 +339,7 @@ button.small-btn {
   border-radius: 9999px;
 }
 button.small-btn:hover {
-  border-color: var(--accent);
+  border-color: var(--accent-edge);
   background: rgba(168, 85, 247, 0.15);
 }
 
@@ -335,7 +361,7 @@ textarea {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--accent-edge);
   outline-offset: 2px;
 }
 
@@ -510,14 +536,14 @@ table.diff td.num {
   flex-direction: column;
   margin-bottom: 0;
   cursor: pointer;
-  border-color: color-mix(in srgb, var(--accent) 26%, rgba(255, 255, 255, 0.08));
+  border-color: color-mix(in srgb, var(--accent-edge) 26%, rgba(255, 255, 255, 0.08));
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
 }
 .member-card:hover {
   transform: translateY(-2px);
-  border-color: color-mix(in srgb, var(--accent) 62%, rgba(255, 255, 255, 0.16));
+  border-color: color-mix(in srgb, var(--accent-edge) 62%, rgba(255, 255, 255, 0.16));
   background: color-mix(in srgb, var(--accent) 6%, var(--card));
-  box-shadow: 0 12px 32px rgba(3, 6, 18, 0.45), 0 0 22px color-mix(in srgb, var(--accent) 24%, transparent);
+  box-shadow: 0 12px 32px rgba(3, 6, 18, 0.45), 0 0 22px color-mix(in srgb, var(--accent-edge) 24%, transparent);
 }
 .member-card:active {
   transform: translateY(0);
@@ -540,7 +566,7 @@ table.diff td.num {
   border-radius: 16px;
 }
 .member-card-btn:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--accent-edge);
   outline-offset: 2px;
 }
 @supports selector(:has(*)) {
@@ -548,7 +574,7 @@ table.diff td.num {
     outline: none;
   }
   .member-card:has(.member-card-btn:focus-visible) {
-    outline: 2px solid var(--accent);
+    outline: 2px solid var(--accent-edge);
     outline-offset: 2px;
   }
 }
@@ -571,7 +597,7 @@ table.diff td.num {
   pointer-events: none;
   font-size: 12px;
   font-weight: 600;
-  color: color-mix(in srgb, var(--accent) 78%, #f8fafc);
+  color: color-mix(in srgb, var(--accent-edge) 78%, #f8fafc);
   transition: transform 0.2s ease, color 0.2s ease;
 }
 .member-card:hover .member-card-hint,
@@ -591,7 +617,7 @@ table.diff td.num {
   font-size: 20px;
   font-weight: 800;
   min-width: 2.3em;
-  color: var(--accent);
+  color: var(--accent-edge);
 }
 
 .name {
@@ -618,7 +644,8 @@ table.diff td.num {
   padding: 1px 9px;
   border-radius: 9999px;
   background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 82%, #fff), var(--accent));
-  color: #090b16;
+  border: 1px solid color-mix(in srgb, var(--accent-edge) 55%, transparent);
+  color: var(--grade-fg, #090b16);
   font-weight: 800;
   font-size: 12px;
 }
@@ -712,8 +739,8 @@ table.diff td.num {
 .svg-chart text { fill: var(--fg); font-size: 11px; }
 .svg-chart .muted-svg { fill: var(--muted); }
 .svg-chart .gridline { fill: none; stroke: rgba(255, 255, 255, 0.11); }
-.radar-area { fill: var(--radar); fill-opacity: .24; stroke: var(--radar); stroke-width: 2; }
-.radar-dot { fill: var(--radar); }
+.radar-area { fill: var(--radar); fill-opacity: .24; stroke: var(--radar-edge, var(--radar)); stroke-width: 2; }
+.radar-dot { fill: var(--radar-edge, var(--radar)); }
 .bar-a { fill: var(--bar-a); rx: 3; }
 .bar-b { fill: var(--bar-b); rx: 3; }
 .legend { font-size: 12px; color: var(--muted); margin: 8px 0 0; }
@@ -1088,16 +1115,16 @@ table.diff td.num {
 
 .member-profile-card:hover {
   transform: translateY(-1px);
-  border-color: color-mix(in srgb, var(--accent) 55%, rgba(255, 255, 255, 0.14));
+  border-color: color-mix(in srgb, var(--accent-edge) 55%, rgba(255, 255, 255, 0.14));
   background: color-mix(in srgb, var(--accent) 8%, rgba(20, 24, 42, 0.72));
 }
 
 .member-profile-card.on {
-  border-color: var(--accent);
+  border-color: var(--accent-edge);
   background: color-mix(in srgb, var(--accent) 14%, rgba(20, 24, 42, 0.78));
   box-shadow:
-    0 0 0 1px var(--accent),
-    0 0 24px color-mix(in srgb, var(--accent) 38%, transparent);
+    0 0 0 1px var(--accent-edge),
+    0 0 24px color-mix(in srgb, var(--accent-edge) 38%, transparent);
 }
 
 .member-avatar {
@@ -1112,7 +1139,9 @@ table.diff td.num {
   color: #fff;
   background: radial-gradient(circle at 30% 25%, color-mix(in srgb, var(--accent) 52%, #1e293b), rgba(15, 23, 42, 0.92));
   border: 2px solid var(--accent);
-  box-shadow: 0 0 12px color-mix(in srgb, var(--accent) 38%, transparent);
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--accent-edge) 72%, transparent),
+    0 0 12px color-mix(in srgb, var(--accent-edge) 38%, transparent);
 }
 
 .member-avatar.lg {
@@ -1153,7 +1182,7 @@ table.diff td.num {
   border-radius: 14px;
 }
 .member-btn:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--accent-edge);
   outline-offset: 2px;
 }
 @supports selector(:has(*)) {
@@ -1161,7 +1190,7 @@ table.diff td.num {
     outline: none;
   }
   .member-profile-card:has(.member-btn:focus-visible) {
-    outline: 2px solid var(--accent);
+    outline: 2px solid var(--accent-edge);
     outline-offset: 2px;
   }
 }
@@ -1170,7 +1199,7 @@ table.diff td.num {
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.03em;
-  color: color-mix(in srgb, var(--accent) 70%, #e2e8f0);
+  color: color-mix(in srgb, var(--accent-edge) 70%, #e2e8f0);
 }
 
 .member-counts {
@@ -1178,13 +1207,13 @@ table.diff td.num {
 }
 
 .member-summary {
-  border-color: color-mix(in srgb, var(--accent) 65%, rgba(255, 255, 255, 0.14));
+  border-color: color-mix(in srgb, var(--accent-edge) 65%, rgba(255, 255, 255, 0.14));
   background:
     radial-gradient(ellipse 60% 80% at 8% 0%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 65%),
     var(--card);
   box-shadow:
     0 12px 32px rgba(3, 6, 18, 0.38),
-    0 0 28px color-mix(in srgb, var(--accent) 24%, transparent);
+    0 0 28px color-mix(in srgb, var(--accent-edge) 24%, transparent);
 }
 
 .member-summary-head {
@@ -1205,7 +1234,7 @@ table.diff td.num {
 }
 
 .accent-tag {
-  border-color: color-mix(in srgb, var(--accent) 65%, transparent);
+  border-color: color-mix(in srgb, var(--accent-edge) 65%, transparent);
   background: color-mix(in srgb, var(--accent) 18%, transparent);
   color: #fff;
 }
@@ -1250,7 +1279,7 @@ table.diff thead th { background: rgba(255, 255, 255, 0.04); }
 /* Legacy utility classes retained for admin/compatibility */
 .vlist { display: flex; flex-direction: column; gap: 8px; }
 .vrow { display: flex; gap: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px; cursor: pointer; }
-.vrow:hover { border-color: var(--accent); }
+.vrow:hover { border-color: var(--accent-edge); }
 .vrow.faded { opacity: .55; }
 .thumb { width: 120px; height: 68px; object-fit: cover; border-radius: 6px; background: var(--line); flex: none; }
 .thumb.big { width: 240px; height: 135px; max-width: 100%; }

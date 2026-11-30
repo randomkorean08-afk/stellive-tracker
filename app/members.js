@@ -61,7 +61,7 @@ export function renderMembers(root) {
         const initial = (m.displayName || "?").trim().charAt(0);
         return h("div", {
           class: `member-profile-card${isSelected ? " on" : ""}`,
-          style: `--accent: var(--c-${m.key})`,
+          style: `--accent: var(--c-${m.key}); --accent-edge: var(--e-${m.key})`,
         },
           h("span", { class: "member-avatar", "aria-hidden": "true" }, initial),
           h("div", { class: "member-profile-info" },
@@ -91,7 +91,7 @@ export function renderMembers(root) {
   const curName = memberName(current);
   const curInitial = curName.trim().charAt(0);
 
-  add(root, h("section", { class: "card member-summary", style: `--accent: var(--c-${current})` },
+  add(root, h("section", { class: "card member-summary", style: `--accent: var(--c-${current}); --accent-edge: var(--e-${current})` },
     h("div", { class: "member-summary-head" },
       h("span", { class: "member-avatar lg", "aria-hidden": "true" }, curInitial),
       h("div", { class: "member-summary-meta" },

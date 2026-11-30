@@ -11,7 +11,10 @@ function title(text) {
 
 /** 10-axis radar. Each axis = value / item max (0..1). */
 export function radarChart(card) {
-  const wrap = h("figure", { class: "chart" }, title(`${card.displayName} 루브릭 레이더`));
+  const wrap = h("figure", {
+    class: "chart",
+    style: card?.key ? `--radar: var(--c-${card.key}); --radar-edge: var(--e-${card.key})` : null,
+  }, title(`${card.displayName} 루브릭 레이더`));
   if (!card.rubricItems) {
     wrap.append(h("p", { class: "muted" }, "루브릭 10항목이 모두 입력되지 않아 표시할 수 없습니다."));
     return wrap;
