@@ -6,6 +6,7 @@ import {
   parseScoringResponse,
   blendRubric,
   pickScoreTargets,
+  serializeAiScoresDoc,
   estimateVideoRequestSeconds,
   canSpendBudget,
   recordUsage,
@@ -37,7 +38,7 @@ const sampleItems = (v = 8.0) => ({
 });
 
 test("buildScoringRequest: YouTube fileData, generationConfig, schema, long-video offsets, full anchors, and calibration", () => {
-  assert.equal(PROMPT_VERSION, 2);
+  assert.equal(PROMPT_VERSION, 3);
   const shortReq = buildScoringRequest({
     videoId: "R_B4tmy2DVA",
     title: "출항 Cover",
@@ -58,13 +59,20 @@ test("buildScoringRequest: YouTube fileData, generationConfig, schema, long-vide
   // notSinging:true must not force dummy member scores
   assert.deepEqual(shortReq.generationConfig.responseSchema.required, ["notSinging"]);
   assert.deepEqual(shortReq.generationConfig.responseSchema.properties.members.required, ["akane-lize"]);
-  assert.deepEqual(
-    shortReq.generationConfig.responseSchema.properties.members.properties["akane-lize"].properties.items.required,
-    RUBRIC_ITEMS.map((i) => i.key),
-  );
+  const lizeSchema = shortReq.generationConfig.responseSchema.properties.members.properties["akane-lize"];
+  assert.deepEqual(lizeSchema.properties.items.required, RUBRIC_ITEMS.map((i) => i.key));
+  assert.equal(lizeSchema.properties.rationale.type, "STRING");
+  assert.ok(lizeSchema.required.includes("rationale"));
 
-  // Prompt contains full anchor bands, observation points, common misjudgments, and all 15 calibration rows
+  // Prompt contains anti-anchoring instructions, full anchor bands, observation points, common misjudgments,
+  // and an anonymized, spread calibration table that excludes the scored member(s) and leaks no member names/keys.
   const promptText = shortReq.contents[0].parts[1].text;
+  assert.match(promptText, /Judge ONLY the performance/i);
+  assert.match(promptText, /Do NOT use prior knowledge/i);
+  assert.match(promptText, /different songs by the same singer are expected to get different scores/i);
+  assert.match(promptText, /full band range/i);
+  assert.match(promptText, /rationale/i);
+
   for (const it of RUBRIC_ITEMS) {
     const anchor = RUBRIC_ANCHORS[it.key];
     for (const band of anchor.bands) {
@@ -73,11 +81,20 @@ test("buildScoringRequest: YouTube fileData, generationConfig, schema, long-vide
     assert.ok(promptText.includes(anchor.commonMisjudgments), `missing misjudgment for ${it.key}`);
   }
   assert.ok(promptText.includes("스튜디오 보정 편향") && promptText.includes("믹싱 게인 편향"));
-  for (const memberKey of Object.keys(ratings.memberRubric)) {
-    assert.ok(promptText.includes(`- ${memberKey} (total `), `missing calibration row for ${memberKey}`);
+
+  const calStart = promptText.indexOf("Calibration scale reference");
+  const calEnd = promptText.indexOf("\nScore the listed singer");
+  assert.ok(calStart > 0 && calEnd > calStart, "calibration section present");
+  const calSection = promptText.slice(calStart, calEnd);
+  const calRows = calSection.split("\n").filter((l) => l.startsWith("- Reference "));
+  assert.equal(calRows.length, 5, "keeps ~5 spread calibration rows");
+  assert.ok(!calSection.includes("(total 95.8)"), "excluded scored member akane-lize (95.8) from calibration table");
+  for (const ch of channels.channels.filter((c) => c.type === "member")) {
+    assert.ok(!calSection.includes(ch.key), `calibration table must not contain member key ${ch.key}`);
+    assert.ok(!calSection.includes(ch.displayName), `calibration table must not contain member name ${ch.displayName}`);
   }
 
-  // Long video (> 720s) gets 0s-600s videoMetadata
+  // Long video (> 720s) gets 0s-600s videoMetadata, and duet excludes both scored members from calibration
   const longReq = buildScoringRequest({
     videoId: "LongVid1234",
     title: "긴 커버",
@@ -87,9 +104,19 @@ test("buildScoringRequest: YouTube fileData, generationConfig, schema, long-vide
     ],
     category: "collab_cover",
     durationSec: 900,
+    calibration: ratings.memberRubric,
   });
   assert.deepEqual(longReq.contents[0].parts[0].videoMetadata, { startOffset: "0s", endOffset: "600s" });
-  assert.match(longReq.contents[0].parts[1].text, /confidence.*low/i);
+  const longText = longReq.contents[0].parts[1].text;
+  assert.match(longText, /confidence.*low/i);
+  const duetCalStart = longText.indexOf("Calibration scale reference");
+  const duetCalEnd = longText.indexOf("\nThis is a multi-singer song");
+  const duetCalSection = longText.slice(duetCalStart, duetCalEnd);
+  assert.ok(!duetCalSection.includes("(total 95.8)") && !duetCalSection.includes("(total 91.5)"), "duet excludes both scored members");
+  for (const ch of channels.channels.filter((c) => c.type === "member")) {
+    assert.ok(!duetCalSection.includes(ch.key), `duet calibration table must not contain ${ch.key}`);
+    assert.ok(!duetCalSection.includes(ch.displayName), `duet calibration table must not contain ${ch.displayName}`);
+  }
 
   // live_special with unknown duration gets 0s-600s window
   const liveReq = buildScoringRequest({
@@ -144,6 +171,61 @@ test("parseScoringResponse: validates, clamps, rounds to 1 decimal, handles notS
   assert.equal(ok.scores["akane-lize"].items.tone, 10);
   assert.equal(ok.scores["akane-lize"].items.live, 5);
   assert.equal(ok.scores["akane-lize"].confidence, "high");
+  assert.equal(ok.scores["akane-lize"].rationale, undefined, "missing rationale tolerated");
+
+  // rationale handling: trims <= 200 chars, clamps > 200 chars, ignores blank/non-string
+  const withRationale = parseScoringResponse({
+    notSinging: false,
+    members: {
+      "akane-lize": {
+        items: sampleItems(8.5),
+        confidence: "medium",
+        rationale: "  후렴 고음 안정적이고 호흡 지지력이 좋음  ",
+      },
+    },
+  }, members);
+  assert.equal(withRationale.ok, true);
+  assert.equal(withRationale.scores["akane-lize"].rationale, "후렴 고음 안정적이고 호흡 지지력이 좋음");
+
+  const longRationale = parseScoringResponse({
+    notSinging: false,
+    members: {
+      "akane-lize": {
+        items: sampleItems(8.5),
+        confidence: "high",
+        rationale: "a".repeat(250),
+      },
+    },
+  }, members);
+  assert.equal(longRationale.ok, true);
+  assert.equal(longRationale.scores["akane-lize"].rationale.length, 200);
+
+  const blankRationale = parseScoringResponse({
+    notSinging: false,
+    members: {
+      "akane-lize": {
+        items: sampleItems(8.5),
+        confidence: "high",
+        rationale: "   ",
+      },
+    },
+  }, members);
+  assert.equal(blankRationale.ok, true);
+  assert.equal(blankRationale.scores["akane-lize"].rationale, undefined);
+
+  // serializeAiScoresDoc keeps rationale when present
+  const serialized = JSON.parse(serializeAiScoresDoc({
+    model: "gemini-flash-latest",
+    videos: {
+      R_B4tmy2DVA: {
+        scoredAt: "2026-11-30T00:00:00Z",
+        model: "gemini-flash-latest",
+        promptVersion: PROMPT_VERSION,
+        members: withRationale.scores,
+      },
+    },
+  }));
+  assert.equal(serialized.videos.R_B4tmy2DVA.members["akane-lize"].rationale, "후렴 고음 안정적이고 호흡 지지력이 좋음");
 
   // notSinging
   const ns = parseScoringResponse({ members: {}, notSinging: true }, members);
@@ -216,6 +298,7 @@ test("pickScoreTargets: eligibility, priority, scoreSince cutoff, and promptVers
       imp1aaaaaaa: mk("imp1aaaaaaa", "solo_cover", ["akane-lize"], "2026-11-29", "2026-11-28T01:00:00Z"),
       skip1aaaaaa: mk("skip1aaaaaa", "solo_cover", ["akane-lize"], "2026-11-29", "2026-11-28T01:00:00Z"),
       stale1aaaaa: mk("stale1aaaaa", "original", ["akane-lize"], "2026-11-28", "2026-11-28T01:00:00Z"), // old promptVersion -> re-picked
+      botV2aaaaaa: mk("botV2aaaaaa", "solo_cover", ["akane-lize"], "2026-11-28T12:00:00Z", "2026-11-28T01:00:00Z"), // v2 bot entry -> re-picked under v3
       soloNewaaaa: mk("soloNewaaaa", "solo_cover", ["akane-lize"], "2026-11-29", "2026-11-28T02:00:00Z"),
       streamNewaa: mk("streamNewaa", "stream_song", ["akane-lize"], "2026-11-30", "2026-11-28T03:00:00Z"), // newer date, lower priority than counted
       duetOldaaaa: mk("duetOldaaaa", "collab_cover", ["akane-lize", "shirayuki-hina"], "2026-11-27", "2026-11-28T02:00:00Z"),
@@ -229,6 +312,7 @@ test("pickScoreTargets: eligibility, priority, scoreSince cutoff, and promptVers
       imp1aaaaaaa: { scoredAt: "2026-11-28T02:00:00Z", model: "external-import", promptVersion: "import-v1", members: {} },
       skip1aaaaaa: { scoredAt: "2026-11-28T02:00:00Z", promptVersion: PROMPT_VERSION, skipped: "not_singing" },
       stale1aaaaa: { scoredAt: "2026-11-28T02:00:00Z", model: "m", promptVersion: 0, members: {} },
+      botV2aaaaaa: { scoredAt: "2026-11-28T02:00:00Z", model: "gemini-flash-latest", promptVersion: 2, members: { "akane-lize": { items: sampleItems(8) } } },
       staleSkipaa: { scoredAt: "2026-11-28T02:00:00Z", promptVersion: 1, skipped: "not_singing" },
     },
   };
@@ -240,8 +324,8 @@ test("pickScoreTargets: eligibility, priority, scoreSince cutoff, and promptVers
   const targets = pickScoreTargets(vDoc, ovDoc, channels, aiDoc);
   assert.deepEqual(
     targets.map((t) => t.videoId),
-    ["soloNewaaaa", "stale1aaaaa", "staleSkipaa", "duetOldaaaa", "streamNewaa"],
-    "counted newest-first, then stream_song; respects scoreSince, promptVersion (incl. skipped retry on bump), import-v1, group, excluded, review, deleted/private",
+    ["soloNewaaaa", "botV2aaaaaa", "stale1aaaaa", "staleSkipaa", "duetOldaaaa", "streamNewaa"],
+    "counted newest-first, then stream_song; respects scoreSince, promptVersion (incl. v2 bot & skipped retry on bump), import-v1, group, excluded, review, deleted/private",
   );
   assert.equal(targets.find((t) => t.videoId === "duetOldaaaa").members[1].displayName, "시라유키 히나");
   assert.equal(pickScoreTargets(vDoc, ovDoc, channels, aiDoc, { limit: 2 }).length, 2);

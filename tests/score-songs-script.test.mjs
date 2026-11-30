@@ -386,3 +386,82 @@ test("scoreSongs: unparseable failure after older promptVersion restarts failCou
   assert.equal(res.doc.videos[id].promptVersion, PROMPT_VERSION);
   assert.equal(res.doc.videos[id].skipped, undefined);
 });
+
+test("scoreSongs: re-scores v2 bot entry under PROMPT_VERSION 3 (storing rationale), while preserving import-v1 entries", async () => {
+  const botId = "botV2Re1234";
+  const impId = "impV1Keep12";
+  const videos = {
+    videos: {
+      [botId]: mkVideo(botId, "2026-11-30"),
+      [impId]: mkVideo(impId, "2026-11-29"),
+    },
+  };
+  const oldItems = { vocalization: 14.3, pitch: 9.5, rhythm: 9.5, range: 9.7, volume: 9.3, tone: 9.9, technique: 9.8, expression: 9.9, breath: 9.1, live: 4.8 };
+  const newItems = { vocalization: 13.0, pitch: 8.6, rhythm: 8.8, range: 8.5, volume: 8.7, tone: 9.0, technique: 8.4, expression: 8.9, breath: 8.2, live: 4.2 };
+  const aiScores = {
+    schemaVersion: 1,
+    scoreSince: "2026-11-28T00:00:00Z",
+    usage: {},
+    videos: {
+      [botId]: {
+        scoredAt: "2026-11-29T08:00:00Z",
+        model: "gemini-flash-latest",
+        promptVersion: 2,
+        members: { "akane-lize": { items: oldItems, confidence: "high" } },
+      },
+      [impId]: {
+        scoredAt: "2026-11-28T02:00:00Z",
+        model: "external-import",
+        promptVersion: "import-v1",
+        members: { "akane-lize": { items: oldItems, confidence: "high", promptVersion: "import-v1" } },
+      },
+    },
+  };
+
+  let fetchCalls = 0;
+  const res = await scoreSongs({
+    videos,
+    lock,
+    aiScores,
+    apiKey: "TEST_KEY",
+    delayMs: 0,
+    now: "2026-11-30T12:00:00Z",
+    sleepImpl: async () => {},
+    log: () => {},
+    warn: () => {},
+    fetchImpl: async () => {
+      fetchCalls++;
+      return {
+        status: 200,
+        json: async () => ({
+          candidates: [{
+            content: {
+              parts: [{
+                text: JSON.stringify({
+                  notSinging: false,
+                  members: {
+                    "akane-lize": {
+                      items: newItems,
+                      confidence: "medium",
+                      rationale: "후렴 고음에서 호흡이 약간 얕고 믹싱 리버브가 강함",
+                    },
+                  },
+                }),
+              }],
+            },
+          }],
+        }),
+      };
+    },
+  });
+
+  assert.equal(fetchCalls, 1, "only v2 bot entry re-scored; import-v1 skipped");
+  assert.equal(res.scored, 1);
+  assert.equal(res.doc.videos[botId].promptVersion, 3);
+  assert.deepEqual(res.doc.videos[botId].members["akane-lize"].items, newItems);
+  assert.equal(res.doc.videos[botId].members["akane-lize"].confidence, "medium");
+  assert.equal(res.doc.videos[botId].members["akane-lize"].rationale, "후렴 고음에서 호흡이 약간 얕고 믹싱 리버브가 강함");
+  assert.ok(res.text.includes("후렴 고음에서 호흡이 약간 얕고 믹싱 리버브가 강함"), "rationale serialized into JSON output");
+  assert.equal(res.doc.videos[impId].promptVersion, "import-v1");
+  assert.deepEqual(res.doc.videos[impId].members["akane-lize"].items, oldItems);
+});
