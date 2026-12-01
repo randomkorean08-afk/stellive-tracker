@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "model": "gemini-flash-latest",
-  "promptVersion": 2,
+  "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-11-30T11:01:30Z",
+  "updatedAt": "2026-12-01T08:26:34Z",
   "usage": {
     "2026-11-28": {
       "seconds": 1500,
@@ -14,6 +14,10 @@
       "requests": 2
     },
     "2026-11-30": {
+      "seconds": 300,
+      "requests": 1
+    },
+    "2026-12-01": {
       "seconds": 300,
       "requests": 1
     }
@@ -42,24 +46,25 @@
       }
     },
     "FQbUxtR2kuM": {
-      "scoredAt": "2026-11-30T11:01:30Z",
+      "scoredAt": "2026-12-01T08:26:34Z",
       "model": "gemini-flash-latest",
-      "promptVersion": 2,
+      "promptVersion": 3,
       "members": {
         "yuzuha-riko": {
           "items": {
-            "vocalization": 13.6,
-            "pitch": 9.2,
-            "rhythm": 9,
-            "range": 8.7,
-            "volume": 9.3,
+            "vocalization": 13.2,
+            "pitch": 9.1,
+            "rhythm": 9.1,
+            "range": 9,
+            "volume": 8.9,
             "tone": 9.2,
-            "technique": 8.8,
-            "expression": 9,
+            "technique": 8.9,
+            "expression": 9.2,
             "breath": 8.9,
-            "live": 4.4
+            "live": 4.1
           },
-          "confidence": "high"
+          "confidence": "high",
+          "rationale": "격렬한 록 사운드 위에서도 단단한 고음 믹스보이스와 절박한 감정선을 잘 살려냈으며, 빠른 템포의 딕션과 프레이징이 정교함."
         }
       }
     },
