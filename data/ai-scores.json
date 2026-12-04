@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-04T11:54:11Z",
+  "updatedAt": "2026-12-04T21:44:22Z",
   "usage": {
     "2026-11-28": {
       "seconds": 1500,
@@ -22,8 +22,8 @@
       "requests": 1
     },
     "2026-12-04": {
-      "seconds": 600,
-      "requests": 2
+      "seconds": 900,
+      "requests": 3
     }
   },
   "videos": {
@@ -96,24 +96,25 @@
       }
     },
     "QuPmTX-GcAU": {
-      "scoredAt": "2026-11-28T19:43:37Z",
+      "scoredAt": "2026-12-04T21:44:22Z",
       "model": "gemini-flash-latest",
-      "promptVersion": 2,
+      "promptVersion": 3,
       "members": {
         "shizuki-toa": {
           "items": {
-            "vocalization": 13.1,
-            "pitch": 8.8,
+            "vocalization": 13.3,
+            "pitch": 9.1,
             "rhythm": 9.2,
-            "range": 8.7,
-            "volume": 8.8,
-            "tone": 9.1,
-            "technique": 8.7,
-            "expression": 8.9,
-            "breath": 8.4,
-            "live": 4
+            "range": 8.8,
+            "volume": 8.7,
+            "tone": 9.3,
+            "technique": 9.1,
+            "expression": 9.3,
+            "breath": 9,
+            "live": 4.2
           },
-          "confidence": "high"
+          "confidence": "high",
+          "rationale": "곡의 통통 튀는 캐릭터성을 극대화한 독창적 음색과 정교한 리듬 딕션이 인상적이며, 낭독조와 멜로디 라인을 유연하게 오가는 뛰어난 표현력을 보여줌."
         }
       }
     },
