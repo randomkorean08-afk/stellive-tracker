@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-01T08:26:34Z",
+  "updatedAt": "2026-12-04T04:13:09Z",
   "usage": {
     "2026-11-28": {
       "seconds": 1500,
@@ -20,9 +20,36 @@
     "2026-12-01": {
       "seconds": 300,
       "requests": 1
+    },
+    "2026-12-04": {
+      "seconds": 300,
+      "requests": 1
     }
   },
   "videos": {
+    "2h-xow2kpDs": {
+      "scoredAt": "2026-12-04T04:13:09Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tokino-meri": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 9,
+            "volume": 8.3,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "Orangestar 특유의 숨 쉴 틈 없는 빠른 템포와 높은 음역대를 맑고 서정적인 미성, 부드러운 성구 전환 및 섬세한 강약 표현으로 완성도 높게 소화함."
+        }
+      }
+    },
     "8lD-6Xyq4Lg": {
       "scoredAt": "2026-11-28T22:34:07Z",
       "model": "gemini-flash-latest",
