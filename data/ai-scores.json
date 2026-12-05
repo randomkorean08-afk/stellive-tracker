@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-05T10:47:19Z",
+  "updatedAt": "2026-12-05T12:49:14Z",
   "usage": {
     "2026-11-29": {
       "seconds": 900,
@@ -22,8 +22,8 @@
       "requests": 4
     },
     "2026-12-05": {
-      "seconds": 8700,
-      "requests": 25
+      "seconds": 9300,
+      "requests": 27
     }
   },
   "videos": {
@@ -609,6 +609,29 @@
         }
       }
     },
+    "npwilOOckxY": {
+      "scoredAt": "2026-12-05T12:49:14Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 12.8,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 8.3,
+            "volume": 8.2,
+            "tone": 9.3,
+            "technique": 8.5,
+            "expression": 9.2,
+            "breath": 8.7,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 밝고 청량한 음색과 곡에 최적화된 귀여운 캐릭터 표현력이 돋보이며, 빠른 비트 위에서도 안정적인 피치와 리듬감을 선보임."
+        }
+      }
+    },
     "ouKcRBeyKbk": {
       "scoredAt": "2026-12-05T08:13:06Z",
       "model": "gemini-flash-latest",
@@ -629,6 +652,29 @@
           },
           "confidence": "high",
           "rationale": "원곡 특유의 사랑스럽고 나긋한 위스퍼 톤을 매력적으로 구사하며, 통통 튀는 당김음 리듬과 섬세한 감정선 표현 및 음정 제어가 돋보이는 완성도 높은 커버를 들려줌."
+        }
+      }
+    },
+    "qv_VVUJOt0M": {
+      "scoredAt": "2026-12-05T12:49:14Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9.2,
+            "rhythm": 9.2,
+            "range": 8.6,
+            "volume": 8.5,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.3,
+            "breath": 8.9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "오렌지캬라멜 특유의 발랄하고 톡톡 튀는 곡 콘셉트를 완벽히 살린 사랑스러운 톤과 정교한 리듬감, 안정적인 스튜디오 피치와 위트 있는 표정 처리가 돋보입니다."
         }
       }
     },
