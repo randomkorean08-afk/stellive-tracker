@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-05T15:37:50Z",
+  "updatedAt": "2026-12-05T17:40:12Z",
   "usage": {
     "2026-11-29": {
       "seconds": 900,
@@ -22,8 +22,8 @@
       "requests": 4
     },
     "2026-12-05": {
-      "seconds": 9600,
-      "requests": 28
+      "seconds": 9900,
+      "requests": 29
     }
   },
   "videos": {
@@ -468,6 +468,45 @@
           },
           "confidence": "high",
           "rationale": "특유의 나른하고 귀여운 음색과 위스퍼 톤을 곡의 라틴 리듬에 매력적으로 녹여냄. 성량과 음역 전개는 곡 특성상 한정적이나 리듬감과 분위기 연출이 뛰어남."
+        }
+      }
+    },
+    "Zetk77I6_s8": {
+      "scoredAt": "2026-12-05T17:40:12Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 12.6,
+            "pitch": 8.7,
+            "rhythm": 9,
+            "range": 8.2,
+            "volume": 8.2,
+            "tone": 9.2,
+            "technique": 8.5,
+            "expression": 9.1,
+            "breath": 8.5,
+            "live": 4
+          },
+          "confidence": "high",
+          "rationale": "통통 튀는 밝고 개성적인 음색으로 빠른 딕션의 랩 파트를 경쾌하게 소화하며, 상대 파트와의 음색 대비와 발랄한 캐릭터 연기가 곡의 위트 있는 매력을 극대화함."
+        },
+        "sakihane-fuya": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 8.8,
+            "rhythm": 9.1,
+            "range": 8.3,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 성숙하고 나른한 중저음 톤으로 힙합 트랙의 그루브를 편안하게 타며, 랩과 보컬 사이의 자연스러운 성구 전환과 여유로운 리듬 포켓이 곡의 칠(chill)한 분위기를 잘 살림."
         }
       }
     },

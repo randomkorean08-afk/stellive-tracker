@@ -1,8 +1,413 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T16:40:15Z",
+  "updatedAt": "2026-12-05T17:39:18Z",
   "_note": "기준선 PDF(2026-11-17) 시드 27개. 제목의 조회수 표기는 제거함. status=unverified: 첫 수집 실행 때 oEmbed로 실존·업로드 채널을 검증해야 함(PDF 추출 ID는 l/1/0/O 혼동 위험).",
   "videos": {
+    "LzFgr42IXMo": {
+      "videoId": "LzFgr42IXMo",
+      "title": "🎵 【주름맞추기 - Vaundy】Live cover 토키노 메리",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T13:50:48+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "F-Po5OsPEbA": {
+      "videoId": "F-Po5OsPEbA",
+      "title": "Confetti - Tori Kelly | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T12:24:28+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "U-x8G6HFg8o": {
+      "videoId": "U-x8G6HFg8o",
+      "title": "여우비 - 이선희 | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T12:16:54+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "BKdSFuJWM1c": {
+      "videoId": "BKdSFuJWM1c",
+      "title": "홍대 R&B - BIBI | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T12:16:17+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "Wmzz9HJPFRQ": {
+      "videoId": "Wmzz9HJPFRQ",
+      "title": "Make It To Christmas - Alessia Cara | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T12:14:38+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "YrTjzP8Bnuo": {
+      "videoId": "YrTjzP8Bnuo",
+      "title": "Propose - 内緒のピアス (9lana Cover Ver.) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T12:03:15+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "Y9sex4ogzds": {
+      "videoId": "Y9sex4ogzds",
+      "title": "No Make Up - Zion.T | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T12:02:24+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "EmFu6r42RQg": {
+      "videoId": "EmFu6r42RQg",
+      "title": "빌런 (Villain) - Stella Jang | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T12:01:50+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "uAa3UcHpq8Y": {
+      "videoId": "uAa3UcHpq8Y",
+      "title": "ヴィラン (Villain) - てにをは (Teniwoha) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T12:01:16+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "89U7L3vSGu8": {
+      "videoId": "89U7L3vSGu8",
+      "title": "Wherever you are - ONE OK ROCK | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T12:00:49+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "HDHqeK52h3U": {
+      "videoId": "HDHqeK52h3U",
+      "title": "이름에게 (Dear Name) - IU | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T12:00:09+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "0_phbZcl4uI": {
+      "videoId": "0_phbZcl4uI",
+      "title": "狂乱 Hey Kids!! - THE ORAL CIGARETTES | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T11:58:49+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "xZJGc4CcneQ": {
+      "videoId": "xZJGc4CcneQ",
+      "title": "Love poem - IU | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T11:58:26+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "g1WF-gkJvds": {
+      "videoId": "g1WF-gkJvds",
+      "title": "HER - Block B | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T11:56:08+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "9lcTmapfkKU": {
+      "videoId": "9lcTmapfkKU",
+      "title": "LAST STARDUST - Aimer | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-05T10:37:33+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-05T17:39:18Z",
+      "lastSeenInFeedAt": "2026-12-05T17:39:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "Bduiyu5Hzqg": {
       "videoId": "Bduiyu5Hzqg",
       "title": "집중!!!찝쭝!!!지쭝!!!!집중!!찝쭝!!!!!!!!! - [스텔라 핫클립]",
@@ -5074,7 +5479,7 @@
       "firstSeenAt": "2026-11-21T00:24:54Z",
       "lastSeenInFeedAt": "2026-12-05T00:57:54Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 260040,
@@ -5251,7 +5656,7 @@
       "firstSeenAt": "2026-11-21T00:24:54Z",
       "lastSeenInFeedAt": "2026-12-05T00:57:54Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 391563,
@@ -10222,7 +10627,7 @@
       "firstSeenAt": "2026-11-21T00:24:54Z",
       "lastSeenInFeedAt": "2026-12-05T00:57:54Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 242826,
@@ -11722,7 +12127,7 @@
       "firstSeenAt": "2026-11-21T00:24:54Z",
       "lastSeenInFeedAt": "2026-11-22T00:05:08Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 498908,
@@ -16106,7 +16511,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 95267,
@@ -19971,7 +20376,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 305222,
@@ -21603,7 +22008,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 178441,
@@ -24175,7 +24580,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1231890,
@@ -26213,7 +26618,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 241393,
@@ -31451,7 +31856,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 460095,
@@ -36467,7 +36872,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 710009,
@@ -37617,7 +38022,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1452529,
@@ -40006,7 +40411,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 554561,
@@ -49655,7 +50060,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1000184,
@@ -52052,7 +52457,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1605634,
@@ -57611,7 +58016,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 397071,
@@ -57669,7 +58074,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1105999,
@@ -59295,7 +59700,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 257971,
@@ -65993,7 +66398,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1259955,
@@ -68460,7 +68865,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 645534,
@@ -79468,7 +79873,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 390423,
@@ -86672,7 +87077,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 2680669,
@@ -88807,7 +89212,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 684389,
@@ -92149,7 +92554,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1254332,
@@ -98173,7 +98578,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1948836,
@@ -102323,7 +102728,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1672594,
@@ -105782,7 +106187,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 2479292,
@@ -106414,7 +106819,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1523815,
@@ -108871,7 +109276,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1100576,
@@ -111767,7 +112172,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1929155,
@@ -115679,7 +116084,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 736742,
@@ -125745,7 +126150,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1729084,
@@ -127810,7 +128215,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 6380881,
@@ -149167,7 +149572,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 2043457,
@@ -156474,7 +156879,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 888308,
@@ -167462,7 +167867,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 4532564,
@@ -173213,7 +173618,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 2654595,
@@ -182481,7 +182886,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 5560837,
@@ -183057,7 +183462,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 2136017,
@@ -208243,7 +208648,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1288599,
@@ -210929,7 +211334,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 40865,
@@ -217525,7 +217930,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 788657,
@@ -222841,7 +223246,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1841135,
@@ -222955,7 +223360,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 2270132,
@@ -225452,7 +225857,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-04T05:51:58Z",
+      "statusCheckedAt": "2026-12-05T17:39:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 1737229,
