@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-05T18:40:35Z",
+  "updatedAt": "2026-12-05T22:38:17Z",
   "usage": {
     "2026-11-29": {
       "seconds": 900,
@@ -22,8 +22,8 @@
       "requests": 4
     },
     "2026-12-05": {
-      "seconds": 10200,
-      "requests": 30
+      "seconds": 11400,
+      "requests": 33
     }
   },
   "videos": {
@@ -371,6 +371,29 @@
           },
           "confidence": "high",
           "rationale": "곡의 통통 튀는 캐릭터성을 극대화한 독창적 음색과 정교한 리듬 딕션이 인상적이며, 낭독조와 멜로디 라인을 유연하게 오가는 뛰어난 표현력을 보여줌."
+        }
+      }
+    },
+    "Rkd03AguDJ4": {
+      "scoredAt": "2026-12-05T22:38:17Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.5,
+            "pitch": 9,
+            "rhythm": 9.2,
+            "range": 8.9,
+            "volume": 9,
+            "tone": 9.3,
+            "technique": 9,
+            "expression": 9.3,
+            "breath": 8.9,
+            "live": 4.6
+          },
+          "confidence": "high",
+          "rationale": "King Gnu 특유의 묵직한 록 그루브를 깃발 퍼포먼스와 함께 흔들림 없이 소화함. 단단한 중저음 발성과 에너지 넘치는 성량, 라이브 전달력이 매우 뛰어남."
         }
       }
     },
@@ -809,6 +832,29 @@
         }
       }
     },
+    "uBtFoUXR9Qc": {
+      "scoredAt": "2026-12-05T22:38:17Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "arahashi-tabi": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9.1,
+            "rhythm": 9,
+            "range": 8.7,
+            "volume": 8.5,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "요루시카 특유의 아련하고 청량한 감성을 맑은 음색과 유려한 가진성 전환으로 완성도 높게 풀어냄. 잔잔함 속 섬세한 강약 조절과 안정적인 리듬감이 돋보임."
+        }
+      }
+    },
     "vluNkVsFbUM": {
       "scoredAt": "2026-12-05T09:44:42Z",
       "promptVersion": 3,
@@ -857,6 +903,29 @@
           },
           "confidence": "high",
           "rationale": "Cruel Summer의 그루브와 폭발적인 브릿지 벨팅을 매력적인 음색과 탄탄한 성량으로 시원하게 소화함. 3D 무대 라이브 환경에서도 우수한 호흡과 리듬감을 유지함."
+        }
+      }
+    },
+    "zQp6ZZAT6ew": {
+      "scoredAt": "2026-12-05T22:38:17Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 12.6,
+            "pitch": 8.9,
+            "rhythm": 9.1,
+            "range": 8.3,
+            "volume": 8,
+            "tone": 9.3,
+            "technique": 8.5,
+            "expression": 9.1,
+            "breath": 8.6,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "덴파송 특유의 빠른 딕션과 통통 튀는 리듬감을 개성적인 미성으로 훌륭히 소화함. 발성은 가볍고 캐릭터 연기 위주이나 곡에 최적화된 귀여운 표현력과 정확한 박자감이 돋보임."
         }
       }
     }
