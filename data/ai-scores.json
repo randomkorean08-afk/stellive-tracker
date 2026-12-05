@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-05T08:13:06Z",
+  "updatedAt": "2026-12-05T09:44:42Z",
   "usage": {
     "2026-11-29": {
       "seconds": 900,
@@ -22,8 +22,8 @@
       "requests": 4
     },
     "2026-12-05": {
-      "seconds": 3000,
-      "requests": 9
+      "seconds": 7500,
+      "requests": 21
     }
   },
   "videos": {
@@ -119,6 +119,29 @@
         }
       }
     },
+    "JLM7z8afU4s": {
+      "scoredAt": "2026-12-05T09:44:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.1,
+            "rhythm": 9.3,
+            "range": 8.9,
+            "volume": 8.7,
+            "tone": 9.2,
+            "technique": 9,
+            "expression": 9.4,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 날카롭고 서늘한 음색으로 곡의 냉소적인 정서를 극대화함. 빠른 템포의 딕션 리듬과 성구 전환이 깔끔하며, 속삭임부터 강렬한 고음까지의 드라마틱한 표현력이 매우 탁월함."
+        }
+      }
+    },
     "LmOl01G4DR4": {
       "scoredAt": "2026-12-05T08:13:06Z",
       "model": "gemini-flash-latest",
@@ -155,6 +178,91 @@
           },
           "confidence": "high",
           "rationale": "맑고 청아한 음색으로 DAOKO 파트의 몽환적 감성을 섬세하게 살렸으며, 고음역에서도 부드러운 가성과 믹스 전환을 안정적으로 구현함."
+        }
+      }
+    },
+    "MZNKiadMo3U": {
+      "scoredAt": "2026-12-05T09:44:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shizuki-toa": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9,
+            "rhythm": 9.2,
+            "range": 8.7,
+            "volume": 8.6,
+            "tone": 9.1,
+            "technique": 8.9,
+            "expression": 9,
+            "breath": 8.7,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포와 촘촘한 가사를 타이트한 리듬감과 선명한 딕션으로 훌륭히 소화함. 특유의 톡 쏘는 음색 개성이 돋보이며 가성과 믹스 전환, 스타일리시한 완급 조절이 뛰어남."
+        }
+      }
+    },
+    "Qi_JLmXBFFo": {
+      "scoredAt": "2026-12-05T09:44:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.1,
+            "rhythm": 9.3,
+            "range": 8.7,
+            "volume": 8.6,
+            "tone": 9.4,
+            "technique": 9,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "Vaundy 특유의 그루비한 랩-싱잉을 매력적인 중저음 톤과 정교한 리듬감으로 소화했고, 후렴의 매끄러운 성구 전환과 몽환적인 감정 완급 조절이 돋보입니다."
+        }
+      }
+    },
+    "Qngf5HNfl6Q": {
+      "scoredAt": "2026-12-05T09:44:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9,
+            "range": 8.7,
+            "volume": 8.4,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 투명하고 부드러운 가성·믹스 전환이 곡의 청량하면서도 쓸쓸한 서사와 완벽히 맞물리며, 섬세한 호흡 뉘앙스와 안정적인 피치가 돋보입니다."
+        },
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 8.8,
+            "volume": 8.6,
+            "tone": 9.3,
+            "technique": 9,
+            "expression": 9.1,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "성대 접촉이 또렷하고 맑은 직진성의 톤을 갖춰 도입부 딕션과 후렴 멜로디의 전달력이 매우 깔끔하며, 리듬의 악센트 처리가 경쾌하고 정확합니다."
         }
       }
     },
@@ -250,6 +358,11 @@
         }
       }
     },
+    "W5KthC3ZWsE": {
+      "scoredAt": "2026-12-05T09:44:42Z",
+      "promptVersion": 3,
+      "skipped": "not_singing"
+    },
     "Z5N_XqM9Nl8": {
       "scoredAt": "2026-12-05T02:28:50Z",
       "model": "gemini-flash-latest",
@@ -270,6 +383,121 @@
           },
           "confidence": "high",
           "rationale": "특유의 나른하고 귀여운 음색과 위스퍼 톤을 곡의 라틴 리듬에 매력적으로 녹여냄. 성량과 음역 전개는 곡 특성상 한정적이나 리듬감과 분위기 연출이 뛰어남."
+        }
+      }
+    },
+    "_Ek8LoDlsTk": {
+      "scoredAt": "2026-12-05T09:44:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "arahashi-tabi": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9,
+            "rhythm": 8.9,
+            "range": 8.6,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 9.1,
+            "breath": 8.9,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "3D 라이브 무대에서 '종이비행기'를 소화하며 특유의 맑고 청량한 음색과 안정적인 피치감을 보여줌. 중고음역 전환이 매끄럽고 곡의 희망적인 정서를 섬세하게 전달함."
+        }
+      }
+    },
+    "bmFg-paLaMI": {
+      "scoredAt": "2026-12-05T09:44:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 12.9,
+            "pitch": 9,
+            "rhythm": 9.1,
+            "range": 8.3,
+            "volume": 8.1,
+            "tone": 9.1,
+            "technique": 8.5,
+            "expression": 8.9,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "곡의 나른하고 독특한 감성을 살린 개성적인 톤과 리듬감이 돋보이며, 안정된 가벼운 믹스로 장르적 어법을 매끄럽게 소화함."
+        }
+      }
+    },
+    "fXoGiuE6e-I": {
+      "scoredAt": "2026-12-05T09:44:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.5,
+            "pitch": 9.3,
+            "rhythm": 9.1,
+            "range": 8.7,
+            "volume": 8.4,
+            "tone": 9.5,
+            "technique": 9,
+            "expression": 9.3,
+            "breath": 9.1,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "몽환적인 신스팝에 맞춘 청아하고 아련한 음색이 돋보이며 섬세한 가성 전환과 정교한 호흡 제어로 곡의 감성적 서사를 완성도 높게 전달합니다."
+        }
+      }
+    },
+    "iAoU1UGPoXc": {
+      "scoredAt": "2026-12-05T09:44:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "kogane-rang": {
+          "items": {
+            "vocalization": 12.7,
+            "pitch": 9,
+            "rhythm": 9.1,
+            "range": 8.4,
+            "volume": 8.2,
+            "tone": 9.3,
+            "technique": 8.5,
+            "expression": 9,
+            "breath": 8.6,
+            "live": 4
+          },
+          "confidence": "high",
+          "rationale": "캐릭터성이 돋보이는 밝고 깜찍한 음색과 통통 튀는 리듬감이 곡에 잘 녹아들며, 깔끔한 딕션과 경쾌한 추임새로 곡 특유의 흥겨운 분위기를 생동감 있게 완성했습니다."
+        }
+      }
+    },
+    "kNzGpNEdBqw": {
+      "scoredAt": "2026-12-05T09:44:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "ayatsuno-yuni": {
+          "items": {
+            "vocalization": 12.7,
+            "pitch": 9,
+            "rhythm": 9.3,
+            "range": 8.5,
+            "volume": 8.3,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 9.2,
+            "breath": 8.6,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포의 보컬로이드 곡에 맞춘 앙칼지고 개성 넘치는 톤과 타이트한 리듬 처리가 돋보이며, 장난기 가득한 대사 처리와 빠른 딕션 전환을 매력적으로 살려냈습니다."
         }
       }
     },
@@ -341,6 +569,34 @@
           "rationale": "공기감 섞인 매력적인 음색과 매끄러운 가성 전환이 돋보이며, 영어 딕션과 그루브를 살린 섬세한 감정선 표현이 원곡의 멜랑콜리한 무드와 훌륭하게 어우러짐."
         }
       }
+    },
+    "rKQptWhAvO0": {
+      "scoredAt": "2026-12-05T09:44:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tokino-meri": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.9,
+            "volume": 8.8,
+            "tone": 9.1,
+            "technique": 8.9,
+            "expression": 9,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포와 높은 테시투라의 보컬로이드 록을 단단한 믹스 보이스와 타이트한 리듬감으로 훌륭히 소화했으며, 곡 특유의 날선 감정선과 엣지 있는 음색 표현이 인상적입니다."
+        }
+      }
+    },
+    "vluNkVsFbUM": {
+      "scoredAt": "2026-12-05T09:44:42Z",
+      "promptVersion": 3,
+      "skipped": "not_singing"
     },
     "yef9r3wupm0": {
       "scoredAt": "2026-12-05T08:13:06Z",
