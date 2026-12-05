@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-05T12:49:14Z",
+  "updatedAt": "2026-12-05T15:37:50Z",
   "usage": {
     "2026-11-29": {
       "seconds": 900,
@@ -22,8 +22,8 @@
       "requests": 4
     },
     "2026-12-05": {
-      "seconds": 9300,
-      "requests": 27
+      "seconds": 9600,
+      "requests": 28
     }
   },
   "videos": {
@@ -491,6 +491,29 @@
           },
           "confidence": "high",
           "rationale": "3D 라이브 무대에서 '종이비행기'를 소화하며 특유의 맑고 청량한 음색과 안정적인 피치감을 보여줌. 중고음역 전환이 매끄럽고 곡의 희망적인 정서를 섬세하게 전달함."
+        }
+      }
+    },
+    "blFr5w6o2jQ": {
+      "scoredAt": "2026-12-05T15:37:50Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.9,
+            "pitch": 9.3,
+            "rhythm": 9.1,
+            "range": 9.4,
+            "volume": 9.1,
+            "tone": 9.4,
+            "technique": 9.2,
+            "expression": 9.5,
+            "breath": 9.2,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "도입부의 섬세한 숨결부터 후반부 웅장한 고음 클라이맥스까지 유려한 성구 전환과 탄탄한 다이내믹 대비를 선보이며, 깊은 몰입감의 감정 서사를 설득력 있게 완성함."
         }
       }
     },
