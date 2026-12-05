@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-05T02:28:50Z",
+  "updatedAt": "2026-12-05T08:13:06Z",
   "usage": {
     "2026-11-29": {
       "seconds": 900,
@@ -22,8 +22,8 @@
       "requests": 4
     },
     "2026-12-05": {
-      "seconds": 300,
-      "requests": 1
+      "seconds": 3000,
+      "requests": 9
     }
   },
   "videos": {
@@ -47,6 +47,29 @@
           },
           "confidence": "high",
           "rationale": "Orangestar 특유의 숨 쉴 틈 없는 빠른 템포와 높은 음역대를 맑고 서정적인 미성, 부드러운 성구 전환 및 섬세한 강약 표현으로 완성도 높게 소화함."
+        }
+      }
+    },
+    "3Xf1Wt7Z-RY": {
+      "scoredAt": "2026-12-05T08:13:06Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 8.8,
+            "rhythm": 9,
+            "range": 8.6,
+            "volume": 8.5,
+            "tone": 9.2,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.6,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "원곡의 허스키한 질감과 거친 감정선을 매력적으로 살려냈으며, 속삭이듯 절제된 도입부와 폭발력 있는 후렴의 다이내믹 대비 및 박자 쪼개기가 인상적임."
         }
       }
     },
@@ -96,6 +119,45 @@
         }
       }
     },
+    "LmOl01G4DR4": {
+      "scoredAt": "2026-12-05T08:13:06Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9.1,
+            "rhythm": 9,
+            "range": 8.9,
+            "volume": 8.7,
+            "tone": 9.2,
+            "technique": 8.8,
+            "expression": 9,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "요네즈 켄시 파트의 중저음을 안정적인 성대 접촉과 깊이 있는 톤으로 소화하며, 후렴 화음과 듀엣 파트에서도 단단한 지지력과 매력적인 음색 대비를 보여줌."
+        },
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9.1,
+            "rhythm": 9.1,
+            "range": 8.8,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "맑고 청아한 음색으로 DAOKO 파트의 몽환적 감성을 섬세하게 살렸으며, 고음역에서도 부드러운 가성과 믹스 전환을 안정적으로 구현함."
+        }
+      }
+    },
     "QuPmTX-GcAU": {
       "scoredAt": "2026-12-04T21:44:22Z",
       "model": "gemini-flash-latest",
@@ -116,6 +178,75 @@
           },
           "confidence": "high",
           "rationale": "곡의 통통 튀는 캐릭터성을 극대화한 독창적 음색과 정교한 리듬 딕션이 인상적이며, 낭독조와 멜로디 라인을 유연하게 오가는 뛰어난 표현력을 보여줌."
+        }
+      }
+    },
+    "SRMTyNLUnZY": {
+      "scoredAt": "2026-12-05T08:13:06Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "sakihane-fuya": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9,
+            "rhythm": 8.9,
+            "range": 8.7,
+            "volume": 8.5,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.3,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "맑고 투명한 미성과 섬세한 호흡 제어로 몽환적인 감정선을 유려하게 표현함. 고음역 믹스보이스 전환과 서정적인 끝음 비브라토 처리가 안정적."
+        }
+      }
+    },
+    "TM-uVDKQxhg": {
+      "scoredAt": "2026-12-05T08:13:06Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9.2,
+            "rhythm": 9.3,
+            "range": 8.7,
+            "volume": 8.5,
+            "tone": 9.4,
+            "technique": 9.1,
+            "expression": 9.4,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "곡의 집착적인 콘셉트를 살린 서늘한 톤 변주와 속삭임, 웃음소리 등의 연기적 표현력이 탁월하며 빠른 템포의 싱코페이션 딕션과 피치가 매우 정교함."
+        }
+      }
+    },
+    "VuyZF2VYAfU": {
+      "scoredAt": "2026-12-05T08:13:06Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 8.9,
+            "rhythm": 9.2,
+            "range": 8.6,
+            "volume": 8.7,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "Giga 특유의 빠른 비트와 싱코페이션을 날카로운 딕션으로 타이트하게 소화함. 곡의 앙칼지고 당당한 캐릭터를 완벽히 살린 음색과 센스 있는 악센트 처리가 인상적임."
         }
       }
     },
@@ -143,24 +274,48 @@
       }
     },
     "liPEQZJLQh4": {
-      "scoredAt": "2026-11-29T08:07:44Z",
+      "scoredAt": "2026-12-05T08:13:06Z",
       "model": "gemini-flash-latest",
-      "promptVersion": 2,
+      "promptVersion": 3,
       "members": {
         "akane-lize": {
           "items": {
-            "vocalization": 14.3,
-            "pitch": 9.5,
-            "rhythm": 9.5,
-            "range": 9.7,
+            "vocalization": 13.6,
+            "pitch": 9.3,
+            "rhythm": 9.3,
+            "range": 9.4,
             "volume": 9.3,
-            "tone": 9.9,
-            "technique": 9.8,
-            "expression": 9.9,
+            "tone": 9.2,
+            "technique": 9.3,
+            "expression": 9.5,
             "breath": 9.1,
-            "live": 4.8
+            "live": 4.4
           },
-          "confidence": "high"
+          "confidence": "high",
+          "rationale": "빠른 템포의 강렬한 록 사운드 속에서 날카로운 성대 접촉과 정확한 딕션으로 높은 테시투라를 안정적으로 소화함. 프라이 엣지와 샤우팅 기교를 활용한 절박한 감정선 표현이 매우 탁월함."
+        }
+      }
+    },
+    "ouKcRBeyKbk": {
+      "scoredAt": "2026-12-05T08:13:06Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanayo-hiyori": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.5,
+            "volume": 8.2,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "원곡 특유의 사랑스럽고 나긋한 위스퍼 톤을 매력적으로 구사하며, 통통 튀는 당김음 리듬과 섬세한 감정선 표현 및 음정 제어가 돋보이는 완성도 높은 커버를 들려줌."
         }
       }
     },
@@ -188,24 +343,25 @@
       }
     },
     "yef9r3wupm0": {
-      "scoredAt": "2026-11-29T09:45:00Z",
+      "scoredAt": "2026-12-05T08:13:06Z",
       "model": "gemini-flash-latest",
-      "promptVersion": 2,
+      "promptVersion": 3,
       "members": {
         "akane-lize": {
           "items": {
-            "vocalization": 14.3,
-            "pitch": 9.5,
-            "rhythm": 9.5,
-            "range": 9.6,
-            "volume": 9.3,
-            "tone": 9.9,
-            "technique": 9.7,
-            "expression": 9.8,
-            "breath": 9.1,
-            "live": 4.8
+            "vocalization": 13.4,
+            "pitch": 8.8,
+            "rhythm": 9.1,
+            "range": 8.9,
+            "volume": 8.9,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.3,
+            "breath": 8.7,
+            "live": 4.5
           },
-          "confidence": "high"
+          "confidence": "high",
+          "rationale": "Cruel Summer의 그루브와 폭발적인 브릿지 벨팅을 매력적인 음색과 탄탄한 성량으로 시원하게 소화함. 3D 무대 라이브 환경에서도 우수한 호흡과 리듬감을 유지함."
         }
       }
     }
