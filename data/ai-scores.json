@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-05T09:44:42Z",
+  "updatedAt": "2026-12-05T10:47:19Z",
   "usage": {
     "2026-11-29": {
       "seconds": 900,
@@ -22,8 +22,8 @@
       "requests": 4
     },
     "2026-12-05": {
-      "seconds": 7500,
-      "requests": 21
+      "seconds": 8700,
+      "requests": 25
     }
   },
   "videos": {
@@ -96,6 +96,29 @@
         }
       }
     },
+    "F7kdEX0VRss": {
+      "scoredAt": "2026-12-05T10:47:19Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 12.9,
+            "pitch": 9,
+            "rhythm": 9.1,
+            "range": 8.6,
+            "volume": 8.2,
+            "tone": 9.3,
+            "technique": 8.6,
+            "expression": 9.1,
+            "breath": 8.6,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "청량하고 통통 튀는 음색과 밝은 에너지가 곡의 서머 무드에 완벽히 부합하며, 빠른 템포의 리듬감과 깔끔한 딕션이 돋보입니다. 흉성 출력보다는 가볍고 산뜻한 두성·믹스 위주 가창입니다."
+        }
+      }
+    },
     "FQbUxtR2kuM": {
       "scoredAt": "2026-12-01T08:26:34Z",
       "model": "gemini-flash-latest",
@@ -119,6 +142,29 @@
         }
       }
     },
+    "FzefgoF26Ac": {
+      "scoredAt": "2026-12-05T10:47:19Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.7,
+            "pitch": 9.3,
+            "rhythm": 9.1,
+            "range": 9.1,
+            "volume": 8.8,
+            "tone": 9.6,
+            "technique": 9.2,
+            "expression": 9.5,
+            "breath": 9.1,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "동양풍 발라드의 신비롭고 몽환적인 무드를 극대화하는 맑은 음색과 유려한 두성·가성 전환, 섬세한 호흡 제어와 서정적인 감정선 표현이 매우 뛰어남."
+        }
+      }
+    },
     "JLM7z8afU4s": {
       "scoredAt": "2026-12-05T09:44:42Z",
       "model": "gemini-flash-latest",
@@ -139,6 +185,45 @@
           },
           "confidence": "high",
           "rationale": "특유의 날카롭고 서늘한 음색으로 곡의 냉소적인 정서를 극대화함. 빠른 템포의 딕션 리듬과 성구 전환이 깔끔하며, 속삭임부터 강렬한 고음까지의 드라마틱한 표현력이 매우 탁월함."
+        }
+      }
+    },
+    "JsnnXkxNGQU": {
+      "scoredAt": "2026-12-05T10:47:19Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "ayatsuno-yuni": {
+          "items": {
+            "vocalization": 12.9,
+            "pitch": 8.9,
+            "rhythm": 9.1,
+            "range": 8.5,
+            "volume": 8.3,
+            "tone": 9.3,
+            "technique": 8.6,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 귀여운 음색과 자연스러운 일본어 딕션으로 빠른 템포의 멜로디와 래핑 파트를 통통 튀는 리듬감으로 훌륭히 소화함."
+        },
+        "sakihane-fuya": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9,
+            "rhythm": 9.2,
+            "range": 8.5,
+            "volume": 8.5,
+            "tone": 9.1,
+            "technique": 8.7,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "단단하고 명료한 발성과 발랄한 에너지를 바탕으로, 빠른 16분음표 랩과 대사 파트의 악센트를 쫀득하고 정확한 타이밍으로 살림."
         }
       }
     },
@@ -597,6 +682,29 @@
       "scoredAt": "2026-12-05T09:44:42Z",
       "promptVersion": 3,
       "skipped": "not_singing"
+    },
+    "y-rdBQSrzSs": {
+      "scoredAt": "2026-12-05T10:47:19Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.8,
+            "volume": 8.6,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 청량하고 발랄한 음색이 곡의 펑키한 무드와 잘 어우러지며, 통통 튀는 리듬 딕션과 후반부 전조 구간 고음 및 애드리브를 깔끔하게 소화함."
+        }
+      }
     },
     "yef9r3wupm0": {
       "scoredAt": "2026-12-05T08:13:06Z",
