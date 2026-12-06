@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-06T04:54:59Z",
+  "updatedAt": "2026-12-06T08:10:11Z",
   "usage": {
     "2026-11-30": {
       "seconds": 300,
@@ -22,8 +22,8 @@
       "requests": 33
     },
     "2026-12-06": {
-      "seconds": 300,
-      "requests": 1
+      "seconds": 3900,
+      "requests": 12
     }
   },
   "videos": {
@@ -47,6 +47,45 @@
           },
           "confidence": "high",
           "rationale": "Orangestar 특유의 숨 쉴 틈 없는 빠른 템포와 높은 음역대를 맑고 서정적인 미성, 부드러운 성구 전환 및 섬세한 강약 표현으로 완성도 높게 소화함."
+        }
+      }
+    },
+    "2qEGFmXROQ4": {
+      "scoredAt": "2026-12-06T08:10:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "neneko-mashiro": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9.1,
+            "rhythm": 9.3,
+            "range": 8.6,
+            "volume": 8.5,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 밝고 개성적인 보이스로 빠른 템포와 엇박 리듬을 탁월하게 소화했으며, 곡의 유쾌하면서도 지친 정서를 위트 있게 살려냈습니다."
+        },
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9.2,
+            "rhythm": 9.4,
+            "range": 8.7,
+            "volume": 8.8,
+            "tone": 9.2,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "단단한 중저음 발성과 깔끔한 딕션으로 곡의 리듬감을 완벽히 견인하며, 시니컬한 가사 뉘앙스를 매력적인 음색으로 훌륭히 전달했습니다."
         }
       }
     },
@@ -93,6 +132,75 @@
           },
           "confidence": "high",
           "rationale": "스윙 리듬에 맞춘 민첩한 딕션과 그루브가 돋보이며, 매혹적인 음색 질감과 속삭이듯 찌르는 믹스 보이스, 유려한 꺾기와 벤딩 기교로 곡 특유의 퇴폐적이고 세련된 무드를 극대화함."
+        }
+      }
+    },
+    "8shKFjkHabo": {
+      "scoredAt": "2026-12-06T08:10:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "sakihane-fuya": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9,
+            "rhythm": 9,
+            "range": 8.9,
+            "volume": 8.6,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.2,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "청량하고 산뜻한 비강·두성 공명으로 80년대 아이돌 팝 감성을 탁월하게 재현함. 도입부 고음 도약의 깨끗한 발성과 통통 튀는 탄력적인 리듬감 및 화사한 음색 전달력이 돋보임."
+        }
+      }
+    },
+    "9S3if_u5n_Q": {
+      "scoredAt": "2026-12-06T08:10:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 8.9,
+            "rhythm": 8.9,
+            "range": 8.6,
+            "volume": 8.4,
+            "tone": 9.2,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "맑고 청량한 음색으로 곡 특유의 서늘하고 애절한 분위기를 훌륭하게 살렸으며, 빠른 템포 속 리듬감과 두성·믹스 전환이 매끄럽게 처리되었습니다."
+        }
+      }
+    },
+    "F1Z0uUObYao": {
+      "scoredAt": "2026-12-06T08:10:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 8.8,
+            "rhythm": 9,
+            "range": 8.7,
+            "volume": 8.8,
+            "tone": 9.2,
+            "technique": 8.7,
+            "expression": 9.1,
+            "breath": 8.6,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "깃발 안무를 소화하는 격렬한 무대 움직임 속에서도 킹누의 '비행정'을 탄탄한 발성과 힘 있는 성량으로 안정감 있게 전달함. 후렴구 고음 지탱과 리듬 그루브가 돋보임."
         }
       }
     },
@@ -420,6 +528,29 @@
         }
       }
     },
+    "SiBzI2htX2o": {
+      "scoredAt": "2026-12-06T08:10:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "neneko-mashiro": {
+          "items": {
+            "vocalization": 12.9,
+            "pitch": 9.1,
+            "rhythm": 9,
+            "range": 8.6,
+            "volume": 8.3,
+            "tone": 9.3,
+            "technique": 8.5,
+            "expression": 9,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 몽환적인 음색이 모던록 멜로디와 잘 어우러지며, 담백하면서도 안정적인 피치 제어와 절제된 프레이징으로 감정선을 설득력 있게 전달함."
+        }
+      }
+    },
     "TM-uVDKQxhg": {
       "scoredAt": "2026-12-05T08:13:06Z",
       "model": "gemini-flash-latest",
@@ -491,6 +622,29 @@
           },
           "confidence": "high",
           "rationale": "Aimer 특유의 공기감과 깊은 울림을 매력적인 톤으로 훌륭히 소화했으며, 절절한 감정선 빌드업과 후렴 고음의 테크닉 및 호소력 짙은 표현력이 돋보입니다."
+        }
+      }
+    },
+    "YXIz7U42pgk": {
+      "scoredAt": "2026-12-06T08:10:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.5,
+            "pitch": 9.3,
+            "rhythm": 9.4,
+            "range": 9.1,
+            "volume": 8.8,
+            "tone": 9.3,
+            "technique": 9.1,
+            "expression": 9.4,
+            "breath": 9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "빠른 속도로 몰아치는 고난도 딕션과 리듬을 완벽한 템포감으로 소화함. 곡 특유의 숨 막히는 긴박감과 애절한 감정선을 맑고 날카로운 음색과 다이내믹 대비로 훌륭하게 표현함."
         }
       }
     },
@@ -625,6 +779,29 @@
         }
       }
     },
+    "ekINzN4PQmo": {
+      "scoredAt": "2026-12-06T08:10:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 8.7,
+            "volume": 8.4,
+            "tone": 9.4,
+            "technique": 8.7,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 청량하고 달콤한 미성이 곡의 분위기와 잘 어우러지며, 경쾌한 리듬감과 매끄러운 중고음 처리가 돋보입니다."
+        }
+      }
+    },
     "fXoGiuE6e-I": {
       "scoredAt": "2026-12-05T09:44:42Z",
       "model": "gemini-flash-latest",
@@ -645,6 +822,29 @@
           },
           "confidence": "high",
           "rationale": "몽환적인 신스팝에 맞춘 청아하고 아련한 음색이 돋보이며 섬세한 가성 전환과 정교한 호흡 제어로 곡의 감성적 서사를 완성도 높게 전달합니다."
+        }
+      }
+    },
+    "gkmnG2pWzys": {
+      "scoredAt": "2026-12-06T08:10:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.3,
+            "range": 8.6,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 9,
+            "expression": 9.3,
+            "breath": 9,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "포근하고 달콤한 톤으로 특유의 그루브를 편안하게 소화함. 가성 전환이 자연스럽고 따뜻한 일상적 정서 표현과 프레이징의 밀당이 돋보임."
         }
       }
     },
@@ -740,6 +940,29 @@
         }
       }
     },
+    "nwqIoe_3zbE": {
+      "scoredAt": "2026-12-06T08:10:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "arahashi-tabi": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.1,
+            "rhythm": 9.1,
+            "range": 8.9,
+            "volume": 8.8,
+            "tone": 9.2,
+            "technique": 8.7,
+            "expression": 9,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 청량하고 단단한 음색으로 곡의 질주감을 훌륭하게 표현했으며, 높은 테시투라의 고음역대와 빠른 템포의 영어 프레이징을 안정적인 발성과 리듬감으로 소화했습니다."
+        }
+      }
+    },
     "ouKcRBeyKbk": {
       "scoredAt": "2026-12-05T08:13:06Z",
       "model": "gemini-flash-latest",
@@ -832,6 +1055,29 @@
         }
       }
     },
+    "rRMDL8lcSOY": {
+      "scoredAt": "2026-12-06T08:10:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.4,
+            "pitch": 9.2,
+            "rhythm": 9.3,
+            "range": 9.1,
+            "volume": 8.9,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.3,
+            "breath": 8.9,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "AliA 특유의 높은 고음 테시투라를 맑고 청량한 톤과 안정된 발성으로 막힘없이 소화하며, 후렴구의 벅차오르는 감정선과 타이트한 리듬 처리가 뛰어납니다."
+        }
+      }
+    },
     "uBtFoUXR9Qc": {
       "scoredAt": "2026-12-05T22:38:17Z",
       "model": "gemini-flash-latest",
@@ -859,6 +1105,29 @@
       "scoredAt": "2026-12-05T09:44:42Z",
       "promptVersion": 3,
       "skipped": "not_singing"
+    },
+    "wu2a0AeQOCc": {
+      "scoredAt": "2026-12-06T08:10:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.3,
+            "rhythm": 9.3,
+            "range": 9.1,
+            "volume": 8.9,
+            "tone": 9.4,
+            "technique": 9,
+            "expression": 9.2,
+            "breath": 9,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "청량하고 또렷한 성대 접촉과 비강 공명이 돋보이며, 빠른 템포와 높은 코러스 테시투라를 에너지 넘치게 소화했습니다. 밝은 음색과 정교한 리듬 딕션이 곡의 희망찬 무드를 극대화합니다."
+        }
+      }
     },
     "y-rdBQSrzSs": {
       "scoredAt": "2026-12-05T10:47:19Z",
