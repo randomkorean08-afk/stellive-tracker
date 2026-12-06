@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-05T22:38:17Z",
+  "updatedAt": "2026-12-06T04:54:59Z",
   "usage": {
     "2026-11-30": {
       "seconds": 300,
@@ -20,6 +20,10 @@
     "2026-12-05": {
       "seconds": 11400,
       "requests": 33
+    },
+    "2026-12-06": {
+      "seconds": 300,
+      "requests": 1
     }
   },
   "videos": {
@@ -899,6 +903,29 @@
           },
           "confidence": "high",
           "rationale": "Cruel Summer의 그루브와 폭발적인 브릿지 벨팅을 매력적인 음색과 탄탄한 성량으로 시원하게 소화함. 3D 무대 라이브 환경에서도 우수한 호흡과 리듬감을 유지함."
+        }
+      }
+    },
+    "yuxa6o1_scc": {
+      "scoredAt": "2026-12-06T04:54:59Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 8.9,
+            "rhythm": 9,
+            "range": 8.8,
+            "volume": 8.5,
+            "tone": 9.2,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.6,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포와 촘촘한 가사 속에서도 리듬감과 딕션이 명확하며, 높은 테시투라를 청량하고 안정적인 믹스보이스로 소화함. 정적인 브릿지와 폭발적인 후렴 간의 감정 대비도 뛰어남."
         }
       }
     },
