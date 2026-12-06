@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-06T08:10:11Z",
+  "updatedAt": "2026-12-06T09:44:40Z",
   "usage": {
     "2026-11-30": {
       "seconds": 300,
@@ -22,8 +22,8 @@
       "requests": 33
     },
     "2026-12-06": {
-      "seconds": 3900,
-      "requests": 12
+      "seconds": 4500,
+      "requests": 14
     }
   },
   "videos": {
@@ -397,6 +397,45 @@
         }
       }
     },
+    "MhdJaaEhiHc": {
+      "scoredAt": "2026-12-06T09:44:40Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 8.9,
+            "rhythm": 9.2,
+            "range": 8.5,
+            "volume": 8.7,
+            "tone": 9.1,
+            "technique": 8.7,
+            "expression": 9.2,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "시원하고 또렷한 발음과 정확한 리듬감으로 템포가 빠른 챈트와 후렴 멜로디를 안정적으로 소화하며 츤데레 선배 캐릭터성을 훌륭히 구현함."
+        },
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 12.8,
+            "pitch": 8.8,
+            "rhythm": 9.1,
+            "range": 8.4,
+            "volume": 8.4,
+            "tone": 9.2,
+            "technique": 8.5,
+            "expression": 9.1,
+            "breath": 8.6,
+            "live": 4
+          },
+          "confidence": "high",
+          "rationale": "특유의 귀엽고 통통 튀는 모에 톤을 유지하면서도 빠른 템포의 박자와 음정을 무너뜨리지 않고 발랄한 신인 후배 역할을 완벽히 표현함."
+        }
+      }
+    },
     "Qi_JLmXBFFo": {
       "scoredAt": "2026-12-05T09:44:42Z",
       "model": "gemini-flash-latest",
@@ -525,6 +564,29 @@
           },
           "confidence": "high",
           "rationale": "맑고 투명한 미성과 섬세한 호흡 제어로 몽환적인 감정선을 유려하게 표현함. 고음역 믹스보이스 전환과 서정적인 끝음 비브라토 처리가 안정적."
+        }
+      }
+    },
+    "SeDPbIKzmmI": {
+      "scoredAt": "2026-12-06T09:44:40Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.3,
+            "range": 8.6,
+            "volume": 8.5,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.3,
+            "breath": 8.9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "통통 튀는 아이돌 캐릭터 보이스와 허니웍스 특유의 빠른 딕션 및 싱코페이션을 완벽히 소화함. 발랄한 연기력과 안정된 중고음 믹스가 곡의 몰입도를 극대화함."
         }
       }
     },
