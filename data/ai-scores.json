@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-06T09:44:40Z",
+  "updatedAt": "2026-12-07T18:58:40Z",
   "usage": {
     "2026-12-01": {
       "seconds": 300,
@@ -20,6 +20,10 @@
     "2026-12-06": {
       "seconds": 4500,
       "requests": 14
+    },
+    "2026-12-07": {
+      "seconds": 300,
+      "requests": 1
     }
   },
   "videos": {
@@ -788,6 +792,45 @@
           },
           "confidence": "high",
           "rationale": "3D 라이브 무대에서 '종이비행기'를 소화하며 특유의 맑고 청량한 음색과 안정적인 피치감을 보여줌. 중고음역 전환이 매끄럽고 곡의 희망적인 정서를 섬세하게 전달함."
+        }
+      }
+    },
+    "_g29-2fUPSA": {
+      "scoredAt": "2026-12-07T18:58:40Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.9,
+            "volume": 8.8,
+            "tone": 9.3,
+            "technique": 9,
+            "expression": 9.3,
+            "breath": 8.9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포의 전파계 곡에서 딕션과 리듬을 탄력 있게 소화하며, 밝고 통통 튀는 음색과 자연스러운 대사형 추임새로 곡 특유의 장난기 넘치는 텐션을 극대화함."
+        },
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 12.9,
+            "pitch": 9,
+            "rhythm": 8.9,
+            "range": 8.7,
+            "volume": 8.5,
+            "tone": 9.1,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "가볍고 사랑스러운 음색 질감으로 빠른 멜로디와 높은 테시투라를 안정적으로 완주하며, 듀엣 파트에서도 조화로운 화음과 귀여운 캐릭터 표현력을 잘 보여줌."
         }
       }
     },
