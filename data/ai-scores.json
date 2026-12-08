@@ -5,10 +5,6 @@
   "scoreSince": "2000-01-01T00:00:00Z",
   "updatedAt": "2026-12-07T18:58:40Z",
   "usage": {
-    "2026-12-01": {
-      "seconds": 300,
-      "requests": 1
-    },
     "2026-12-04": {
       "seconds": 1200,
       "requests": 4
