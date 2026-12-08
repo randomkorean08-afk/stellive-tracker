@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-07T18:58:40Z",
+  "updatedAt": "2026-12-08T23:50:41Z",
   "usage": {
     "2026-12-04": {
       "seconds": 1200,
@@ -18,6 +18,10 @@
       "requests": 14
     },
     "2026-12-07": {
+      "seconds": 300,
+      "requests": 1
+    },
+    "2026-12-08": {
       "seconds": 300,
       "requests": 1
     }
@@ -174,6 +178,29 @@
           },
           "confidence": "high",
           "rationale": "맑고 청량한 음색으로 곡 특유의 서늘하고 애절한 분위기를 훌륭하게 살렸으며, 빠른 템포 속 리듬감과 두성·믹스 전환이 매끄럽게 처리되었습니다."
+        }
+      }
+    },
+    "Akx45HCYgf0": {
+      "scoredAt": "2026-12-08T23:50:41Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.2,
+            "range": 8.8,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 9,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "맑고 통통 튀는 청량한 음색으로 빠른 템포의 멜로디를 경쾌하고 정확한 리듬감으로 소화함. 높은 음역대에서도 지치지 않고 밝고 활기찬 에너지를 안정적으로 전달함."
         }
       }
     },
