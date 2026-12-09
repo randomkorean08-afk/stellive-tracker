@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-09T21:58:56Z",
+  "updatedAt": "2026-12-09T23:07:47Z",
   "usage": {
     "2026-12-04": {
       "seconds": 1200,
@@ -26,8 +26,8 @@
       "requests": 1
     },
     "2026-12-09": {
-      "seconds": 1500,
-      "requests": 5
+      "seconds": 1800,
+      "requests": 6
     }
   },
   "videos": {
@@ -1392,6 +1392,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 청량하고 발랄한 음색이 곡의 펑키한 무드와 잘 어우러지며, 통통 튀는 리듬 딕션과 후반부 전조 구간 고음 및 애드리브를 깔끔하게 소화함."
+        }
+      }
+    },
+    "y1nUYj_D1Es": {
+      "scoredAt": "2026-12-09T23:07:47Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.1,
+            "rhythm": 9.1,
+            "range": 8.8,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "요루시카 특유의 청량하고 서정적인 감성을 맑은 음색과 섬세한 강약 조절로 훌륭히 살렸으며, 성구 전환과 음정·리듬 처리가 매우 안정적입니다."
         }
       }
     },
