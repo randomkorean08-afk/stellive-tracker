@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-09T00:58:52Z",
+  "updatedAt": "2026-12-09T10:42:04Z",
   "usage": {
     "2026-12-04": {
       "seconds": 1200,
@@ -26,8 +26,8 @@
       "requests": 1
     },
     "2026-12-09": {
-      "seconds": 300,
-      "requests": 1
+      "seconds": 600,
+      "requests": 2
     }
   },
   "videos": {
@@ -927,6 +927,29 @@
           },
           "confidence": "high",
           "rationale": "곡의 나른하고 독특한 감성을 살린 개성적인 톤과 리듬감이 돋보이며, 안정된 가벼운 믹스로 장르적 어법을 매끄럽게 소화함."
+        }
+      }
+    },
+    "dhudKbeIMJg": {
+      "scoredAt": "2026-12-09T10:42:04Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9,
+            "rhythm": 8.9,
+            "range": 8.5,
+            "volume": 8.2,
+            "tone": 9.2,
+            "technique": 8.6,
+            "expression": 9,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "청량하고 맑은 음색이 곡의 노스탤지어와 잘 어우러지며, 깔끔한 믹스보이스와 섬세한 호흡 제어로 서정적인 감정선을 안정감 있게 살려냄."
         }
       }
     },
