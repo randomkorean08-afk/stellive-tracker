@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-09T14:45:56Z",
+  "updatedAt": "2026-12-09T18:12:25Z",
   "usage": {
     "2026-12-04": {
       "seconds": 1200,
@@ -26,8 +26,8 @@
       "requests": 1
     },
     "2026-12-09": {
-      "seconds": 900,
-      "requests": 3
+      "seconds": 1200,
+      "requests": 4
     }
   },
   "videos": {
@@ -113,6 +113,29 @@
           },
           "confidence": "high",
           "rationale": "원곡의 허스키한 질감과 거친 감정선을 매력적으로 살려냈으며, 속삭이듯 절제된 도입부와 폭발력 있는 후렴의 다이내믹 대비 및 박자 쪼개기가 인상적임."
+        }
+      }
+    },
+    "3Y7Ek6YSGPE": {
+      "scoredAt": "2026-12-09T18:12:25Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.7,
+            "pitch": 9.2,
+            "rhythm": 9.3,
+            "range": 9.1,
+            "volume": 9,
+            "tone": 9.4,
+            "technique": 9.1,
+            "expression": 9.3,
+            "breath": 9,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "특유의 청량하고 맑은 음색과 탄탄한 믹스보이스로 빠른 템포의 고음 테시투라를 시원하게 소화함. 리듬감과 다이나믹 표현이 곡의 청량한 질주감을 극대화함."
         }
       }
     },
