@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-08T23:50:41Z",
+  "updatedAt": "2026-12-09T00:58:52Z",
   "usage": {
     "2026-12-04": {
       "seconds": 1200,
@@ -22,6 +22,10 @@
       "requests": 1
     },
     "2026-12-08": {
+      "seconds": 300,
+      "requests": 1
+    },
+    "2026-12-09": {
       "seconds": 300,
       "requests": 1
     }
@@ -201,6 +205,29 @@
           },
           "confidence": "high",
           "rationale": "맑고 통통 튀는 청량한 음색으로 빠른 템포의 멜로디를 경쾌하고 정확한 리듬감으로 소화함. 높은 음역대에서도 지치지 않고 밝고 활기찬 에너지를 안정적으로 전달함."
+        }
+      }
+    },
+    "CokAlegAnsM": {
+      "scoredAt": "2026-12-09T00:58:52Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.8,
+            "pitch": 9.3,
+            "rhythm": 9.2,
+            "range": 8.9,
+            "volume": 8.7,
+            "tone": 9.5,
+            "technique": 9.1,
+            "expression": 9.5,
+            "breath": 9.1,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "뮤지컬 넘버에 최적화된 청아하고 사랑스러운 음색과 발랄한 연기력이 돋보이며, 안정적인 성구 전환과 섬세한 프레이징으로 곡의 서사를 완벽히 소화함."
         }
       }
     },
