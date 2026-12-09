@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-09T10:42:04Z",
+  "updatedAt": "2026-12-09T14:45:56Z",
   "usage": {
     "2026-12-04": {
       "seconds": 1200,
@@ -26,8 +26,8 @@
       "requests": 1
     },
     "2026-12-09": {
-      "seconds": 600,
-      "requests": 2
+      "seconds": 900,
+      "requests": 3
     }
   },
   "videos": {
@@ -683,6 +683,29 @@
           },
           "confidence": "high",
           "rationale": "곡의 집착적인 콘셉트를 살린 서늘한 톤 변주와 속삭임, 웃음소리 등의 연기적 표현력이 탁월하며 빠른 템포의 싱코페이션 딕션과 피치가 매우 정교함."
+        }
+      }
+    },
+    "VITNdv2ZywY": {
+      "scoredAt": "2026-12-09T14:45:56Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "sakihane-fuya": {
+          "items": {
+            "vocalization": 12.5,
+            "pitch": 9,
+            "rhythm": 9.1,
+            "range": 8.4,
+            "volume": 8.2,
+            "tone": 9.2,
+            "technique": 8.6,
+            "expression": 9.2,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "귀엽고 뾰로통한 캐릭터 보이스를 극대화한 몰입감 높은 연기력과 경쾌한 딕션 리듬감이 곡의 무드와 완벽하게 어우러집니다."
         }
       }
     },
