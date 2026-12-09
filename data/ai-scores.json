@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-09T18:12:25Z",
+  "updatedAt": "2026-12-09T21:58:56Z",
   "usage": {
     "2026-12-04": {
       "seconds": 1200,
@@ -26,8 +26,8 @@
       "requests": 1
     },
     "2026-12-09": {
-      "seconds": 1200,
-      "requests": 4
+      "seconds": 1500,
+      "requests": 5
     }
   },
   "videos": {
@@ -205,6 +205,29 @@
           },
           "confidence": "high",
           "rationale": "맑고 청량한 음색으로 곡 특유의 서늘하고 애절한 분위기를 훌륭하게 살렸으며, 빠른 템포 속 리듬감과 두성·믹스 전환이 매끄럽게 처리되었습니다."
+        }
+      }
+    },
+    "AH8sMk7otKU": {
+      "scoredAt": "2026-12-09T21:58:56Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 8.9,
+            "rhythm": 9,
+            "range": 8.7,
+            "volume": 8.8,
+            "tone": 9.2,
+            "technique": 8.6,
+            "expression": 9.2,
+            "breath": 8.6,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "청량하고 직선적인 음색으로 펑크 록 특유의 질주감을 훌륭하게 표현함. 후렴의 고음 벨팅에서 탄탄한 성대 접촉과 에너지 넘치는 호소력을 보여주며 서사를 극대화함."
         }
       }
     },
