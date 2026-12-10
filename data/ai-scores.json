@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-09T23:07:47Z",
+  "updatedAt": "2026-12-10T03:33:11Z",
   "usage": {
     "2026-12-04": {
       "seconds": 1200,
@@ -28,6 +28,10 @@
     "2026-12-09": {
       "seconds": 1800,
       "requests": 6
+    },
+    "2026-12-10": {
+      "seconds": 300,
+      "requests": 1
     }
   },
   "videos": {
@@ -950,6 +954,29 @@
           },
           "confidence": "high",
           "rationale": "가볍고 사랑스러운 음색 질감으로 빠른 멜로디와 높은 테시투라를 안정적으로 완주하며, 듀엣 파트에서도 조화로운 화음과 귀여운 캐릭터 표현력을 잘 보여줌."
+        }
+      }
+    },
+    "_pTBkDP1TE0": {
+      "scoredAt": "2026-12-10T03:33:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.6,
+            "volume": 8.2,
+            "tone": 9.5,
+            "technique": 9.2,
+            "expression": 9.5,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "곡의 광기 어린 얀데레 콘셉트를 살린 위스퍼 톤과 서늘한 감정 연기가 탁월하며, 빠른 템포의 엇박 리듬과 속삭임 사이의 호흡 완급 조절이 돋보입니다."
         }
       }
     },
