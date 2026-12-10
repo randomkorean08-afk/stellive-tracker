@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-10T11:32:22Z",
+  "updatedAt": "2026-12-10T22:18:21Z",
   "usage": {
     "2026-12-04": {
       "seconds": 1200,
@@ -30,8 +30,8 @@
       "requests": 6
     },
     "2026-12-10": {
-      "seconds": 2100,
-      "requests": 6
+      "seconds": 3300,
+      "requests": 9
     }
   },
   "videos": {
@@ -186,6 +186,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 청량하고 맑은 음색과 탄탄한 믹스보이스로 빠른 템포의 고음 테시투라를 시원하게 소화함. 리듬감과 다이나믹 표현이 곡의 청량한 질주감을 극대화함."
+        }
+      }
+    },
+    "4nVjnxK4j0c": {
+      "scoredAt": "2026-12-10T22:18:21Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "arahashi-tabi": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9,
+            "rhythm": 8.9,
+            "range": 8.6,
+            "volume": 8.3,
+            "tone": 9.3,
+            "technique": 8.6,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "밝고 청량한 고유의 음색과 경쾌한 리듬감이 곡의 희망찬 테마를 잘 살렸으며, 안정적인 믹스보이스와 자연스러운 프레이징 처리가 돋보입니다."
         }
       }
     },
@@ -1371,6 +1394,29 @@
         }
       }
     },
+    "pgxzbTzvYdY": {
+      "scoredAt": "2026-12-10T22:18:21Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9,
+            "rhythm": 9.2,
+            "range": 9.1,
+            "volume": 8.9,
+            "tone": 9.1,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포와 높은 테시투라의 록 넘버를 흔들림 없는 딕션과 탄탄한 고음 벨팅으로 소화함. 샤우팅성 악센트와 펑키한 리듬 처리가 곡의 폭발적 에너지와 잘 맞물림."
+        }
+      }
+    },
     "qv_VVUJOt0M": {
       "scoredAt": "2026-12-05T12:49:14Z",
       "model": "gemini-flash-latest",
@@ -1626,6 +1672,29 @@
           },
           "confidence": "high",
           "rationale": "덴파송 특유의 빠른 딕션과 통통 튀는 리듬감을 개성적인 미성으로 훌륭히 소화함. 발성은 가볍고 캐릭터 연기 위주이나 곡에 최적화된 귀여운 표현력과 정확한 박자감이 돋보임."
+        }
+      }
+    },
+    "zxVe7IxFbgU": {
+      "scoredAt": "2026-12-10T22:18:21Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 8.9,
+            "rhythm": 9.3,
+            "range": 8.8,
+            "volume": 8.5,
+            "tone": 9.3,
+            "technique": 8.6,
+            "expression": 9.2,
+            "breath": 8.4,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포와 잦은 도약의 난곡임에도 3D 안무와 함께 정확한 박자감과 또렷한 딕션을 유지함. 특유의 밝고 통통 튀는 음색과 넘치는 활력으로 곡의 매력을 훌륭히 살려냄."
         }
       }
     }
