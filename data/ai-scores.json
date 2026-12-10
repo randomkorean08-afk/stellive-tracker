@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-10T03:33:11Z",
+  "updatedAt": "2026-12-10T05:33:11Z",
   "usage": {
     "2026-12-04": {
       "seconds": 1200,
@@ -30,8 +30,8 @@
       "requests": 6
     },
     "2026-12-10": {
-      "seconds": 300,
-      "requests": 1
+      "seconds": 600,
+      "requests": 2
     }
   },
   "videos": {
@@ -94,6 +94,29 @@
           },
           "confidence": "high",
           "rationale": "단단한 중저음 발성과 깔끔한 딕션으로 곡의 리듬감을 완벽히 견인하며, 시니컬한 가사 뉘앙스를 매력적인 음색으로 훌륭히 전달했습니다."
+        }
+      }
+    },
+    "39_zaFVluAw": {
+      "scoredAt": "2026-12-10T05:33:11Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "arahashi-tabi": {
+          "items": {
+            "vocalization": 12.8,
+            "pitch": 8.9,
+            "rhythm": 9,
+            "range": 8.4,
+            "volume": 8.2,
+            "tone": 9.2,
+            "technique": 8.5,
+            "expression": 8.9,
+            "breath": 8.5,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 사랑스럽고 청량한 음색이 곡의 발랄한 무드와 잘 어우러지며, 빠른 템포의 당김음과 또렷한 딕션을 통통 튀는 탄력적인 리듬감으로 깔끔하게 소화했습니다."
         }
       }
     },
