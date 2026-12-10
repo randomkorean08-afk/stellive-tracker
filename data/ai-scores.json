@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-10T05:33:11Z",
+  "updatedAt": "2026-12-10T11:32:22Z",
   "usage": {
     "2026-12-04": {
       "seconds": 1200,
@@ -30,11 +30,34 @@
       "requests": 6
     },
     "2026-12-10": {
-      "seconds": 600,
-      "requests": 2
+      "seconds": 2100,
+      "requests": 6
     }
   },
   "videos": {
+    "2Vbktv5zLgc": {
+      "scoredAt": "2026-12-10T11:32:22Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 8.9,
+            "rhythm": 9,
+            "range": 8.8,
+            "volume": 8.6,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9,
+            "breath": 8.8,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "3D 라이브 무대에서 안무를 소화하면서도 특유의 청량하고 매력적인 음색, 정확한 음정과 탄탄한 리듬감, 안정적인 고음 믹스 발성을 흔들림 없이 유지함."
+        }
+      }
+    },
     "2h-xow2kpDs": {
       "scoredAt": "2026-12-04T04:13:09Z",
       "model": "gemini-flash-latest",
@@ -782,6 +805,29 @@
         }
       }
     },
+    "VTTQJNcmlD0": {
+      "scoredAt": "2026-12-10T11:32:22Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9.1,
+            "rhythm": 9,
+            "range": 8.5,
+            "volume": 8.3,
+            "tone": 9.4,
+            "technique": 8.8,
+            "expression": 9.3,
+            "breath": 8.9,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 포근한 음색과 섬세한 숨결 조절로 곡의 따스한 서사를 극대화함. 속삭이듯 부드러운 벌스부터 청량하게 터지는 후렴까지 안정적인 피치와 공명 전환이 돋보임."
+        }
+      }
+    },
     "VuyZF2VYAfU": {
       "scoredAt": "2026-12-05T08:13:06Z",
       "model": "gemini-flash-latest",
@@ -1003,6 +1049,29 @@
         }
       }
     },
+    "_t4OxKtCHrg": {
+      "scoredAt": "2026-12-10T11:32:22Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.7,
+            "pitch": 9.3,
+            "rhythm": 9.4,
+            "range": 9.2,
+            "volume": 9.1,
+            "tone": 9.4,
+            "technique": 9.1,
+            "expression": 9.3,
+            "breath": 9.1,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포와 촘촘한 16분음표 딕션을 탄력 있는 리듬감으로 완벽히 소화하며, 높은 테시투라의 후렴구에서도 탄탄한 믹스 보이스와 선명하고 흡입력 있는 음색을 보여줍니다."
+        }
+      }
+    },
     "blFr5w6o2jQ": {
       "scoredAt": "2026-12-05T15:37:50Z",
       "model": "gemini-flash-latest",
@@ -1092,6 +1161,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 청량하고 달콤한 미성이 곡의 분위기와 잘 어우러지며, 경쾌한 리듬감과 매끄러운 중고음 처리가 돋보입니다."
+        }
+      }
+    },
+    "f7uaxrWNIdE": {
+      "scoredAt": "2026-12-10T11:32:22Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "neneko-mashiro": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9.1,
+            "rhythm": 9.3,
+            "range": 8.5,
+            "volume": 8.3,
+            "tone": 9.5,
+            "technique": 9.1,
+            "expression": 9.4,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포의 덴파송에 맞춘 타이트한 딕션과 리듬감, 캐릭터성이 극대화된 톤과 대사 파트의 멘헤라적 감정 연출이 탁월하나, 장르 특성상 성량 폭과 음역대는 다소 한정적임."
         }
       }
     },
