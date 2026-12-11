@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-11T00:00:21Z",
+  "updatedAt": "2026-12-11T03:28:00Z",
   "usage": {
     "2026-12-05": {
       "seconds": 11400,
@@ -30,8 +30,8 @@
       "requests": 9
     },
     "2026-12-11": {
-      "seconds": 1800,
-      "requests": 4
+      "seconds": 2100,
+      "requests": 5
     }
   },
   "videos": {
@@ -788,6 +788,45 @@
           },
           "confidence": "high",
           "rationale": "King Gnu 특유의 묵직한 록 그루브를 깃발 퍼포먼스와 함께 흔들림 없이 소화함. 단단한 중저음 발성과 에너지 넘치는 성량, 라이브 전달력이 매우 뛰어남."
+        }
+      }
+    },
+    "Rn7Vns5RJIk": {
+      "scoredAt": "2026-12-11T03:28:00Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9,
+            "rhythm": 9.1,
+            "range": 8.6,
+            "volume": 8.7,
+            "tone": 9.1,
+            "technique": 8.8,
+            "expression": 9,
+            "breath": 8.7,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "단단하면서도 귀여운 톤으로 안정적인 피치와 박자감을 유지하며, 듀엣 파트에서도 매력적인 음색 조화를 잘 이끌어냄."
+        },
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.5,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.8,
+            "volume": 8.7,
+            "tone": 9.3,
+            "technique": 9,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 발랄한 음색으로 빠른 템포의 대화체 프레이즈를 완벽히 소화하며 뛰어난 리듬감과 캐릭터 표현력을 보여줌."
         }
       }
     },
