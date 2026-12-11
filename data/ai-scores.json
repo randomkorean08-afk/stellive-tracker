@@ -3,12 +3,8 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-10T22:18:21Z",
+  "updatedAt": "2026-12-11T00:00:21Z",
   "usage": {
-    "2026-12-04": {
-      "seconds": 1200,
-      "requests": 4
-    },
     "2026-12-05": {
       "seconds": 11400,
       "requests": 33
@@ -32,6 +28,10 @@
     "2026-12-10": {
       "seconds": 3300,
       "requests": 9
+    },
+    "2026-12-11": {
+      "seconds": 1800,
+      "requests": 4
     }
   },
   "videos": {
@@ -327,6 +327,45 @@
         }
       }
     },
+    "BXAuMEpIJjw": {
+      "scoredAt": "2026-12-11T00:00:21Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "neneko-mashiro": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 8.9,
+            "rhythm": 9.3,
+            "range": 8.7,
+            "volume": 8.8,
+            "tone": 9.4,
+            "technique": 8.8,
+            "expression": 9.4,
+            "breath": 8.8,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "보컬로이드 풍 빠른 템포와 촘촘한 가사를 흔들림 없이 소화하며, 특유의 귀엽고 얄미운 톤과 장난기 넘치는 뉘앙스를 입체적으로 구현함."
+        },
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9,
+            "rhythm": 9.2,
+            "range": 8.8,
+            "volume": 8.9,
+            "tone": 9.2,
+            "technique": 8.8,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "선명하고 단단한 발성으로 빠른 비트 속 음정과 리듬을 깔끔하게 유지하며, 곡 특유의 도발적이고 쿨한 표현을 안정적으로 전달함."
+        }
+      }
+    },
     "CokAlegAnsM": {
       "scoredAt": "2026-12-09T00:58:52Z",
       "model": "gemini-flash-latest",
@@ -439,6 +478,45 @@
           },
           "confidence": "high",
           "rationale": "동양풍 발라드의 신비롭고 몽환적인 무드를 극대화하는 맑은 음색과 유려한 두성·가성 전환, 섬세한 호흡 제어와 서정적인 감정선 표현이 매우 뛰어남."
+        }
+      }
+    },
+    "GhHcaH6bAHQ": {
+      "scoredAt": "2026-12-11T00:00:21Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9,
+            "rhythm": 9.2,
+            "range": 8.7,
+            "volume": 8.8,
+            "tone": 9.1,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "단단한 성대 접촉과 선명한 톤 프로젝션으로 록 사운드를 시원하게 뚫고 나오며, 엣지 있는 어택과 정확한 비트감으로 벌스를 훌륭히 견인함."
+        },
+        "ayatsuno-yuni": {
+          "items": {
+            "vocalization": 12.7,
+            "pitch": 8.7,
+            "rhythm": 9.1,
+            "range": 8.4,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.5,
+            "expression": 9.1,
+            "breath": 8.5,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 키치하고 통통 튀는 음색이 곡의 장난스러운 무드와 완벽히 맞물리며, 빠른 일본어 딕션과 엇박 리듬을 탄력 있게 소화함."
         }
       }
     },
@@ -1506,6 +1584,52 @@
           },
           "confidence": "high",
           "rationale": "AliA 특유의 높은 고음 테시투라를 맑고 청량한 톤과 안정된 발성으로 막힘없이 소화하며, 후렴구의 벅차오르는 감정선과 타이트한 리듬 처리가 뛰어납니다."
+        }
+      }
+    },
+    "tZQOhC9Ktas": {
+      "scoredAt": "2026-12-11T00:00:21Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.5,
+            "pitch": 9.2,
+            "rhythm": 9.4,
+            "range": 8.9,
+            "volume": 8.9,
+            "tone": 9.3,
+            "technique": 9.2,
+            "expression": 9.2,
+            "breath": 9,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "소연 파트 특유의 날카로운 랩 딕션과 탄력적인 그루브를 완벽히 소화하며, 보컬 멜로디 구간에서도 단단한 믹스 보이스와 안정적인 피치 컨트롤을 보여줌."
+        }
+      }
+    },
+    "u5Ud4h9K8gs": {
+      "scoredAt": "2026-12-11T00:00:21Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "ayatsuno-yuni": {
+          "items": {
+            "vocalization": 12.3,
+            "pitch": 8.8,
+            "rhythm": 9,
+            "range": 8.1,
+            "volume": 8,
+            "tone": 9.4,
+            "technique": 8.5,
+            "expression": 9.1,
+            "breath": 8.4,
+            "live": 4.1
+          },
+          "confidence": "medium",
+          "rationale": "'CHEWING LUV' 무대에서 특유의 통통 튀는 독보적인 음색과 박자감 넘치는 딕션이 돋보입니다. 가벼운 발성 속에서도 곡의 달콤하고 발랄한 매력을 극대화했습니다."
         }
       }
     },
