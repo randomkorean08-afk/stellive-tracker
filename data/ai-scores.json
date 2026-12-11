@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-11T03:28:00Z",
+  "updatedAt": "2026-12-11T05:26:59Z",
   "usage": {
     "2026-12-05": {
       "seconds": 11400,
@@ -30,8 +30,8 @@
       "requests": 9
     },
     "2026-12-11": {
-      "seconds": 2100,
-      "requests": 5
+      "seconds": 3000,
+      "requests": 7
     }
   },
   "videos": {
@@ -209,6 +209,29 @@
           },
           "confidence": "high",
           "rationale": "밝고 청량한 고유의 음색과 경쾌한 리듬감이 곡의 희망찬 테마를 잘 살렸으며, 안정적인 믹스보이스와 자연스러운 프레이징 처리가 돋보입니다."
+        }
+      }
+    },
+    "52c6CGaZBD8": {
+      "scoredAt": "2026-12-11T05:26:59Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.3,
+            "range": 8.5,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "곡 특유의 통통 튀는 캐릭터 보이스와 빠른 딕션을 깔끔한 리듬감과 정확한 음정으로 귀엽게 소화함."
         }
       }
     },
@@ -579,6 +602,29 @@
           },
           "confidence": "high",
           "rationale": "단단하고 명료한 발성과 발랄한 에너지를 바탕으로, 빠른 16분음표 랩과 대사 파트의 악센트를 쫀득하고 정확한 타이밍으로 살림."
+        }
+      }
+    },
+    "L_QZzYfB9Ro": {
+      "scoredAt": "2026-12-11T05:26:59Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 8.9,
+            "rhythm": 9,
+            "range": 8.6,
+            "volume": 8.3,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "곡의 애틋한 무드에 최적화된 청아하고 독보적인 음색이 돋보이며, 3D 무대 중에도 섬세한 호흡 제어와 안정적인 음정으로 원곡의 서정적 감정선을 탁월하게 살려냄."
         }
       }
     },
