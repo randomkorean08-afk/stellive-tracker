@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-12T11:58:04Z",
+  "updatedAt": "2026-12-12T13:01:25Z",
   "usage": {
     "2026-12-06": {
       "seconds": 4500,
@@ -30,8 +30,8 @@
       "requests": 9
     },
     "2026-12-12": {
-      "seconds": 6900,
-      "requests": 19
+      "seconds": 7800,
+      "requests": 22
     }
   },
   "videos": {
@@ -529,6 +529,29 @@
           },
           "confidence": "high",
           "rationale": "뮤지컬 넘버에 최적화된 청아하고 사랑스러운 음색과 발랄한 연기력이 돋보이며, 안정적인 성구 전환과 섬세한 프레이징으로 곡의 서사를 완벽히 소화함."
+        }
+      }
+    },
+    "DHG3s8GF1DM": {
+      "scoredAt": "2026-12-12T13:01:25Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.9,
+            "pitch": 9.3,
+            "rhythm": 9.2,
+            "range": 9.3,
+            "volume": 9.1,
+            "tone": 9.4,
+            "technique": 9.1,
+            "expression": 9.4,
+            "breath": 9.1,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "고음역 후렴에서도 성대 접촉과 공명 배치가 탄탄하며, 섬세한 벌스와 폭발적인 클라이맥스의 다이나믹 대비 및 곡의 벅차오르는 서사 전달력이 매우 뛰어남."
         }
       }
     },
@@ -1613,6 +1636,29 @@
         }
       }
     },
+    "cWnykOC5b_c": {
+      "scoredAt": "2026-12-12T13:01:25Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.2,
+            "rhythm": 9.3,
+            "range": 8.9,
+            "volume": 8.7,
+            "tone": 9.3,
+            "technique": 9,
+            "expression": 9.1,
+            "breath": 8.8,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포와 촘촘한 가사 배치의 곡을 타이트한 리듬감과 깔끔한 음정으로 완벽히 소화함. 맑고 세련된 음색 질감과 고음역 전환의 유연함, 시니컬한 정서 표현이 돋보임."
+        }
+      }
+    },
     "dhudKbeIMJg": {
       "scoredAt": "2026-12-09T10:42:04Z",
       "model": "gemini-flash-latest",
@@ -1932,6 +1978,29 @@
           },
           "confidence": "high",
           "rationale": "빠른 템포와 높은 테시투라의 록 넘버를 흔들림 없는 딕션과 탄탄한 고음 벨팅으로 소화함. 샤우팅성 악센트와 펑키한 리듬 처리가 곡의 폭발적 에너지와 잘 맞물림."
+        }
+      }
+    },
+    "prBtBX0wGxc": {
+      "scoredAt": "2026-12-12T13:01:25Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "arahashi-tabi": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9,
+            "rhythm": 8.9,
+            "range": 8.5,
+            "volume": 8.2,
+            "tone": 9.2,
+            "technique": 8.7,
+            "expression": 9,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 따뜻하고 공기감 있는 음색으로 원곡의 칠(chill)한 그루브를 훌륭히 살림. 절제된 벤딩과 섬세한 프레이징, 자연스러운 성구 전환으로 서정적인 곡 분위기를 완성함."
         }
       }
     },
