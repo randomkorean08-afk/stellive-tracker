@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-12T13:01:25Z",
+  "updatedAt": "2026-12-12T14:56:48Z",
   "usage": {
     "2026-12-06": {
       "seconds": 4500,
@@ -30,8 +30,8 @@
       "requests": 9
     },
     "2026-12-12": {
-      "seconds": 7800,
-      "requests": 22
+      "seconds": 8400,
+      "requests": 24
     }
   },
   "videos": {
@@ -686,6 +686,29 @@
         }
       }
     },
+    "IoBUWPQ3dwc": {
+      "scoredAt": "2026-12-12T14:56:48Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9,
+            "rhythm": 8.9,
+            "range": 8.6,
+            "volume": 8.3,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "우타다 히카루 특유의 몽환적 그루브와 호흡 섞인 미성을 매력적으로 소화함. 가성과 진성 전환이 매끄럽고 감정선과 섬세한 뉘앙스 표현력이 돋보임."
+        }
+      }
+    },
     "JLM7z8afU4s": {
       "scoredAt": "2026-12-05T09:44:42Z",
       "model": "gemini-flash-latest",
@@ -1051,6 +1074,29 @@
           },
           "confidence": "high",
           "rationale": "곡의 통통 튀는 캐릭터성을 극대화한 독창적 음색과 정교한 리듬 딕션이 인상적이며, 낭독조와 멜로디 라인을 유연하게 오가는 뛰어난 표현력을 보여줌."
+        }
+      }
+    },
+    "RLKm8ymJPlo": {
+      "scoredAt": "2026-12-12T14:56:48Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.4,
+            "pitch": 9.2,
+            "rhythm": 9.4,
+            "range": 8.7,
+            "volume": 8.7,
+            "tone": 9.3,
+            "technique": 9.1,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포의 밀집된 가사 속에서도 리듬감과 딕션이 타이트하며, 능청스러운 보컬 프라이와 트렌디한 음색 운용으로 곡 특유의 시니컬한 감성을 훌륭하게 살렸습니다."
         }
       }
     },
