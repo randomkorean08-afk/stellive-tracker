@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-12T16:56:40Z",
+  "updatedAt": "2026-12-12T17:56:23Z",
   "usage": {
     "2026-12-06": {
       "seconds": 4500,
@@ -30,8 +30,8 @@
       "requests": 9
     },
     "2026-12-12": {
-      "seconds": 8700,
-      "requests": 25
+      "seconds": 9000,
+      "requests": 26
     }
   },
   "videos": {
@@ -1297,6 +1297,45 @@
           },
           "confidence": "high",
           "rationale": "곡의 집착적인 콘셉트를 살린 서늘한 톤 변주와 속삭임, 웃음소리 등의 연기적 표현력이 탁월하며 빠른 템포의 싱코페이션 딕션과 피치가 매우 정교함."
+        }
+      }
+    },
+    "UcFBb927-kU": {
+      "scoredAt": "2026-12-12T17:56:23Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.5,
+            "pitch": 9.2,
+            "rhythm": 9.2,
+            "range": 8.9,
+            "volume": 8.9,
+            "tone": 9.2,
+            "technique": 8.9,
+            "expression": 9.1,
+            "breath": 8.9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "명료한 성대 접촉과 밝은 공명 배치를 바탕으로 팝록 멜로디를 경쾌하고 단단하게 소화함. 박자 분절과 자음 어택이 날렵하며 듀엣 코러스에서도 시원한 에너지와 안정감을 유지함."
+        },
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 8.8,
+            "volume": 8.4,
+            "tone": 9.4,
+            "technique": 8.8,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 몽환적이고 부드러운 음색이 곡의 카구야 컨셉에 탁월하게 어우러짐. 공기감을 머금은 발성이지만 음정 중심이 또렷하며 섬세한 감정 완급과 끝음 호흡 처리가 돋보임."
         }
       }
     },
