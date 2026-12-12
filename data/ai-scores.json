@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-12T17:56:23Z",
+  "updatedAt": "2026-12-12T23:57:08Z",
   "usage": {
     "2026-12-06": {
       "seconds": 4500,
@@ -30,8 +30,8 @@
       "requests": 9
     },
     "2026-12-12": {
-      "seconds": 9000,
-      "requests": 26
+      "seconds": 9600,
+      "requests": 27
     }
   },
   "videos": {
@@ -1336,6 +1336,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 몽환적이고 부드러운 음색이 곡의 카구야 컨셉에 탁월하게 어우러짐. 공기감을 머금은 발성이지만 음정 중심이 또렷하며 섬세한 감정 완급과 끝음 호흡 처리가 돋보임."
+        }
+      }
+    },
+    "VEVY72AA_Jk": {
+      "scoredAt": "2026-12-12T23:57:08Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "neneko-mashiro": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9,
+            "rhythm": 9.2,
+            "range": 8.6,
+            "volume": 8.5,
+            "tone": 9.5,
+            "technique": 8.7,
+            "expression": 9.3,
+            "breath": 8.7,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "3D 안무를 격렬하게 소화하면서도 고유의 사랑스러운 캐릭터 톤과 정확한 박자감, 안정적인 피치로 빠른 템포의 아이돌 팝을 생동감 넘치게 완주함."
         }
       }
     },
