@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-12T10:54:45Z",
+  "updatedAt": "2026-12-12T11:58:04Z",
   "usage": {
     "2026-12-06": {
       "seconds": 4500,
@@ -30,8 +30,8 @@
       "requests": 9
     },
     "2026-12-12": {
-      "seconds": 4800,
-      "requests": 13
+      "seconds": 6900,
+      "requests": 19
     }
   },
   "videos": {
@@ -281,6 +281,29 @@
         }
       }
     },
+    "5rQSMZLi5z4": {
+      "scoredAt": "2026-12-12T11:58:04Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9,
+            "rhythm": 8.9,
+            "range": 8.5,
+            "volume": 8.2,
+            "tone": 9.2,
+            "technique": 8.7,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "투명하고 따뜻한 미성을 바탕으로 곡의 애절한 서사를 섬세하게 표현함. 가성과 진성을 오가는 성구 전환이 매끄럽고 정갈한 음정 및 호흡 조절이 돋보임."
+        }
+      }
+    },
     "8lD-6Xyq4Lg": {
       "scoredAt": "2026-12-04T22:47:35Z",
       "model": "gemini-flash-latest",
@@ -460,6 +483,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 맑고 청아한 미성이 곡의 서정적인 감성과 완벽하게 어우러지며, 매끄러운 성구 전환과 섬세한 호흡 및 끝음 처리를 통해 아련한 서사를 훌륭하게 살려냈습니다."
+        }
+      }
+    },
+    "CU8hsIhmkwc": {
+      "scoredAt": "2026-12-12T11:58:04Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.9,
+            "pitch": 9.3,
+            "rhythm": 9.2,
+            "range": 9.1,
+            "volume": 9,
+            "tone": 9.5,
+            "technique": 9.1,
+            "expression": 9.4,
+            "breath": 9.1,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "도약이 많은 멜로디를 맑고 호소력 짙은 음색과 유려한 성구 전환으로 소화하며, 섬세한 다이나믹 조절로 곡의 아련한 서사를 훌륭하게 전달함."
         }
       }
     },
@@ -784,6 +830,29 @@
           },
           "confidence": "high",
           "rationale": "맑고 청아한 음색으로 DAOKO 파트의 몽환적 감성을 섬세하게 살렸으며, 고음역에서도 부드러운 가성과 믹스 전환을 안정적으로 구현함."
+        }
+      }
+    },
+    "LxqwR1KE81o": {
+      "scoredAt": "2026-12-12T11:58:04Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9.1,
+            "rhythm": 9,
+            "range": 8.6,
+            "volume": 8.3,
+            "tone": 9.3,
+            "technique": 8.6,
+            "expression": 9,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 청량하고 맑은 음색이 곡의 밝고 모험적인 테마와 완벽히 어우러짐. 빠른 템포와 촘촘한 프레이징에서도 리듬과 딕션이 정교하며 통통 튀는 생동감 있는 표현력이 뛰어남."
         }
       }
     },
@@ -1259,6 +1328,29 @@
         }
       }
     },
+    "Xo1Q-RPAk2c": {
+      "scoredAt": "2026-12-12T11:58:04Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "sakihane-fuya": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.8,
+            "volume": 8.8,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "통통 튀는 빠른 템포와 촘촘한 딕션 속에서도 안정적인 피치와 리듬감을 선보이며, 캐릭터성과 밝은 에너지를 극대화한 매력적인 보컬을 들려줌."
+        }
+      }
+    },
     "YXIz7U42pgk": {
       "scoredAt": "2026-12-06T08:10:11Z",
       "model": "gemini-flash-latest",
@@ -1587,6 +1679,29 @@
           },
           "confidence": "high",
           "rationale": "빠른 템포의 덴파송에 맞춘 타이트한 딕션과 리듬감, 캐릭터성이 극대화된 톤과 대사 파트의 멘헤라적 감정 연출이 탁월하나, 장르 특성상 성량 폭과 음역대는 다소 한정적임."
+        }
+      }
+    },
+    "fLLX2R-RwVE": {
+      "scoredAt": "2026-12-12T11:58:04Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.2,
+            "rhythm": 9.3,
+            "range": 9.1,
+            "volume": 9,
+            "tone": 9.4,
+            "technique": 9.1,
+            "expression": 9.4,
+            "breath": 9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포의 록 사운드 위에서 청량하면서도 단단한 믹스보이스와 정확한 딕션을 발휘함. 후렴 고음역의 감정선 빌드업과 폭발적인 다이나믹 표현력이 뛰어남."
         }
       }
     },
@@ -1978,6 +2093,29 @@
           },
           "confidence": "high",
           "rationale": "요루시카 특유의 아련하고 청량한 감성을 맑은 음색과 유려한 가진성 전환으로 완성도 높게 풀어냄. 잔잔함 속 섬세한 강약 조절과 안정적인 리듬감이 돋보임."
+        }
+      }
+    },
+    "uVtfLhN38v0": {
+      "scoredAt": "2026-12-12T11:58:04Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 8.9,
+            "rhythm": 9.1,
+            "range": 9,
+            "volume": 8.9,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "호흡 소모가 극심한 록 트랙 '숨바꼭질'을 3D 안무와 함께 안정적으로 소화함. 특유의 맑고 선명한 톤과 탄탄한 믹스보이스 고음 지지력, 타이트한 리듬감이 돋보임."
         }
       }
     },
