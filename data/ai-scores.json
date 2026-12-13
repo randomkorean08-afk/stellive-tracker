@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-13T22:56:37Z",
+  "updatedAt": "2026-12-13T23:53:04Z",
   "usage": {
     "2026-12-07": {
       "seconds": 300,
@@ -30,8 +30,8 @@
       "requests": 27
     },
     "2026-12-13": {
-      "seconds": 9900,
-      "requests": 26
+      "seconds": 10200,
+      "requests": 27
     }
   },
   "videos": {
@@ -2445,6 +2445,29 @@
           },
           "confidence": "high",
           "rationale": "빠른 템포와 당김음 리듬을 탄력 있게 소화하며, 특유의 청량하고 밝은 음색과 깔끔한 두성·믹스 전환으로 곡의 긍정적인 에너지를 완성도 높게 전달함."
+        }
+      }
+    },
+    "jyU6GkzD2CA": {
+      "scoredAt": "2026-12-13T23:53:04Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.4,
+            "pitch": 9.1,
+            "rhythm": 9.4,
+            "range": 8.8,
+            "volume": 8.6,
+            "tone": 9.3,
+            "technique": 9.1,
+            "expression": 9.5,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "곡 특유의 익살스럽고 기괴한 라쿠고풍 리듬과 대사조 프레이징을 쫀득한 딕션과 입체적인 캐릭터 연기력으로 완벽히 소화함. 박자 밀당과 표현 디테일이 매우 뛰어남."
         }
       }
     },
