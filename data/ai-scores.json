@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-13T18:57:55Z",
+  "updatedAt": "2026-12-13T22:56:37Z",
   "usage": {
     "2026-12-07": {
       "seconds": 300,
@@ -30,8 +30,8 @@
       "requests": 27
     },
     "2026-12-13": {
-      "seconds": 9600,
-      "requests": 25
+      "seconds": 9900,
+      "requests": 26
     }
   },
   "videos": {
@@ -1787,6 +1787,29 @@
           },
           "confidence": "high",
           "rationale": "Aimer 특유의 공기감과 깊은 울림을 매력적인 톤으로 훌륭히 소화했으며, 절절한 감정선 빌드업과 후렴 고음의 테크닉 및 호소력 짙은 표현력이 돋보입니다."
+        }
+      }
+    },
+    "WykYeuqGxh8": {
+      "scoredAt": "2026-12-13T22:56:37Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.2,
+            "range": 8.8,
+            "volume": 8.4,
+            "tone": 9.5,
+            "technique": 8.9,
+            "expression": 9.4,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 사랑스러운 음색으로 곡의 풋풋한 서사를 완벽히 살렸으며, 빠른 템포와 높은 음역대에서도 가볍고 산뜻한 발성과 안정적인 피치감을 유지함."
         }
       }
     },
