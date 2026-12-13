@@ -3,12 +3,8 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-12T23:57:08Z",
+  "updatedAt": "2026-12-13T01:23:08Z",
   "usage": {
-    "2026-12-06": {
-      "seconds": 4500,
-      "requests": 14
-    },
     "2026-12-07": {
       "seconds": 300,
       "requests": 1
@@ -32,6 +28,10 @@
     "2026-12-12": {
       "seconds": 9600,
       "requests": 27
+    },
+    "2026-12-13": {
+      "seconds": 300,
+      "requests": 1
     }
   },
   "videos": {
@@ -301,6 +301,45 @@
           },
           "confidence": "high",
           "rationale": "투명하고 따뜻한 미성을 바탕으로 곡의 애절한 서사를 섬세하게 표현함. 가성과 진성을 오가는 성구 전환이 매끄럽고 정갈한 음정 및 호흡 조절이 돋보임."
+        }
+      }
+    },
+    "5uOxZswwBx4": {
+      "scoredAt": "2026-12-13T01:23:08Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 12.6,
+            "pitch": 9,
+            "rhythm": 9.1,
+            "range": 8.4,
+            "volume": 8.3,
+            "tone": 9.2,
+            "technique": 8.6,
+            "expression": 9.3,
+            "breath": 8.6,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "명료한 톤과 또렷한 성대 접촉으로 경쾌한 비트에 밀리지 않는 타격감 있는 프레이징을 구사하며, 장난기 넘치고 몰입감 높은 메이드 캐릭터 연기 표현력이 인상적입니다."
+        },
+        "neneko-mashiro": {
+          "items": {
+            "vocalization": 12.3,
+            "pitch": 8.9,
+            "rhythm": 9.1,
+            "range": 8.3,
+            "volume": 8.1,
+            "tone": 9.3,
+            "technique": 8.5,
+            "expression": 9.3,
+            "breath": 8.5,
+            "live": 4
+          },
+          "confidence": "high",
+          "rationale": "특유의 사랑스러운 캐릭터 톤과 높은 음역대의 귀여운 발성이 돋보이며, 빠른 템포의 전파계 아이돌 가사를 또렷하고 발랄한 딕션과 표현력으로 훌륭히 살려냈습니다."
         }
       }
     },
