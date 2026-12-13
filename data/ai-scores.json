@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-13T11:08:00Z",
+  "updatedAt": "2026-12-13T12:58:13Z",
   "usage": {
     "2026-12-07": {
       "seconds": 300,
@@ -30,8 +30,8 @@
       "requests": 27
     },
     "2026-12-13": {
-      "seconds": 6300,
-      "requests": 17
+      "seconds": 8400,
+      "requests": 22
     }
   },
   "videos": {
@@ -363,6 +363,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 사랑스러운 캐릭터 톤과 높은 음역대의 귀여운 발성이 돋보이며, 빠른 템포의 전파계 아이돌 가사를 또렷하고 발랄한 딕션과 표현력으로 훌륭히 살려냈습니다."
+        }
+      }
+    },
+    "7idkUwtf-0I": {
+      "scoredAt": "2026-12-13T12:58:13Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 8.7,
+            "volume": 8.3,
+            "tone": 9.5,
+            "technique": 9,
+            "expression": 9.3,
+            "breath": 9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 몽환적이고 맑은 위스퍼 톤과 섬세한 감정선이 돋보이며, 부드러운 가성 전환과 서정적인 프레이징을 완성도 높게 구현함."
         }
       }
     },
@@ -784,6 +807,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 키치하고 통통 튀는 음색이 곡의 장난스러운 무드와 완벽히 맞물리며, 빠른 일본어 딕션과 엇박 리듬을 탄력 있게 소화함."
+        }
+      }
+    },
+    "I8hFyN32Ysk": {
+      "scoredAt": "2026-12-13T12:58:13Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.7,
+            "volume": 8.4,
+            "tone": 9.2,
+            "technique": 8.6,
+            "expression": 9,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포와 촘촘한 가사 밀도를 명확한 딕션과 타이트한 리듬감으로 훌륭히 소화함. 청량하고 매력적인 고유 음색과 후렴구의 직진성 있는 에너지 표현이 돋보임."
         }
       }
     },
@@ -1875,6 +1921,29 @@
         }
       }
     },
+    "_4Pv7kBbT-4": {
+      "scoredAt": "2026-12-13T12:58:13Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9.1,
+            "rhythm": 9.3,
+            "range": 8.9,
+            "volume": 8.6,
+            "tone": 9.4,
+            "technique": 9,
+            "expression": 9.5,
+            "breath": 8.9,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포의 아이돌 곡을 청량하고 사랑스러운 음색, 정확한 피치와 탄력 있는 리듬으로 소화함. 3D 라이브 환경에서도 흔들림 없는 호흡과 무대 장악력, 몰입도 높은 표현력이 돋보임."
+        }
+      }
+    },
     "_Ek8LoDlsTk": {
       "scoredAt": "2026-12-05T09:44:42Z",
       "model": "gemini-flash-latest",
@@ -2049,6 +2118,29 @@
           },
           "confidence": "high",
           "rationale": "곡의 나른하고 독특한 감성을 살린 개성적인 톤과 리듬감이 돋보이며, 안정된 가벼운 믹스로 장르적 어법을 매끄럽게 소화함."
+        }
+      }
+    },
+    "bohC14KnON0": {
+      "scoredAt": "2026-12-13T12:58:13Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9.1,
+            "rhythm": 9.3,
+            "range": 8.9,
+            "volume": 8.5,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.1,
+            "breath": 8.9,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 청량한 음색으로 빠른 템포의 멜로디와 딕션을 정확히 소화했으며, 3D 무대 안무를 소화하면서도 고음과 호흡의 안정성을 훌륭하게 유지함."
         }
       }
     },
@@ -2302,6 +2394,29 @@
           },
           "confidence": "high",
           "rationale": "빠른 템포의 보컬로이드 곡에 맞춘 앙칼지고 개성 넘치는 톤과 타이트한 리듬 처리가 돋보이며, 장난기 가득한 대사 처리와 빠른 딕션 전환을 매력적으로 살려냈습니다."
+        }
+      }
+    },
+    "lBtlpVXmbYY": {
+      "scoredAt": "2026-12-13T12:58:13Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 8.9,
+            "rhythm": 9.1,
+            "range": 8.8,
+            "volume": 8.3,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 8.9,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "맑고 개성 있는 서정적 미성이 돋보이며, 빠른 템포와 촘촘한 가사 리듬을 안정적으로 소화함. 고음부에서 다소 가벼워지나 곡 분위기와 음색의 조화가 뛰어남."
         }
       }
     },
