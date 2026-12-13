@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-13T01:23:08Z",
+  "updatedAt": "2026-12-13T07:43:53Z",
   "usage": {
     "2026-12-07": {
       "seconds": 300,
@@ -30,8 +30,8 @@
       "requests": 27
     },
     "2026-12-13": {
-      "seconds": 300,
-      "requests": 1
+      "seconds": 900,
+      "requests": 2
     }
   },
   "videos": {
@@ -1964,6 +1964,29 @@
           },
           "confidence": "high",
           "rationale": "캐릭터성이 돋보이는 밝고 깜찍한 음색과 통통 튀는 리듬감이 곡에 잘 녹아들며, 깔끔한 딕션과 경쾌한 추임새로 곡 특유의 흥겨운 분위기를 생동감 있게 완성했습니다."
+        }
+      }
+    },
+    "jFF_fNhYua0": {
+      "scoredAt": "2026-12-13T07:43:53Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "arahashi-tabi": {
+          "items": {
+            "vocalization": 12.5,
+            "pitch": 8.7,
+            "rhythm": 8.7,
+            "range": 8.3,
+            "volume": 8.2,
+            "tone": 9.1,
+            "technique": 8.2,
+            "expression": 8.8,
+            "breath": 8.4,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "특유의 밝고 청량한 음색과 곡의 모험 테마에 어울리는 활기찬 표현력이 돋보이며, 3D 라이브 환경에서도 안정적인 음정과 리듬을 유지함."
         }
       }
     },
