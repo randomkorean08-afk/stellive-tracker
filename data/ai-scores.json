@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-13T14:24:46Z",
+  "updatedAt": "2026-12-13T16:56:38Z",
   "usage": {
     "2026-12-07": {
       "seconds": 300,
@@ -30,8 +30,8 @@
       "requests": 27
     },
     "2026-12-13": {
-      "seconds": 8700,
-      "requests": 23
+      "seconds": 9000,
+      "requests": 24
     }
   },
   "videos": {
@@ -2072,6 +2072,29 @@
           },
           "confidence": "high",
           "rationale": "빠른 템포와 촘촘한 16분음표 딕션을 탄력 있는 리듬감으로 완벽히 소화하며, 높은 테시투라의 후렴구에서도 탄탄한 믹스 보이스와 선명하고 흡입력 있는 음색을 보여줍니다."
+        }
+      }
+    },
+    "aurVmylo4_Y": {
+      "scoredAt": "2026-12-13T16:56:38Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9,
+            "range": 8.8,
+            "volume": 8.5,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "감성적인 곡 분위기에 맞춘 유려한 믹스보이스와 섬세한 숨결 처리가 돋보이며, 후렴구 고음에서도 음정의 정확도와 서사적 다이내믹을 안정적으로 구현함."
         }
       }
     },
