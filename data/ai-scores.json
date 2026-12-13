@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-13T12:58:13Z",
+  "updatedAt": "2026-12-13T14:24:46Z",
   "usage": {
     "2026-12-07": {
       "seconds": 300,
@@ -30,8 +30,8 @@
       "requests": 27
     },
     "2026-12-13": {
-      "seconds": 8400,
-      "requests": 22
+      "seconds": 8700,
+      "requests": 23
     }
   },
   "videos": {
@@ -1200,6 +1200,29 @@
           },
           "confidence": "high",
           "rationale": "몽환적이고 투명한 음색이 곡의 신비로운 분위기와 완벽히 어우러지며, 두성과 가성을 넘나드는 고음 도약 및 섬세한 호흡 제어와 감정선 표현이 매우 뛰어남."
+        }
+      }
+    },
+    "Nmkp68aUw1o": {
+      "scoredAt": "2026-12-13T14:24:46Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.3,
+            "rhythm": 9.3,
+            "range": 9.1,
+            "volume": 8.6,
+            "tone": 9.6,
+            "technique": 9.1,
+            "expression": 9.2,
+            "breath": 9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "맑고 투명한 두성/믹스 발성과 독보적인 청량한 음색으로 난이도 높은 보컬로이드 곡의 빠른 프레이징과 고음역 테시투라를 유려하게 소화함."
         }
       }
     },
