@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-13T23:53:04Z",
+  "updatedAt": "2026-12-14T03:27:52Z",
   "usage": {
     "2026-12-08": {
       "seconds": 300,
@@ -28,6 +28,10 @@
     "2026-12-13": {
       "seconds": 10200,
       "requests": 27
+    },
+    "2026-12-14": {
+      "seconds": 300,
+      "requests": 1
     }
   },
   "videos": {
@@ -1898,6 +1902,29 @@
           },
           "confidence": "high",
           "rationale": "빠른 속도로 몰아치는 고난도 딕션과 리듬을 완벽한 템포감으로 소화함. 곡 특유의 숨 막히는 긴박감과 애절한 감정선을 맑고 날카로운 음색과 다이내믹 대비로 훌륭하게 표현함."
+        }
+      }
+    },
+    "YorjOBy85ck": {
+      "scoredAt": "2026-12-14T03:27:52Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9.1,
+            "rhythm": 9,
+            "range": 8.6,
+            "volume": 8.4,
+            "tone": 9.5,
+            "technique": 8.8,
+            "expression": 9.3,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 포근한 음색이 곡의 계절감과 완벽히 부합하며, 속삭이듯 섬세한 벌스에서 호소력 짙은 후렴으로 이어지는 감정선과 안정적인 믹스보이스 처리가 돋보입니다."
         }
       }
     },
