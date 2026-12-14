@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-14T20:09:43Z",
+  "updatedAt": "2026-12-14T21:52:25Z",
   "usage": {
     "2026-12-08": {
       "seconds": 300,
@@ -30,8 +30,8 @@
       "requests": 27
     },
     "2026-12-14": {
-      "seconds": 2400,
-      "requests": 8
+      "seconds": 3000,
+      "requests": 10
     }
   },
   "videos": {
@@ -386,6 +386,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 사랑스러운 캐릭터 톤과 높은 음역대의 귀여운 발성이 돋보이며, 빠른 템포의 전파계 아이돌 가사를 또렷하고 발랄한 딕션과 표현력으로 훌륭히 살려냈습니다."
+        }
+      }
+    },
+    "6RKyMwilHJ0": {
+      "scoredAt": "2026-12-14T21:52:25Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.3,
+            "rhythm": 9.1,
+            "range": 8.9,
+            "volume": 8.7,
+            "tone": 9.5,
+            "technique": 9,
+            "expression": 9.3,
+            "breath": 9.1,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "서정적인 도입부의 섬세한 숨결부터 후렴의 맑고 단단한 고음 믹스까지 완벽히 소화함. 특유의 투명하고 애절한 음색과 입체적인 감정 빌드업이 돋보이는 완성도 높은 보컬."
         }
       }
     },
@@ -2928,6 +2951,29 @@
           },
           "confidence": "high",
           "rationale": "소연 파트 특유의 날카로운 랩 딕션과 탄력적인 그루브를 완벽히 소화하며, 보컬 멜로디 구간에서도 단단한 믹스 보이스와 안정적인 피치 컨트롤을 보여줌."
+        }
+      }
+    },
+    "td73oLSQug0": {
+      "scoredAt": "2026-12-14T21:52:25Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.5,
+            "pitch": 9.2,
+            "rhythm": 9.2,
+            "range": 8.9,
+            "volume": 8.9,
+            "tone": 9.2,
+            "technique": 9,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 선명하고 단단한 믹스 보이스와 세련된 딕션으로 당돌한 록 무드를 완벽히 구현했으며, 프리코러스와 브릿지에서 뛰어난 피치와 리듬감을 안정적으로 발휘함."
         }
       }
     },
