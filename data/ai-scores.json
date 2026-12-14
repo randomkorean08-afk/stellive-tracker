@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-14T03:27:52Z",
+  "updatedAt": "2026-12-14T10:17:21Z",
   "usage": {
     "2026-12-08": {
       "seconds": 300,
@@ -30,8 +30,8 @@
       "requests": 27
     },
     "2026-12-14": {
-      "seconds": 300,
-      "requests": 1
+      "seconds": 1500,
+      "requests": 5
     }
   },
   "videos": {
@@ -163,6 +163,29 @@
           },
           "confidence": "high",
           "rationale": "단단한 중저음 발성과 깔끔한 딕션으로 곡의 리듬감을 완벽히 견인하며, 시니컬한 가사 뉘앙스를 매력적인 음색으로 훌륭히 전달했습니다."
+        }
+      }
+    },
+    "30dd8K_i-38": {
+      "scoredAt": "2026-12-14T10:17:21Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9,
+            "rhythm": 8.9,
+            "range": 8.6,
+            "volume": 8.4,
+            "tone": 9.2,
+            "technique": 8.8,
+            "expression": 9,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "겨울 발라드에 어울리는 맑고 포근한 음색과 섬세한 호흡 조절이 돋보이며, 후렴 고음역에서도 부드러운 성구 전환과 서정적인 감정선을 안정적으로 살려냈습니다."
         }
       }
     },
@@ -2287,6 +2310,29 @@
         }
       }
     },
+    "e2Jn_8JWtNw": {
+      "scoredAt": "2026-12-14T10:17:21Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "arahashi-tabi": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.2,
+            "range": 8.7,
+            "volume": 8.7,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.3,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "톡톡 튀는 팝록 스타일에 걸맞은 발랄하고 선명한 톤과 정확한 리듬감, 곡의 자신감 넘치는 캐릭터성을 극대화한 프레이징이 돋보입니다."
+        }
+      }
+    },
     "ekINzN4PQmo": {
       "scoredAt": "2026-12-06T08:10:11Z",
       "model": "gemini-flash-latest",
@@ -2724,6 +2770,29 @@
         }
       }
     },
+    "qao2gYtY7bs": {
+      "scoredAt": "2026-12-14T10:17:21Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9,
+            "rhythm": 8.9,
+            "range": 8.6,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "겨울 발라드에 최적화된 맑고 포근한 음색과 섬세한 호흡 제어가 돋보이며, 도입부의 속삭이듯 차분한 프레이징부터 후렴의 아련한 감정 고조까지 안정적으로 표현함."
+        }
+      }
+    },
     "qv_VVUJOt0M": {
       "scoredAt": "2026-12-05T12:49:14Z",
       "model": "gemini-flash-latest",
@@ -2928,6 +2997,29 @@
           },
           "confidence": "high",
           "rationale": "맑고 사랑스러운 음색으로 요아소비 특유의 빠른 템포와 고음 도약을 경쾌하게 소화함. 가사 전달과 순수한 감정선 표현이 뛰어나며, 호흡과 리듬의 타이트함이 돋보임."
+        }
+      }
+    },
+    "vPFzWl54pt0": {
+      "scoredAt": "2026-12-14T10:17:21Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "ayatsuno-yuni": {
+          "items": {
+            "vocalization": 12.7,
+            "pitch": 9,
+            "rhythm": 9,
+            "range": 8.4,
+            "volume": 8.1,
+            "tone": 9.3,
+            "technique": 8.6,
+            "expression": 9,
+            "breath": 8.6,
+            "live": 4
+          },
+          "confidence": "high",
+          "rationale": "속삭이듯 섬세하고 몽환적인 시그니처 음색이 곡의 감성과 잘 맞물리며, 가성과 믹스를 오가는 부드러운 성구 전환과 디테일한 감정 표현이 돋보입니다."
         }
       }
     },
