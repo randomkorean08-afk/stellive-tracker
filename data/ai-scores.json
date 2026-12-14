@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-14T21:52:25Z",
+  "updatedAt": "2026-12-14T23:07:33Z",
   "usage": {
     "2026-12-08": {
       "seconds": 300,
@@ -30,8 +30,8 @@
       "requests": 27
     },
     "2026-12-14": {
-      "seconds": 3000,
-      "requests": 10
+      "seconds": 3300,
+      "requests": 11
     }
   },
   "videos": {
@@ -1451,6 +1451,29 @@
           },
           "confidence": "high",
           "rationale": "빠른 템포의 밀집된 가사 속에서도 리듬감과 딕션이 타이트하며, 능청스러운 보컬 프라이와 트렌디한 음색 운용으로 곡 특유의 시니컬한 감성을 훌륭하게 살렸습니다."
+        }
+      }
+    },
+    "R_B4tmy2DVA": {
+      "scoredAt": "2026-12-14T23:07:33Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.8,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 9.1,
+            "volume": 9.1,
+            "tone": 9.4,
+            "technique": 9.2,
+            "expression": 9.4,
+            "breath": 9,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "섬세한 도입부와 폭발적인 후렴의 극적인 대비가 탁월하며, 록 사운드를 뚫고 뻗는 단단한 믹스보이스와 호소력 짙은 감정 표현, 안정적인 고음 도약이 돋보입니다."
         }
       }
     },
