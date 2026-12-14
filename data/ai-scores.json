@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-14T12:29:36Z",
+  "updatedAt": "2026-12-14T20:09:43Z",
   "usage": {
     "2026-12-08": {
       "seconds": 300,
@@ -30,8 +30,8 @@
       "requests": 27
     },
     "2026-12-14": {
-      "seconds": 2100,
-      "requests": 7
+      "seconds": 2400,
+      "requests": 8
     }
   },
   "videos": {
@@ -2882,6 +2882,29 @@
           },
           "confidence": "high",
           "rationale": "AliA 특유의 높은 고음 테시투라를 맑고 청량한 톤과 안정된 발성으로 막힘없이 소화하며, 후렴구의 벅차오르는 감정선과 타이트한 리듬 처리가 뛰어납니다."
+        }
+      }
+    },
+    "rRvumOvx21Y": {
+      "scoredAt": "2026-12-14T20:09:43Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.7,
+            "pitch": 9.2,
+            "rhythm": 9.2,
+            "range": 9.3,
+            "volume": 8.8,
+            "tone": 9.3,
+            "technique": 9.2,
+            "expression": 9.3,
+            "breath": 9,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "난이도 높은 고음 테시투라와 성구 전환을 깔끔하게 소화하며, 밝고 단단한 공명과 경쾌한 리듬감, 곡 특유의 희망적인 에너지를 섬세한 프레이징으로 훌륭히 살려냈습니다."
         }
       }
     },
