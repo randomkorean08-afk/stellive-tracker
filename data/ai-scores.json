@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-14T10:17:21Z",
+  "updatedAt": "2026-12-14T12:29:36Z",
   "usage": {
     "2026-12-08": {
       "seconds": 300,
@@ -30,8 +30,8 @@
       "requests": 27
     },
     "2026-12-14": {
-      "seconds": 1500,
-      "requests": 5
+      "seconds": 2100,
+      "requests": 7
     }
   },
   "videos": {
@@ -3251,6 +3251,45 @@
         }
       }
     },
+    "yitS4QCqCdU": {
+      "scoredAt": "2026-12-14T12:29:36Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 8.9,
+            "rhythm": 9.2,
+            "range": 8.6,
+            "volume": 8.5,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "특유의 허스키하고 칠한 톤으로 싱잉랩의 리듬감과 여유로운 뉘앙스를 곡 분위기에 맞게 감각적으로 살려냄."
+        },
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.3,
+            "rhythm": 9.2,
+            "range": 9,
+            "volume": 8.8,
+            "tone": 9.4,
+            "technique": 9.2,
+            "expression": 9.3,
+            "breath": 9,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "JAMIE 파트의 그루비한 R&B 프레이징을 매력적인 음색과 세련된 벤딩, 런 테크닉으로 유려하게 소화함."
+        }
+      }
+    },
     "yuxa6o1_scc": {
       "scoredAt": "2026-12-06T04:54:59Z",
       "model": "gemini-flash-latest",
@@ -3271,6 +3310,29 @@
           },
           "confidence": "high",
           "rationale": "빠른 템포와 촘촘한 가사 속에서도 리듬감과 딕션이 명확하며, 높은 테시투라를 청량하고 안정적인 믹스보이스로 소화함. 정적인 브릿지와 폭발적인 후렴 간의 감정 대비도 뛰어남."
+        }
+      }
+    },
+    "zHbh6KO1dFo": {
+      "scoredAt": "2026-12-14T12:29:36Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 11.6,
+            "pitch": 8.2,
+            "rhythm": 8.7,
+            "range": 8.4,
+            "volume": 8.5,
+            "tone": 8.8,
+            "technique": 8.3,
+            "expression": 9.1,
+            "breath": 8.1,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "키노피오 콘셉트의 독특한 샤우팅 발성으로 멜로디와 리듬을 살려 유쾌하게 완주함. 의도된 목 조임 발성이지만 캐릭터 표현력과 리듬감, 순간적인 고음 도달력이 돋보임."
         }
       }
     },
