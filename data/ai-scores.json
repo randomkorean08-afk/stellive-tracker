@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-15T03:28:18Z",
+  "updatedAt": "2026-12-15T09:50:28Z",
   "usage": {
     "2026-12-09": {
       "seconds": 1800,
@@ -30,8 +30,8 @@
       "requests": 11
     },
     "2026-12-15": {
-      "seconds": 1800,
-      "requests": 6
+      "seconds": 2100,
+      "requests": 7
     }
   },
   "videos": {
@@ -922,6 +922,29 @@
           },
           "confidence": "high",
           "rationale": "우타다 히카루 특유의 몽환적 그루브와 호흡 섞인 미성을 매력적으로 소화함. 가성과 진성 전환이 매끄럽고 감정선과 섬세한 뉘앙스 표현력이 돋보임."
+        }
+      }
+    },
+    "Ip25Jhh5zU0": {
+      "scoredAt": "2026-12-15T09:50:28Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9.2,
+            "rhythm": 9.3,
+            "range": 8.9,
+            "volume": 8.6,
+            "tone": 9.4,
+            "technique": 9,
+            "expression": 9.5,
+            "breath": 8.9,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "원곡 특유의 광기 어린 에너지를 개성 강한 톤과 연기적인 표현력으로 훌륭히 살렸으며, 빠른 템포의 가사 전달과 리듬 밀당이 매우 정교함."
         }
       }
     },
