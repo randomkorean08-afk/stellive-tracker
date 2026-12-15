@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-15T09:50:28Z",
+  "updatedAt": "2026-12-15T13:19:23Z",
   "usage": {
     "2026-12-09": {
       "seconds": 1800,
@@ -30,8 +30,8 @@
       "requests": 11
     },
     "2026-12-15": {
-      "seconds": 2100,
-      "requests": 7
+      "seconds": 2400,
+      "requests": 8
     }
   },
   "videos": {
@@ -3128,6 +3128,29 @@
           },
           "confidence": "high",
           "rationale": "난이도 높은 고음 테시투라와 성구 전환을 깔끔하게 소화하며, 밝고 단단한 공명과 경쾌한 리듬감, 곡 특유의 희망적인 에너지를 섬세한 프레이징으로 훌륭히 살려냈습니다."
+        }
+      }
+    },
+    "tKKyDS5lJkA": {
+      "scoredAt": "2026-12-15T13:19:23Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 9,
+            "volume": 9,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "3D 라이브 무대임에도 흔들림 없는 탄탄한 발성과 호흡 지지력, 곡의 비장한 서사를 극대화하는 매력적인 톤과 폭발적인 성량의 후렴 처리가 돋보임."
         }
       }
     },
