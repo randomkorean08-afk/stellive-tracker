@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-15T01:10:57Z",
+  "updatedAt": "2026-12-15T03:28:18Z",
   "usage": {
     "2026-12-09": {
       "seconds": 1800,
@@ -30,8 +30,8 @@
       "requests": 11
     },
     "2026-12-15": {
-      "seconds": 1500,
-      "requests": 5
+      "seconds": 1800,
+      "requests": 6
     }
   },
   "videos": {
@@ -984,6 +984,29 @@
           },
           "confidence": "high",
           "rationale": "단단하고 명료한 발성과 발랄한 에너지를 바탕으로, 빠른 16분음표 랩과 대사 파트의 악센트를 쫀득하고 정확한 타이밍으로 살림."
+        }
+      }
+    },
+    "KSCTkOn5Niw": {
+      "scoredAt": "2026-12-15T03:28:18Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.7,
+            "volume": 8.6,
+            "tone": 9.1,
+            "technique": 8.9,
+            "expression": 8.9,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "경쾌한 팝 비트에 맞춘 타이트한 리듬감과 매끄러운 가성 전환, 청량하고 세련된 보컬 톤이 돋보이는 커버."
         }
       }
     },
