@@ -1,8 +1,413 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:25:46Z",
+  "updatedAt": "2026-12-16T17:26:07Z",
   "_note": "기준선 PDF(2026-11-17) 시드 27개. 제목의 조회수 표기는 제거함. status=unverified: 첫 수집 실행 때 oEmbed로 실존·업로드 채널을 검증해야 함(PDF 추출 ID는 l/1/0/O 혼동 위험).",
   "videos": {
+    "jhZq2R2E8y4": {
+      "videoId": "jhZq2R2E8y4",
+      "title": "아이와 나의 바다 (My Sea) - 아이유 (IU) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:53:21+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "yWX3pp9xlAs": {
+      "videoId": "yWX3pp9xlAs",
+      "title": "상사화 - 안예은 (Ahn Ye-eun) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:52:29+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "82UZOiCCAeE": {
+      "videoId": "82UZOiCCAeE",
+      "title": "雨とカプチーノ- ヨルシカ (Yorushika) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:43:30+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "mFbhU_g1yAs": {
+      "videoId": "mFbhU_g1yAs",
+      "title": "ニワカアメ(Niwaka Ame) - 花たん (Hanatan) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:42:49+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "Ddshbvd3Fh4": {
+      "videoId": "Ddshbvd3Fh4",
+      "title": "노는게 제일 좋아 - 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:42:19+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "oha_r3uEsSY": {
+      "videoId": "oha_r3uEsSY",
+      "title": "クリスマスソング (Christmas Song) - back number | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:25:07+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "P73oniAo9Tw": {
+      "videoId": "P73oniAo9Tw",
+      "title": "처음부터 너와 나 - 볼빨간사춘기 (BOL4) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:24:14+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "E2WK4Yd0pok": {
+      "videoId": "E2WK4Yd0pok",
+      "title": "丸ノ内サディスティック (Marunouchi Sadistic) - 椎名林檎 (Sheena Ringo) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:23:57+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "acOJp_92oLk": {
+      "videoId": "acOJp_92oLk",
+      "title": "My Answer - 緑黄色社会 (Ryokuoushoku Shakai) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:23:44+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "FTnHNwLhCfI": {
+      "videoId": "FTnHNwLhCfI",
+      "title": "Almost Is Never Enough - Ariana Grande & Nathan Sykes | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:23:29+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "3FDIJ5CHPV4": {
+      "videoId": "3FDIJ5CHPV4",
+      "title": "ビビデバ (BIBBIDIBA) - 星街すいせい (Hoshimachi Suisei) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:23:12+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "nKEHDu40Jhw": {
+      "videoId": "nKEHDu40Jhw",
+      "title": "残酷な天使のテーゼ (A Cruel Angel’s Thesis) - 高橋洋子 (Yoko Takahashi) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:22:55+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "aQVBKYNGqNQ": {
+      "videoId": "aQVBKYNGqNQ",
+      "title": "밤편지 (Through the Night) - 아이유 (IU) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:22:38+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "1PRZsbmm8pg": {
+      "videoId": "1PRZsbmm8pg",
+      "title": "Hello Mr. My Yesterday - 애쉬 그레이 (Ash Gray) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:22:22+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "hYUb0PeWJH4": {
+      "videoId": "hYUb0PeWJH4",
+      "title": "You(=I) - 볼빨간사춘기 (BOL4) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-16T16:22:02+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-16T17:26:07Z",
+      "lastSeenInFeedAt": "2026-12-16T17:26:07Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "v_jPwJCJe3o": {
       "videoId": "v_jPwJCJe3o",
       "title": "봇치 동기를 강하게 키워보겠습니다",
@@ -1472,7 +1877,7 @@
       "firstSeenAt": "2026-12-08T08:29:30Z",
       "lastSeenInFeedAt": "2026-12-08T08:29:30Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLv3H3C09yvpgRGSqTDSWGSERzlrFRw_Qb",
@@ -6918,7 +7323,7 @@
       "firstSeenAt": "2026-11-23T13:58:32Z",
       "lastSeenInFeedAt": "2026-11-23T13:58:32Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -7516,7 +7921,7 @@
       "firstSeenAt": "2026-11-23T13:58:32Z",
       "lastSeenInFeedAt": "2026-11-23T13:58:32Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLWq_FnYQsJmM",
@@ -7769,7 +8174,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLWq_FnYQsJmM",
@@ -8344,7 +8749,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -8373,7 +8778,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -9607,7 +10012,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -10052,7 +10457,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -10362,7 +10767,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -11269,7 +11674,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -11409,7 +11814,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -12067,7 +12472,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -12177,7 +12582,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLWq_FnYQsJmM",
@@ -25525,7 +25930,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 139655,
@@ -43696,7 +44101,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 135535,
@@ -92523,7 +92928,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T18:09:10Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
@@ -95763,7 +96168,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLv3H3C09yvpgRGSqTDSWGSERzlrFRw_Qb",
@@ -98534,7 +98939,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
@@ -128567,7 +128972,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T18:09:10Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLv3H3C09yvpgRGSqTDSWGSERzlrFRw_Qb",
@@ -133398,7 +133803,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLv3H3C09yvpgRGSqTDSWGSERzlrFRw_Qb",
@@ -148790,7 +149195,7 @@
       "firstSeenAt": "2026-11-23T13:58:32Z",
       "lastSeenInFeedAt": "2026-11-23T13:58:32Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLIEEZFchbPfo7mcT2gJZErPkmX4K0gAFd",
@@ -149335,7 +149740,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLIEEZFchbPfo7mcT2gJZErPkmX4K0gAFd",
@@ -153768,7 +154173,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLxXdp-Ka6v4f0_kX4lkqNIOAJ6i0FcW67",
@@ -165671,7 +166076,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLIEEZFchbPfo7mcT2gJZErPkmX4K0gAFd",
@@ -166943,7 +167348,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T18:09:10Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLIEEZFchbPfo7mcT2gJZErPkmX4K0gAFd",
@@ -168118,7 +168523,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLv3H3C09yvpgRGSqTDSWGSERzlrFRw_Qb",
@@ -170795,7 +171200,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
@@ -172043,7 +172448,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLIEEZFchbPfo7mcT2gJZErPkmX4K0gAFd",
@@ -173285,7 +173690,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -175623,7 +176028,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
@@ -179475,7 +179880,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkTfHUsbPfKW2cDW6jBPvltEXleOWo1ji",
@@ -181909,7 +182314,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
@@ -182112,7 +182517,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
@@ -182813,7 +183218,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T18:09:10Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLIEEZFchbPfo7mcT2gJZErPkmX4K0gAFd",
@@ -187141,7 +187546,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T18:09:10Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -191630,7 +192035,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkTfHUsbPfKW2cDW6jBPvltEXleOWo1ji",
@@ -204592,7 +204997,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -206317,7 +206722,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T18:09:10Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLDrTKwLrFhOf9nTergtjGnb7TC6CpFzae",
@@ -210682,7 +211087,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T18:09:10Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -215249,7 +215654,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T18:09:10Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -216827,7 +217232,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -217088,7 +217493,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -217320,7 +217725,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -217581,7 +217986,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -222201,7 +222606,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-14T20:08:56Z",
+      "statusCheckedAt": "2026-12-16T17:26:07Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYsw0qfl6F3a37hYqYACI93B-",
