@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-15T13:19:23Z",
+  "updatedAt": "2026-12-16T08:45:52Z",
   "usage": {
     "2026-12-10": {
       "seconds": 3300,
@@ -28,6 +28,10 @@
     "2026-12-15": {
       "seconds": 2400,
       "requests": 8
+    },
+    "2026-12-16": {
+      "seconds": 1200,
+      "requests": 3
     }
   },
   "videos": {
@@ -1912,6 +1916,29 @@
         }
       }
     },
+    "VpTKHX12aZE": {
+      "scoredAt": "2026-12-16T08:45:52Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.3,
+            "range": 8.8,
+            "volume": 8.5,
+            "tone": 9.4,
+            "technique": 8.8,
+            "expression": 9.3,
+            "breath": 8.9,
+            "live": 4.6
+          },
+          "confidence": "high",
+          "rationale": "허니웍스 특유의 통통 튀는 빠른 리듬과 풋풋한 정서를 특유의 맑고 사랑스러운 음색으로 완벽히 소화함. 안무가 수반된 3D 라이브 무대임에도 흔들림 없는 피치와 호흡 유지가 돋보임."
+        }
+      }
+    },
     "VuyZF2VYAfU": {
       "scoredAt": "2026-12-05T08:13:06Z",
       "model": "gemini-flash-latest",
@@ -2314,6 +2341,29 @@
           },
           "confidence": "high",
           "rationale": "감성적인 곡 분위기에 맞춘 유려한 믹스보이스와 섬세한 숨결 처리가 돋보이며, 후렴구 고음에서도 음정의 정확도와 서사적 다이내믹을 안정적으로 구현함."
+        }
+      }
+    },
+    "bEgwL-XL05U": {
+      "scoredAt": "2026-12-16T08:45:52Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 9.1,
+            "volume": 9.2,
+            "tone": 9.4,
+            "technique": 9.1,
+            "expression": 9.3,
+            "breath": 9,
+            "live": 4.6
+          },
+          "confidence": "high",
+          "rationale": "3D 콘서트 라이브에서 단단한 발성과 탁월한 성량으로 곡의 폭발력을 완벽히 전달함. 탄탄한 호흡 지지와 정확한 리듬감, 고음 벨팅의 안정성이 돋보임."
         }
       }
     },
@@ -3262,6 +3312,29 @@
           },
           "confidence": "high",
           "rationale": "호흡 소모가 극심한 록 트랙 '숨바꼭질'을 3D 안무와 함께 안정적으로 소화함. 특유의 맑고 선명한 톤과 탄탄한 믹스보이스 고음 지지력, 타이트한 리듬감이 돋보임."
+        }
+      }
+    },
+    "v8uHfZ1jLWo": {
+      "scoredAt": "2026-12-16T08:45:52Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.3,
+            "rhythm": 9.4,
+            "range": 8.9,
+            "volume": 8.8,
+            "tone": 9.5,
+            "technique": 9.1,
+            "expression": 9.4,
+            "breath": 9,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 통통 튀는 사랑스러운 음색과 정교한 딕션 리듬감이 곡과 완벽히 어우러집니다. 빠른 템포와 도약 구간에서도 안정적인 피치와 자연스러운 애드리브 처리가 돋보입니다."
         }
       }
     },
