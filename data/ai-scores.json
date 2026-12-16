@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-16T08:45:52Z",
+  "updatedAt": "2026-12-16T09:42:43Z",
   "usage": {
     "2026-12-10": {
       "seconds": 3300,
@@ -30,8 +30,8 @@
       "requests": 8
     },
     "2026-12-16": {
-      "seconds": 1200,
-      "requests": 3
+      "seconds": 1800,
+      "requests": 5
     }
   },
   "videos": {
@@ -2694,6 +2694,29 @@
         }
       }
     },
+    "gnS4fR3H-As": {
+      "scoredAt": "2026-12-16T09:42:43Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.4,
+            "range": 8.9,
+            "volume": 8.8,
+            "tone": 9.4,
+            "technique": 9.1,
+            "expression": 9.4,
+            "breath": 8.9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "냉랭하면서도 감각적인 캐릭터 보이스를 완벽히 구현했으며, 빠른 비트와 스타카토 딕션의 리듬감이 탁월함. 클라이맥스 샤우팅까지 곡 콘셉트에 맞춘 표현력과 테크닉이 매우 돋보임."
+        }
+      }
+    },
     "iAoU1UGPoXc": {
       "scoredAt": "2026-12-05T09:44:42Z",
       "model": "gemini-flash-latest",
@@ -3312,6 +3335,29 @@
           },
           "confidence": "high",
           "rationale": "호흡 소모가 극심한 록 트랙 '숨바꼭질'을 3D 안무와 함께 안정적으로 소화함. 특유의 맑고 선명한 톤과 탄탄한 믹스보이스 고음 지지력, 타이트한 리듬감이 돋보임."
+        }
+      }
+    },
+    "uZELKBLxx5k": {
+      "scoredAt": "2026-12-16T09:42:43Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tokino-meri": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9.1,
+            "rhythm": 9.1,
+            "range": 8.9,
+            "volume": 8.6,
+            "tone": 9.1,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "홍련화 특유의 빠른 템포와 고음 테시투라를 탄탄한 믹스보이스로 시원하게 소화함. 인트로의 섬세한 호흡부터 후렴의 파워풀한 벨팅까지 다이나믹과 리듬 분할이 인상적임."
         }
       }
     },
