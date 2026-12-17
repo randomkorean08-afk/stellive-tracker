@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-17T09:37:53Z",
+  "updatedAt": "2026-12-17T10:32:30Z",
   "usage": {
     "2026-12-11": {
       "seconds": 3900,
@@ -30,8 +30,8 @@
       "requests": 5
     },
     "2026-12-17": {
-      "seconds": 1500,
-      "requests": 5
+      "seconds": 1800,
+      "requests": 6
     }
   },
   "videos": {
@@ -3068,6 +3068,29 @@
           },
           "confidence": "high",
           "rationale": "경쾌한 시티팝 리듬 위에서 맑고 청량한 고유 음색을 매력적으로 살려냈으며, 3D 무대 안무를 소화하면서도 흔들림 없는 피치와 깔끔한 호흡 조절을 보여줌."
+        }
+      }
+    },
+    "nknH0KshgpY": {
+      "scoredAt": "2026-12-17T10:32:30Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.8,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 9.1,
+            "volume": 8.9,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9,
+            "breath": 8.9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "청량하고 단단한 믹스보이스로 높은 테시투라를 시원하게 소화함. 빠른 싱코페이션과 도약 음정을 안정적으로 적중시키며 당찬 곡의 에너지를 설득력 있게 전달함."
         }
       }
     },
