@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-17T08:40:54Z",
+  "updatedAt": "2026-12-17T09:37:53Z",
   "usage": {
     "2026-12-11": {
       "seconds": 3900,
@@ -30,8 +30,8 @@
       "requests": 5
     },
     "2026-12-17": {
-      "seconds": 1200,
-      "requests": 4
+      "seconds": 1500,
+      "requests": 5
     }
   },
   "videos": {
@@ -2677,6 +2677,29 @@
           },
           "confidence": "high",
           "rationale": "톡톡 튀는 팝록 스타일에 걸맞은 발랄하고 선명한 톤과 정확한 리듬감, 곡의 자신감 넘치는 캐릭터성을 극대화한 프레이징이 돋보입니다."
+        }
+      }
+    },
+    "eHiPI6fybFo": {
+      "scoredAt": "2026-12-17T09:37:53Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.4,
+            "pitch": 9.2,
+            "rhythm": 9.2,
+            "range": 8.7,
+            "volume": 8.6,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 9.1,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 발랄한 음색으로 펑키한 리듬과 그루브를 탄력 있게 소화했으며, 화음과 고음 코러스에서도 깔끔한 발성과 밝은 에너지를 안정적으로 유지함."
         }
       }
     },
