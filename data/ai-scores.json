@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-18T09:36:42Z",
+  "updatedAt": "2026-12-18T10:33:06Z",
   "usage": {
     "2026-12-12": {
       "seconds": 9600,
@@ -30,8 +30,8 @@
       "requests": 6
     },
     "2026-12-18": {
-      "seconds": 4800,
-      "requests": 13
+      "seconds": 5400,
+      "requests": 15
     }
   },
   "videos": {
@@ -55,6 +55,29 @@
           },
           "confidence": "high",
           "rationale": "통통 튀는 리믹스 비트에 맞춘 정교한 딕션과 독보적인 귀여운 캐릭터 음색이 돋보임. 빠른 템포와 높은 음역대를 산뜻하고 안정적인 성구 연결과 발랄한 표현력으로 완성도 높게 소화함."
+        }
+      }
+    },
+    "1rPwUSi_1SA": {
+      "scoredAt": "2026-12-18T10:33:06Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "arahashi-tabi": {
+          "items": {
+            "vocalization": 12.9,
+            "pitch": 9,
+            "rhythm": 9.2,
+            "range": 8.4,
+            "volume": 8.3,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "청량하고 톡톡 튀는 곡 콘셉트에 최적화된 밝은 음색과 탄력 있는 리듬감이 돋보이며, 빠른 템포의 가사 소절과 발랄한 악센트를 매력적으로 살려냄."
         }
       }
     },
@@ -2044,6 +2067,29 @@
           },
           "confidence": "high",
           "rationale": "곡의 집착적인 콘셉트를 살린 서늘한 톤 변주와 속삭임, 웃음소리 등의 연기적 표현력이 탁월하며 빠른 템포의 싱코페이션 딕션과 피치가 매우 정교함."
+        }
+      }
+    },
+    "Tejq1P1TF-M": {
+      "scoredAt": "2026-12-18T10:33:06Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.1,
+            "rhythm": 9.4,
+            "range": 8.8,
+            "volume": 8.7,
+            "tone": 9.4,
+            "technique": 9.2,
+            "expression": 9.4,
+            "breath": 8.9,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포의 딕션과 대사성 파트를 리듬감 있게 완벽히 소화하며, 밝고 사랑스러운 캐릭터 톤과 다채로운 보컬 연기 테크닉을 훌륭하게 구사함."
         }
       }
     },
