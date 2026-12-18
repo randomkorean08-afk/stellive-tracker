@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-18T08:40:33Z",
+  "updatedAt": "2026-12-18T09:36:42Z",
   "usage": {
     "2026-12-12": {
       "seconds": 9600,
@@ -30,8 +30,8 @@
       "requests": 6
     },
     "2026-12-18": {
-      "seconds": 3900,
-      "requests": 10
+      "seconds": 4800,
+      "requests": 13
     }
   },
   "videos": {
@@ -676,6 +676,29 @@
           },
           "confidence": "high",
           "rationale": "맑고 통통 튀는 청량한 음색으로 빠른 템포의 멜로디를 경쾌하고 정확한 리듬감으로 소화함. 높은 음역대에서도 지치지 않고 밝고 활기찬 에너지를 안정적으로 전달함."
+        }
+      }
+    },
+    "Am36NHSuCWQ": {
+      "scoredAt": "2026-12-18T09:36:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 8.9,
+            "volume": 8.5,
+            "tone": 9.4,
+            "technique": 9.1,
+            "expression": 9.4,
+            "breath": 9.1,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "곡 특유의 광기와 집착을 살린 속삭임과 호흡 섞인 발성, 울먹이는 뉘앙스 처리가 탁월하며 독보적인 음색 매력과 빠른 딕션 리듬감이 곡의 몰입도를 극대화함."
         }
       }
     },
@@ -2560,6 +2583,29 @@
         }
       }
     },
+    "aUZPqPyLD9s": {
+      "scoredAt": "2026-12-18T09:36:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "neneko-mashiro": {
+          "items": {
+            "vocalization": 12.2,
+            "pitch": 8.9,
+            "rhythm": 9,
+            "range": 8,
+            "volume": 7.9,
+            "tone": 9.2,
+            "technique": 8.2,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 귀여운 캐릭터 톤과 장난기 넘치는 발음 표현이 돋보이며, 단순한 멜로디와 리듬을 통통 튀게 잘 살렸으나 곡 특성상 발성적 파워나 음역 폭은 제한적임."
+        }
+      }
+    },
     "aurVmylo4_Y": {
       "scoredAt": "2026-12-13T16:56:38Z",
       "model": "gemini-flash-latest",
@@ -3068,6 +3114,29 @@
           },
           "confidence": "high",
           "rationale": "캐릭터성이 돋보이는 밝고 깜찍한 음색과 통통 튀는 리듬감이 곡에 잘 녹아들며, 깔끔한 딕션과 경쾌한 추임새로 곡 특유의 흥겨운 분위기를 생동감 있게 완성했습니다."
+        }
+      }
+    },
+    "icR-Tg7YZwY": {
+      "scoredAt": "2026-12-18T09:36:42Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.5,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 9.2,
+            "volume": 9,
+            "tone": 9.5,
+            "technique": 9.2,
+            "expression": 9.6,
+            "breath": 9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "퇴폐미와 광기 어린 감정선을 독보적인 음색 질감과 절제·폭발의 극적인 강약 대비로 소화함. 고음 샤우팅과 호흡 조절, 속삭이는 뉘앙스 처리까지 표현력과 기교의 완성도가 매우 뛰어남."
         }
       }
     },
