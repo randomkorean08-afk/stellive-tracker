@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-18T21:24:56Z",
+  "updatedAt": "2026-12-18T23:21:07Z",
   "usage": {
     "2026-12-12": {
       "seconds": 9600,
@@ -30,8 +30,8 @@
       "requests": 6
     },
     "2026-12-18": {
-      "seconds": 6600,
-      "requests": 19
+      "seconds": 7500,
+      "requests": 21
     }
   },
   "videos": {
@@ -922,6 +922,29 @@
           },
           "confidence": "high",
           "rationale": "빠르고 촘촘한 일본어 딕션과 리듬을 특유의 청량한 음색으로 정확하게 살려냄. 고음부 소리가 다소 얇고 성량이 가볍지만, 곡의 질주감 넘치는 분위기를 탁월하게 표현함."
+        }
+      }
+    },
+    "Dy90S1wHTpM": {
+      "scoredAt": "2026-12-18T23:21:07Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 12.8,
+            "pitch": 9,
+            "rhythm": 9.2,
+            "range": 8.3,
+            "volume": 8.3,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 귀여운 음색과 통통 튀는 캐릭터성을 완벽히 소화함. 빠른 딕션의 싱코페이션 리듬과 능청스러운 가사 전달력이 돋보이며 보컬 믹싱과 조화가 뛰어남."
         }
       }
     },
@@ -4039,6 +4062,29 @@
           },
           "confidence": "high",
           "rationale": "청량하고 또렷한 성대 접촉과 비강 공명이 돋보이며, 빠른 템포와 높은 코러스 테시투라를 에너지 넘치게 소화했습니다. 밝은 음색과 정교한 리듬 딕션이 곡의 희망찬 무드를 극대화합니다."
+        }
+      }
+    },
+    "x7VnP5sAZiQ": {
+      "scoredAt": "2026-12-18T23:21:07Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 8.8,
+            "rhythm": 9.1,
+            "range": 8.5,
+            "volume": 8.6,
+            "tone": 9.3,
+            "technique": 8.6,
+            "expression": 9.2,
+            "breath": 8.7,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "격한 3D 안무 속에서도 '네모네모'의 통통 튀는 박자감과 가사 전달력을 흔들림 없이 소화함. 특유의 청량하고 발랄한 음색 매력과 안정적인 호흡 배분, 뛰어난 무대 표현력이 돋보임."
         }
       }
     },
