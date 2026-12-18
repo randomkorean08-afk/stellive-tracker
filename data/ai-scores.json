@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-18T02:35:57Z",
+  "updatedAt": "2026-12-18T05:31:20Z",
   "usage": {
     "2026-12-12": {
       "seconds": 9600,
@@ -30,8 +30,8 @@
       "requests": 6
     },
     "2026-12-18": {
-      "seconds": 1500,
-      "requests": 4
+      "seconds": 2100,
+      "requests": 5
     }
   },
   "videos": {
@@ -2677,6 +2677,29 @@
           },
           "confidence": "high",
           "rationale": "빠른 템포와 촘촘한 가사 배치의 곡을 타이트한 리듬감과 깔끔한 음정으로 완벽히 소화함. 맑고 세련된 음색 질감과 고음역 전환의 유연함, 시니컬한 정서 표현이 돋보임."
+        }
+      }
+    },
+    "c_xvBZNKa9g": {
+      "scoredAt": "2026-12-18T05:31:20Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 8.9,
+            "rhythm": 9.2,
+            "range": 8.4,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.6,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "특유의 통통 튀는 음색과 칼같은 딕션으로 곡의 댄서블한 그루브를 완벽히 살렸으며, 3D 안무를 소화하면서도 흔들림 없는 호흡과 안정적인 음정·발성을 유지했습니다."
         }
       }
     },
