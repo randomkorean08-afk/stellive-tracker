@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-18T11:28:26Z",
+  "updatedAt": "2026-12-18T18:31:38Z",
   "usage": {
     "2026-12-12": {
       "seconds": 9600,
@@ -30,8 +30,8 @@
       "requests": 6
     },
     "2026-12-18": {
-      "seconds": 5700,
-      "requests": 16
+      "seconds": 6000,
+      "requests": 17
     }
   },
   "videos": {
@@ -4032,6 +4032,29 @@
           },
           "confidence": "high",
           "rationale": "밝고 명료한 비강 공명과 단단한 발성으로 피노키오피 파트의 촘촘한 고속 멜로디를 여유롭게 관통함. 발음이 또렷하고 박자 어택과 음정 중심이 매우 정확함."
+        }
+      }
+    },
+    "xlXotzq2NqM": {
+      "scoredAt": "2026-12-18T18:31:38Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 12.9,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.5,
+            "volume": 8.2,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "트렌디한 싱랩 플로우의 그루브와 멜랑콜리한 음색 뉘앙스를 세련되게 소화했으며, 곡의 정서에 맞춘 감성적인 톤 운용과 리듬감이 뛰어남."
         }
       }
     },
