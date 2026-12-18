@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-18T18:31:38Z",
+  "updatedAt": "2026-12-18T21:24:56Z",
   "usage": {
     "2026-12-12": {
       "seconds": 9600,
@@ -30,8 +30,8 @@
       "requests": 6
     },
     "2026-12-18": {
-      "seconds": 6000,
-      "requests": 17
+      "seconds": 6600,
+      "requests": 19
     }
   },
   "videos": {
@@ -725,6 +725,29 @@
         }
       }
     },
+    "B5tz8rOMPlU": {
+      "scoredAt": "2026-12-18T21:24:56Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.1,
+            "rhythm": 9,
+            "range": 8.8,
+            "volume": 8.5,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "도입부의 속삭이듯 섬세한 톤과 후렴의 맑고 결연한 고음 벨팅 간의 다이나믹 대비가 탁월하며, 특유의 청아한 음색과 몰입도 높은 감정 서사가 매우 돋보임."
+        }
+      }
+    },
     "BXAuMEpIJjw": {
       "scoredAt": "2026-12-11T00:00:21Z",
       "model": "gemini-flash-latest",
@@ -876,6 +899,29 @@
           },
           "confidence": "high",
           "rationale": "고음역 후렴에서도 성대 접촉과 공명 배치가 탄탄하며, 섬세한 벌스와 폭발적인 클라이맥스의 다이나믹 대비 및 곡의 벅차오르는 서사 전달력이 매우 뛰어남."
+        }
+      }
+    },
+    "DeXGjW0baLo": {
+      "scoredAt": "2026-12-18T21:24:56Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "ayatsuno-yuni": {
+          "items": {
+            "vocalization": 12.5,
+            "pitch": 9,
+            "rhythm": 9.1,
+            "range": 8.6,
+            "volume": 8.1,
+            "tone": 9.2,
+            "technique": 8.4,
+            "expression": 8.9,
+            "breath": 8.6,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "빠르고 촘촘한 일본어 딕션과 리듬을 특유의 청량한 음색으로 정확하게 살려냄. 고음부 소리가 다소 얇고 성량이 가볍지만, 곡의 질주감 넘치는 분위기를 탁월하게 표현함."
         }
       }
     },
