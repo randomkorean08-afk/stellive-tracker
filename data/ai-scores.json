@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-18T10:33:06Z",
+  "updatedAt": "2026-12-18T11:28:26Z",
   "usage": {
     "2026-12-12": {
       "seconds": 9600,
@@ -30,8 +30,8 @@
       "requests": 6
     },
     "2026-12-18": {
-      "seconds": 5400,
-      "requests": 15
+      "seconds": 5700,
+      "requests": 16
     }
   },
   "videos": {
@@ -3528,6 +3528,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 따뜻하고 공기감 있는 음색으로 원곡의 칠(chill)한 그루브를 훌륭히 살림. 절제된 벤딩과 섬세한 프레이징, 자연스러운 성구 전환으로 서정적인 곡 분위기를 완성함."
+        }
+      }
+    },
+    "q2uHl6EJh-k": {
+      "scoredAt": "2026-12-18T11:28:26Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.3,
+            "rhythm": 9.4,
+            "range": 9.1,
+            "volume": 8.9,
+            "tone": 9.4,
+            "technique": 9.1,
+            "expression": 9.3,
+            "breath": 9.1,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "Orangestar 특유의 빠른 템포와 높은 테시투라를 청량한 톤과 타이트한 리듬감으로 소화함. 고음 믹스 보이스 전달력과 빠른 딕션 처리가 매우 깔끔함."
         }
       }
     },
