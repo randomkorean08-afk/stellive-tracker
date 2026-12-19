@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-19T12:30:08Z",
+  "updatedAt": "2026-12-19T13:30:54Z",
   "usage": {
     "2026-12-13": {
       "seconds": 10200,
@@ -30,8 +30,8 @@
       "requests": 21
     },
     "2026-12-19": {
-      "seconds": 3600,
-      "requests": 9
+      "seconds": 3900,
+      "requests": 10
     }
   },
   "videos": {
@@ -3222,6 +3222,29 @@
           },
           "confidence": "high",
           "rationale": "빠르고 격정적인 곡 구조 속에서 딕션과 리듬을 타이트하게 살려냈으며, 후렴구의 절박한 고음 샤우팅과 감정 빌드업이 뛰어남. 고음 극대역에서 약간의 압박감이 감지되나 에너지 전달이 확실함."
+        }
+      }
+    },
+    "eeIMg68ug9Y": {
+      "scoredAt": "2026-12-19T13:30:54Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "sakihane-fuya": {
+          "items": {
+            "vocalization": 12.5,
+            "pitch": 8.9,
+            "rhythm": 8.9,
+            "range": 8.5,
+            "volume": 8.2,
+            "tone": 9.2,
+            "technique": 8.5,
+            "expression": 8.9,
+            "breath": 8.5,
+            "live": 4
+          },
+          "confidence": "high",
+          "rationale": "특유의 귀엽고 맑은 미성과 곡에 어울리는 감성적인 표현력이 돋보이며, 빠른 리듬과 멜로디 도약을 깔끔히 소화하나 발성의 코어 밀도와 성량 투사력은 다소 가벼운 편입니다."
         }
       }
     },
