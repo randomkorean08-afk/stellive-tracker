@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-19T16:25:17Z",
+  "updatedAt": "2026-12-19T17:19:39Z",
   "usage": {
     "2026-12-13": {
       "seconds": 10200,
@@ -30,8 +30,8 @@
       "requests": 21
     },
     "2026-12-19": {
-      "seconds": 4500,
-      "requests": 12
+      "seconds": 5100,
+      "requests": 14
     }
   },
   "videos": {
@@ -439,6 +439,29 @@
           },
           "confidence": "high",
           "rationale": "투명하고 따뜻한 미성을 바탕으로 곡의 애절한 서사를 섬세하게 표현함. 가성과 진성을 오가는 성구 전환이 매끄럽고 정갈한 음정 및 호흡 조절이 돋보임."
+        }
+      }
+    },
+    "5u6yVIVXF60": {
+      "scoredAt": "2026-12-19T17:19:39Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 8.7,
+            "volume": 8.5,
+            "tone": 9.5,
+            "technique": 9.2,
+            "expression": 9.4,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 몽환적이고 매혹적인 톤으로 곡의 퇴폐적인 무드를 탁월하게 살렸으며, 스캣 및 가성 전환 테크닉과 R&B 그루브 완급 조절이 매우 안정적임."
         }
       }
     },
@@ -3146,6 +3169,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 통통 튀는 음색과 칼같은 딕션으로 곡의 댄서블한 그루브를 완벽히 살렸으며, 3D 안무를 소화하면서도 흔들림 없는 호흡과 안정적인 음정·발성을 유지했습니다."
+        }
+      }
+    },
+    "d281GlN0nWo": {
+      "scoredAt": "2026-12-19T17:19:39Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9,
+            "rhythm": 9,
+            "range": 8.7,
+            "volume": 8.5,
+            "tone": 9.3,
+            "technique": 8.6,
+            "expression": 9,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "청량하고 산뜻한 음색이 곡의 계절감과 완벽히 부합하며, 빠른 템포와 높은 음역의 후렴구에서도 경쾌한 딕션과 안정적인 믹스보이스로 서정적이면서도 에너제틱한 감성을 훌륭히 전달함."
         }
       }
     },
