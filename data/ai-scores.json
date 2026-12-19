@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-19T08:29:46Z",
+  "updatedAt": "2026-12-19T09:28:17Z",
   "usage": {
     "2026-12-13": {
       "seconds": 10200,
@@ -30,8 +30,8 @@
       "requests": 21
     },
     "2026-12-19": {
-      "seconds": 1800,
-      "requests": 3
+      "seconds": 3000,
+      "requests": 7
     }
   },
   "videos": {
@@ -55,6 +55,52 @@
           },
           "confidence": "high",
           "rationale": "통통 튀는 리믹스 비트에 맞춘 정교한 딕션과 독보적인 귀여운 캐릭터 음색이 돋보임. 빠른 템포와 높은 음역대를 산뜻하고 안정적인 성구 연결과 발랄한 표현력으로 완성도 높게 소화함."
+        }
+      }
+    },
+    "-uRxUMJ-exw": {
+      "scoredAt": "2026-12-19T09:28:17Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "arahashi-tabi": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 8.9,
+            "rhythm": 8.9,
+            "range": 8.6,
+            "volume": 8.5,
+            "tone": 9.2,
+            "technique": 8.6,
+            "expression": 9,
+            "breath": 8.7,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 발랄한 음색으로 곡의 힐링 에너지를 극대화함. 밴드 편곡 위에서 믹스보이스의 발성과 또렷한 딕션, 통통 튀는 박자감이 곡의 경쾌한 분위기를 잘 살림."
+        }
+      }
+    },
+    "1HCo6-YL9AY": {
+      "scoredAt": "2026-12-19T09:28:17Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "arahashi-tabi": {
+          "items": {
+            "vocalization": 13.5,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 9,
+            "volume": 8.9,
+            "tone": 9.5,
+            "technique": 9.2,
+            "expression": 9.5,
+            "breath": 9.1,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "Aimer 특유의 공기감 섞인 짙은 중저음 톤과 후렴구의 폭발적인 감정선 및 벨팅을 안정적인 발성과 섬세한 다이나믹 조절로 탁월하게 소화함."
         }
       }
     },
@@ -678,6 +724,29 @@
       "scoredAt": "2026-12-12T10:54:45Z",
       "promptVersion": 3,
       "skipped": "not_singing"
+    },
+    "AXfEu8_-d-k": {
+      "scoredAt": "2026-12-19T09:28:17Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.9,
+            "pitch": 9.3,
+            "rhythm": 9.4,
+            "range": 8.9,
+            "volume": 9.2,
+            "tone": 9.6,
+            "technique": 9.4,
+            "expression": 9.7,
+            "breath": 9.1,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "느와르풍 곡에 최적화된 저중음 흉성 공명과 빌런 캐릭터 연기력이 압도적이며, 빠른 대사조 딕션과 리듬 쪼개기, 극적인 보컬 프라이 및 웃음소리 연출까지 완벽하게 소화함."
+        }
+      }
     },
     "Akx45HCYgf0": {
       "scoredAt": "2026-12-08T23:50:41Z",
@@ -3459,6 +3528,29 @@
           },
           "confidence": "high",
           "rationale": "빠른 템포의 강렬한 록 사운드 속에서 날카로운 성대 접촉과 정확한 딕션으로 높은 테시투라를 안정적으로 소화함. 프라이 엣지와 샤우팅 기교를 활용한 절박한 감정선 표현이 매우 탁월함."
+        }
+      }
+    },
+    "m0Db3CAxzsE": {
+      "scoredAt": "2026-12-19T09:28:17Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 8.9,
+            "volume": 8.2,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 청량한 미성과 정교한 믹스보이스로 군청의 높은 음역과 빠른 딕션을 깔끔하게 소화함. 성량의 압도감보다는 섬세한 호흡과 감정 표현이 돋보임."
         }
       }
     },
