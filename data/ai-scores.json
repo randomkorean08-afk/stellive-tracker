@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-18T23:21:07Z",
+  "updatedAt": "2026-12-19T06:30:58Z",
   "usage": {
     "2026-12-13": {
       "seconds": 10200,
@@ -28,6 +28,10 @@
     "2026-12-18": {
       "seconds": 7500,
       "requests": 21
+    },
+    "2026-12-19": {
+      "seconds": 600,
+      "requests": 1
     }
   },
   "videos": {
@@ -1311,6 +1315,29 @@
           },
           "confidence": "high",
           "rationale": "미나미 곡 특유의 빠른 딕션과 폭발적인 감정선을 정교한 엣지 보이스와 단단한 고음 벨팅, 섬세한 완급 조절로 완벽히 소화하며 탁월한 흡입력을 선보임."
+        }
+      }
+    },
+    "L8uU2RlsA9k": {
+      "scoredAt": "2026-12-19T06:30:58Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.3,
+            "range": 8.9,
+            "volume": 8.8,
+            "tone": 9.5,
+            "technique": 8.9,
+            "expression": 9.3,
+            "breath": 8.7,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "격렬한 3D 안무 속에서도 보컬로이드 특유의 빠른 딕션과 멜로디 도약을 정확한 음정과 리듬감으로 안정감 있게 소화하며 특유의 발랄한 음색과 라이브 에너지를 훌륭히 발휘함."
         }
       }
     },
