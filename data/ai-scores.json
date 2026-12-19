@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-19T11:22:20Z",
+  "updatedAt": "2026-12-19T12:30:08Z",
   "usage": {
     "2026-12-13": {
       "seconds": 10200,
@@ -30,8 +30,8 @@
       "requests": 21
     },
     "2026-12-19": {
-      "seconds": 3300,
-      "requests": 8
+      "seconds": 3600,
+      "requests": 9
     }
   },
   "videos": {
@@ -853,6 +853,29 @@
           },
           "confidence": "high",
           "rationale": "선명하고 단단한 발성으로 빠른 비트 속 음정과 리듬을 깔끔하게 유지하며, 곡 특유의 도발적이고 쿨한 표현을 안정적으로 전달함."
+        }
+      }
+    },
+    "Bhe35DpMlzk": {
+      "scoredAt": "2026-12-19T12:30:08Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.2,
+            "rhythm": 9.4,
+            "range": 8.9,
+            "volume": 8.9,
+            "tone": 9.3,
+            "technique": 9.1,
+            "expression": 9.2,
+            "breath": 9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "빠른 BPM과 가사 밀집 구간을 타이트한 딕션과 리듬감으로 살려내며, 날카롭고 매력적인 톤과 능숙한 뉘앙스 조절로 기가 특유의 키치하고 반항적인 스타일을 훌륭히 소화함."
         }
       }
     },
