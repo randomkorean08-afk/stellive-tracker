@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-19T06:30:58Z",
+  "updatedAt": "2026-12-19T08:29:46Z",
   "usage": {
     "2026-12-13": {
       "seconds": 10200,
@@ -30,8 +30,8 @@
       "requests": 21
     },
     "2026-12-19": {
-      "seconds": 600,
-      "requests": 1
+      "seconds": 1800,
+      "requests": 3
     }
   },
   "videos": {
@@ -1292,6 +1292,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 몽환적이고 청아한 위스퍼 보이스와 트렌디한 딕션이 곡의 뉘앙스를 탁월하게 살림. 가성 전환과 프레이징이 매끄러우나 성량 투사보다는 마이크 밀착 음색에 집중됨."
+        }
+      }
+    },
+    "KmoZvVh4rFw": {
+      "scoredAt": "2026-12-19T08:29:46Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 8.9,
+            "rhythm": 9.2,
+            "range": 8.4,
+            "volume": 8.5,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 9.3,
+            "breath": 8.4,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "3D 데뷔 무대에서 격한 안무를 소화하면서도 특유의 청량하고 귀여운 음색, 빠른 딕션을 살린 탁월한 리듬감과 캐릭터 몰입도 높은 안정적인 라이브를 선보임."
         }
       }
     },
@@ -3528,6 +3551,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 밝고 청량한 음색과 곡에 최적화된 귀여운 캐릭터 표현력이 돋보이며, 빠른 비트 위에서도 안정적인 피치와 리듬감을 선보임."
+        }
+      }
+    },
+    "nvRgBhHky7Q": {
+      "scoredAt": "2026-12-19T08:29:46Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 8.7,
+            "rhythm": 9.1,
+            "range": 8.5,
+            "volume": 8.6,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.2,
+            "breath": 8.5,
+            "live": 4.5
+          },
+          "confidence": "high",
+          "rationale": "우산을 활용한 격렬한 안무 속에서도 특유의 장난기 넘치는 음색을 유지하며 탄탄한 리듬감과 호흡 지지로 보컬로이드 곡을 안정감 있게 소화함."
         }
       }
     },
