@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-19T09:28:17Z",
+  "updatedAt": "2026-12-19T11:22:20Z",
   "usage": {
     "2026-12-13": {
       "seconds": 10200,
@@ -30,8 +30,8 @@
       "requests": 21
     },
     "2026-12-19": {
-      "seconds": 3000,
-      "requests": 7
+      "seconds": 3300,
+      "requests": 8
     }
   },
   "videos": {
@@ -1731,6 +1731,45 @@
           },
           "confidence": "high",
           "rationale": "맑고 투명한 두성/믹스 발성과 독보적인 청량한 음색으로 난이도 높은 보컬로이드 곡의 빠른 프레이징과 고음역 테시투라를 유려하게 소화함."
+        }
+      }
+    },
+    "Nt9LQLycIZk": {
+      "scoredAt": "2026-12-19T11:22:20Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 8.8,
+            "volume": 8.7,
+            "tone": 9.1,
+            "technique": 8.9,
+            "expression": 9,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "맑고 서늘한 톤 질감으로 정확한 피치와 깔끔한 딕션을 구사하며, 후렴과 솔로 파트에서 안정적인 고음 배치와 정돈된 호흡 지지를 들려줍니다."
+        },
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.7,
+            "volume": 8.7,
+            "tone": 9.2,
+            "technique": 9,
+            "expression": 9.2,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 허스키하면서도 장난기 어린 음색과 날카로운 어택이 곡의 다크한 무드와 잘 어우러지며, 리듬감과 프레이즈 종결 처리가 매우 탄탄합니다."
         }
       }
     },
