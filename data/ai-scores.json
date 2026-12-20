@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-19T17:19:39Z",
+  "updatedAt": "2026-12-20T09:53:14Z",
   "usage": {
     "2026-12-14": {
       "seconds": 3300,
@@ -28,6 +28,10 @@
     "2026-12-19": {
       "seconds": 5100,
       "requests": 14
+    },
+    "2026-12-20": {
+      "seconds": 1500,
+      "requests": 5
     }
   },
   "videos": {
@@ -120,6 +124,29 @@
           },
           "confidence": "high",
           "rationale": "청량하고 톡톡 튀는 곡 콘셉트에 최적화된 밝은 음색과 탄력 있는 리듬감이 돋보이며, 빠른 템포의 가사 소절과 발랄한 악센트를 매력적으로 살려냄."
+        }
+      }
+    },
+    "209_dJOJa0Y": {
+      "scoredAt": "2026-12-20T09:53:14Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.2,
+            "rhythm": 9.2,
+            "range": 8.9,
+            "volume": 8.8,
+            "tone": 9.5,
+            "technique": 9,
+            "expression": 9.3,
+            "breath": 9,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "퇴폐미와 그루브를 살린 독보적인 음색과 발음 뉘앙스가 돋보이며, 빠른 템포와 엇박 싱코페이션을 유려하게 타는 리듬감 및 탄탄한 성대 접촉과 가성 전환 테크닉이 매우 뛰어납니다."
         }
       }
     },
@@ -1399,6 +1426,29 @@
         }
       }
     },
+    "KJzmhOkm4-E": {
+      "scoredAt": "2026-12-20T09:53:14Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9.1,
+            "rhythm": 9.1,
+            "range": 8.3,
+            "volume": 8.2,
+            "tone": 9.2,
+            "technique": 8.8,
+            "expression": 9.2,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "트렌디한 R&B 싱랩 톤과 그루브가 돋보이며, 덤덤하면서도 톡 쏘는 가사 뉘앙스를 매력적으로 소화함. 편안한 성구 전환과 감각적인 딕션 처리가 인상적임."
+        }
+      }
+    },
     "KSCTkOn5Niw": {
       "scoredAt": "2026-12-15T03:28:18Z",
       "model": "gemini-flash-latest",
@@ -2556,6 +2606,45 @@
       "promptVersion": 3,
       "skipped": "not_singing"
     },
+    "WKY-KFCvm-A": {
+      "scoredAt": "2026-12-20T09:53:14Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.5,
+            "volume": 8.5,
+            "tone": 9.2,
+            "technique": 8.7,
+            "expression": 9.1,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "밝고 또렷한 톤과 탄력 있는 발음으로 도입부부터 에너지를 불어넣음. 듀엣 화음에서 조화로운 밸런스와 안정적인 템포감을 보여줌."
+        },
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.3,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 8.5,
+            "volume": 8.2,
+            "tone": 9.4,
+            "technique": 8.8,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 부드럽고 청량한 미성과 속삭이듯 섬세한 믹스 보이스로 곡의 여름 감성을 극대화함. 안정적인 피치와 리듬감 있는 프레이징이 돋보임."
+        }
+      }
+    },
     "WpdA5SeBras": {
       "scoredAt": "2026-12-05T18:40:35Z",
       "model": "gemini-flash-latest",
@@ -3165,6 +3254,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 통통 튀는 음색과 칼같은 딕션으로 곡의 댄서블한 그루브를 완벽히 살렸으며, 3D 안무를 소화하면서도 흔들림 없는 호흡과 안정적인 음정·발성을 유지했습니다."
+        }
+      }
+    },
+    "cu9oCSWGFIM": {
+      "scoredAt": "2026-12-20T09:53:14Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9,
+            "rhythm": 9.1,
+            "range": 8.3,
+            "volume": 8.2,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "트렌디한 R&B 그루브와 리듬감을 매력적으로 소화함. 특유의 속삭이듯 새침한 톤과 디테일한 발음 뉘앙스로 곡의 서사와 감정선을 탁월하게 표현함."
         }
       }
     },
@@ -4389,6 +4501,45 @@
           },
           "confidence": "high",
           "rationale": "냉소적인 읊조림부터 폭발적인 샤우팅까지 넘나드는 극적인 표현력과 음색 장악력이 압도적이며, 촘촘한 엇박 딕션을 타격감 있게 꽂아 넣는 리듬감이 매우 뛰어납니다."
+        }
+      }
+    },
+    "wfZANe71KcM": {
+      "scoredAt": "2026-12-20T09:53:14Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 8.9,
+            "rhythm": 8.9,
+            "range": 8.8,
+            "volume": 8.7,
+            "tone": 9.1,
+            "technique": 9,
+            "expression": 9,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "시이나 링고 파트의 복잡한 반음계 멜로디와 독특한 꺾기 기교를 깔끔한 공명과 세련된 딕션으로 안정감 있게 소화함."
+        },
+        "hanako-nana": {
+          "items": {
+            "vocalization": 12.8,
+            "pitch": 8.7,
+            "rhythm": 9.2,
+            "range": 8.4,
+            "volume": 8.7,
+            "tone": 9,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포의 랩 파트에서 탄력 넘치는 박자감과 또렷한 발음으로 그루브를 주도하며 개성 있는 악센트로 곡에 에너지를 더함."
         }
       }
     },
