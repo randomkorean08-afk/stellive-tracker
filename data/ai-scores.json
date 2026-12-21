@@ -3,12 +3,8 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-20T15:31:23Z",
+  "updatedAt": "2026-12-21T01:57:47Z",
   "usage": {
-    "2026-12-14": {
-      "seconds": 3300,
-      "requests": 11
-    },
     "2026-12-15": {
       "seconds": 2400,
       "requests": 8
@@ -32,6 +28,10 @@
     "2026-12-20": {
       "seconds": 1800,
       "requests": 6
+    },
+    "2026-12-21": {
+      "seconds": 300,
+      "requests": 1
     }
   },
   "videos": {
@@ -3638,6 +3638,29 @@
           },
           "confidence": "medium",
           "rationale": "동요풍의 단순한 멜로디 안에서 특유의 장난기 어린 캐릭터 톤과 맛깔스러운 추임새를 잘 살렸으나, 곡의 특성상 발성적 깊이나 기교, 음역 확장을 확인하기에는 한계가 있습니다."
+        }
+      }
+    },
+    "i5ZEIsWt0Fk": {
+      "scoredAt": "2026-12-21T01:57:47Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 12.7,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.6,
+            "volume": 8.2,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "청량하고 발랄한 캐릭터 음색을 극대화해 곡의 서머 무드를 훌륭히 살렸습니다. 탄력적인 리듬 처리와 안정적인 인토네이션이 돋보이며, 가벼운 발성 특성상 파워는 다소 제한적입니다."
         }
       }
     },
