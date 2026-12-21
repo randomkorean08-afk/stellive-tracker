@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-21T01:57:47Z",
+  "updatedAt": "2026-12-21T08:26:31Z",
   "usage": {
     "2026-12-15": {
       "seconds": 2400,
@@ -30,8 +30,8 @@
       "requests": 6
     },
     "2026-12-21": {
-      "seconds": 300,
-      "requests": 1
+      "seconds": 1200,
+      "requests": 4
     }
   },
   "videos": {
@@ -655,6 +655,29 @@
           },
           "confidence": "high",
           "rationale": "청량하고 산뜻한 비강·두성 공명으로 80년대 아이돌 팝 감성을 탁월하게 재현함. 도입부 고음 도약의 깨끗한 발성과 통통 튀는 탄력적인 리듬감 및 화사한 음색 전달력이 돋보임."
+        }
+      }
+    },
+    "8vQfO5tT85k": {
+      "scoredAt": "2026-12-21T08:26:31Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.4,
+            "pitch": 9.1,
+            "rhythm": 9.4,
+            "range": 8.8,
+            "volume": 8.7,
+            "tone": 9.3,
+            "technique": 9.1,
+            "expression": 9.3,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 엣지 있는 매력적인 음색과 고난도 랩 파트의 타이트한 그루브·딕션이 돋보이며, 가성과 믹스보이스의 세련된 완급 조절로 원곡의 다크한 무드를 완성도 높게 구현함."
         }
       }
     },
@@ -2829,6 +2852,29 @@
         }
       }
     },
+    "ZJ7TFaFyYwc": {
+      "scoredAt": "2026-12-21T08:26:31Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9,
+            "rhythm": 9.2,
+            "range": 8.6,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "빠른 템포의 16분음표 딕션과 싱코페이션을 탄력 있게 소화함. 특유의 청량하고 개성 있는 톤과 장난기 섞인 시티팝 뉘앙스를 세련되게 살린 표현력이 돋보임."
+        }
+      }
+    },
     "Zetk77I6_s8": {
       "scoredAt": "2026-12-05T17:40:12Z",
       "model": "gemini-flash-latest",
@@ -3484,6 +3530,29 @@
           },
           "confidence": "high",
           "rationale": "빠른 템포의 덴파송에 맞춘 타이트한 딕션과 리듬감, 캐릭터성이 극대화된 톤과 대사 파트의 멘헤라적 감정 연출이 탁월하나, 장르 특성상 성량 폭과 음역대는 다소 한정적임."
+        }
+      }
+    },
+    "fAgAE9JmnOs": {
+      "scoredAt": "2026-12-21T08:26:31Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.2,
+            "range": 8.7,
+            "volume": 8.3,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "특유의 맑고 달콤한 음색과 산뜻한 그루브감이 곡의 분위기와 완벽히 어우러집니다. 가성과 진성을 오가는 성구 전환이 매끄럽고 리듬을 타는 섬세한 딕션과 호흡 제어가 돋보입니다."
         }
       }
     },
