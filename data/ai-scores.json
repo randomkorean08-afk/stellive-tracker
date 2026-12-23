@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-22T01:11:24Z",
+  "updatedAt": "2026-12-23T21:48:08Z",
   "usage": {
     "2026-12-17": {
       "seconds": 1800,
@@ -28,6 +28,10 @@
     "2026-12-22": {
       "seconds": 600,
       "requests": 2
+    },
+    "2026-12-23": {
+      "seconds": 300,
+      "requests": 1
     }
   },
   "videos": {
@@ -4623,6 +4627,29 @@
           },
           "confidence": "high",
           "rationale": "속삭이듯 섬세하고 몽환적인 시그니처 음색이 곡의 감성과 잘 맞물리며, 가성과 믹스를 오가는 부드러운 성구 전환과 디테일한 감정 표현이 돋보입니다."
+        }
+      }
+    },
+    "vPYXOD9Q-Ek": {
+      "scoredAt": "2026-12-23T21:48:08Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.7,
+            "pitch": 9.3,
+            "rhythm": 9.1,
+            "range": 9.2,
+            "volume": 8.9,
+            "tone": 9.5,
+            "technique": 9.2,
+            "expression": 9.4,
+            "breath": 9.1,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "동양풍 판타지 발라드에 맞춘 맑고 정교한 두성·믹스 발성과 섬세한 비브라토가 돋보이며, 도입부 보컬리즈부터 후렴구 고음까지 서정적인 감정선과 호흡 유지가 탁월함."
         }
       }
     },
