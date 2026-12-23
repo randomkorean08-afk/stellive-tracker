@@ -1,8 +1,143 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T08:14:20Z",
+  "updatedAt": "2026-12-23T13:16:47Z",
   "_note": "기준선 PDF(2026-11-17) 시드 27개. 제목의 조회수 표기는 제거함. status=unverified: 첫 수집 실행 때 oEmbed로 실존·업로드 채널을 검증해야 함(PDF 추출 ID는 l/1/0/O 혼동 위험).",
   "videos": {
+    "aT848Zm8c4I": {
+      "videoId": "aT848Zm8c4I",
+      "title": "결국 굴복하고 말았습니다...",
+      "previousTitles": [],
+      "channelKey": "shirayuki-hina",
+      "seenOnChannels": [
+        "shirayuki-hina"
+      ],
+      "publishedAt": "2026-12-23T09:00:33+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "non_music",
+        "members": [
+          "shirayuki-hina"
+        ],
+        "matchedRules": [
+          "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "RZw5RSV_wCg": {
+      "videoId": "RZw5RSV_wCg",
+      "title": "천적을 만난 망아지",
+      "previousTitles": [],
+      "channelKey": "ayatsuno-yuni",
+      "seenOnChannels": [
+        "ayatsuno-yuni"
+      ],
+      "publishedAt": "2026-12-23T09:00:06+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "non_music",
+        "members": [
+          "ayatsuno-yuni"
+        ],
+        "matchedRules": [
+          "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "SqTPuHHvr-U": {
+      "videoId": "SqTPuHHvr-U",
+      "title": "[2026.12.03 아야츠노 유니] 한로로 - 사랑하게 될 거야",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-23T08:37:20+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLPFvJl-iePRw",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "ayatsuno-yuni"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "gUqPe57z-Zo": {
+      "videoId": "gUqPe57z-Zo",
+      "title": "[2026.12.03 아야츠노 유니] 히구치 아이 - 악마의 아이",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-23T08:37:15+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLPFvJl-iePRw",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "ayatsuno-yuni"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "eENGvEr7InI": {
+      "videoId": "eENGvEr7InI",
+      "title": "이런 나 조금 멋있을지도?",
+      "previousTitles": [],
+      "channelKey": "tenko-shibuki",
+      "seenOnChannels": [
+        "tenko-shibuki"
+      ],
+      "publishedAt": "2026-12-23T08:30:27+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "non_music",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "gYbCGsK58VY": {
       "videoId": "gYbCGsK58VY",
       "title": "걍 바람피면 죽는거야",
@@ -30,6 +165,33 @@
         "reviewReasons": []
       }
     },
+    "5ywwlCTb3Ps": {
+      "videoId": "5ywwlCTb3Ps",
+      "title": "Ghost Train #vtuber #shorts #리코 #스텔라이브 #챌린지 #meme #애니메이션 #하츠네미쿠 #카사네테토",
+      "previousTitles": [],
+      "channelKey": "yuzuha-riko",
+      "seenOnChannels": [
+        "yuzuha-riko"
+      ],
+      "publishedAt": "2026-12-23T06:16:44+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "4HdfUeAXtfo": {
       "videoId": "4HdfUeAXtfo",
       "title": "엄마 몰래 나쁜 거 가르쳐주는 이모",
@@ -52,6 +214,87 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "QddFHyDZP-0": {
+      "videoId": "QddFHyDZP-0",
+      "title": "지지예요 지지! #shorts #vtuber",
+      "previousTitles": [],
+      "channelKey": "sakihane-fuya",
+      "seenOnChannels": [
+        "sakihane-fuya"
+      ],
+      "publishedAt": "2026-12-22T22:00:14+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "dfkMuyCVAJI": {
+      "videoId": "dfkMuyCVAJI",
+      "title": "[2026.12.03 아야츠노 유니] 타카하시 요코 - 잔혹한 천사의 테제",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-22T14:41:18+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLPFvJl-iePRw",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "ayatsuno-yuni"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "H2i0LZryv24": {
+      "videoId": "H2i0LZryv24",
+      "title": "[2026.12.03 아야츠노 유니] KANA-BOON - 실루엣",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-22T14:40:47+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLPFvJl-iePRw",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "ayatsuno-yuni"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -182,17 +425,42 @@
       "failStreak": 0,
       "isShort": false,
       "auto": {
-        "category": "original",
+        "category": "solo_cover",
         "members": [
           "akane-lize"
         ],
         "matchedRules": [
-          "R35-original"
+          "R40-cover"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "category_conflict"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "g1MoynTJQEc": {
+      "videoId": "g1MoynTJQEc",
+      "title": "지지마! 강하다! 리제 선배! #shorts #vtuber",
+      "previousTitles": [],
+      "channelKey": "akane-lize",
+      "seenOnChannels": [
+        "akane-lize"
+      ],
+      "publishedAt": "2026-12-22T05:30:14+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "E9yt-C4bMSg": {
@@ -218,10 +486,8 @@
         "matchedRules": [
           "P01-playlist-song"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "playlist_official_candidate"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "y8IsPXkhjwM": {
@@ -248,6 +514,33 @@
         ],
         "matchedRules": [
           "R35-original"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "IwnjNf0QoEI": {
+      "videoId": "IwnjNf0QoEI",
+      "title": "[2026.12.04 유즈하 리코] 레드벨벳 - Bad Boy",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-21T10:37:48+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLHNTPMs6seXo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -324,17 +617,42 @@
       "failStreak": 0,
       "isShort": false,
       "auto": {
-        "category": "original",
+        "category": "solo_cover",
         "members": [
           "tokino-meri"
         ],
         "matchedRules": [
-          "R35-original"
+          "R40-cover"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "category_conflict"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "E2SPqw-QXf8": {
+      "videoId": "E2SPqw-QXf8",
+      "title": "후배 농사 망했다 #cartoon #comic #vtuber #shorts",
+      "previousTitles": [],
+      "channelKey": "shirayuki-hina",
+      "seenOnChannels": [
+        "shirayuki-hina"
+      ],
+      "publishedAt": "2026-12-21T05:00:30+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "shirayuki-hina"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "FyfWg4CLLJE": {
@@ -378,6 +696,33 @@
         "reviewReasons": [
           "group_expansion"
         ]
+      }
+    },
+    "jjafXz3aWPY": {
+      "videoId": "jjafXz3aWPY",
+      "title": "[2026.12.04 유즈하 리코] Ado - 신시대",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-20T11:56:54+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLHNTPMs6seXo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "hB8VkbgUzuM": {
@@ -434,6 +779,60 @@
         "reviewReasons": []
       }
     },
+    "4y5Zpw_kEIU": {
+      "videoId": "4y5Zpw_kEIU",
+      "title": "부자송 #shorts #vtuber",
+      "previousTitles": [],
+      "channelKey": "tenko-shibuki",
+      "seenOnChannels": [
+        "tenko-shibuki"
+      ],
+      "publishedAt": "2026-12-20T06:04:08+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "T2Y9NipIp10": {
+      "videoId": "T2Y9NipIp10",
+      "title": "랑구라는 별명이 생기게 된 이유.. #vtuber #shorts #코가네랑",
+      "previousTitles": [],
+      "channelKey": "kogane-rang",
+      "seenOnChannels": [
+        "kogane-rang"
+      ],
+      "publishedAt": "2026-12-20T06:00:38+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "kogane-rang"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "aU9_5HENPAs": {
       "videoId": "aU9_5HENPAs",
       "title": "죄송해요 비싼 척해서 죄송해요...!",
@@ -456,6 +855,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "vAjGBmCcsPo": {
+      "videoId": "vAjGBmCcsPo",
+      "title": "호박모자 씌워줘 #vtuber #shorts #스텔라이브 #리코 #용사툰",
+      "previousTitles": [],
+      "channelKey": "yuzuha-riko",
+      "seenOnChannels": [
+        "yuzuha-riko"
+      ],
+      "publishedAt": "2026-12-20T05:21:01+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "R10-short"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -486,6 +912,48 @@
         ],
         "reviewRequired": false,
         "reviewReasons": []
+      }
+    },
+    "UwtJiwxKfGU": {
+      "videoId": "UwtJiwxKfGU",
+      "title": "Christmas just makes me happy",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-20",
+      "source": "manual",
+      "firstSeenAt": "2026-12-23T13:16:31Z",
+      "lastSeenInFeedAt": null,
+      "status": "active",
+      "statusCheckedAt": "2026-12-23T13:16:31Z",
+      "failStreak": 0,
+      "isShort": false,
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "ayatsuno-yuni",
+          "sakihane-fuya",
+          "akane-lize",
+          "shirayuki-hina",
+          "neneko-mashiro",
+          "arahashi-tabi",
+          "tenko-shibuki",
+          "aokumo-rin",
+          "hanako-nana",
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "M01-manual-clip"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      },
+      "manual": {
+        "song": "Christmas just makes me happy",
+        "uploader": "StelLive - Topic",
+        "uploaderUrl": "https://www.youtube.com/channel/UCbiWR9pa5YTRknGPzn0l8Ww",
+        "note": "Our Little Christmas 공식 음원 (overrides.json에서 original 확정)",
+        "addedAt": "2026-12-23T13:16:31Z"
       }
     },
     "BbLEnG3sD-A": {
@@ -561,6 +1029,33 @@
         "category": "stream_song",
         "members": [
           "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "FY_DYWfshs8": {
+      "videoId": "FY_DYWfshs8",
+      "title": "[2026.12.04 유즈하 리코] Vaundy - 주마등",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-19T13:25:52+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLHNTPMs6seXo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
         ],
         "matchedRules": [
           "P01-playlist-song"
@@ -648,6 +1143,60 @@
         "reviewReasons": []
       }
     },
+    "gaayeXRRr_0": {
+      "videoId": "gaayeXRRr_0",
+      "title": "나를 좋아하는 선배 #vtuber #shorts #스텔라이브 #리코 #용사툰",
+      "previousTitles": [],
+      "channelKey": "yuzuha-riko",
+      "seenOnChannels": [
+        "yuzuha-riko"
+      ],
+      "publishedAt": "2026-12-19T05:31:51+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "zxut2X3-iUQ": {
+      "videoId": "zxut2X3-iUQ",
+      "title": "이것이 아이돌의 가글이다 #vtuber #shorts",
+      "previousTitles": [],
+      "channelKey": "akane-lize",
+      "seenOnChannels": [
+        "akane-lize"
+      ],
+      "publishedAt": "2026-12-19T05:30:26+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "L9vRgW0arlA": {
       "videoId": "L9vRgW0arlA",
       "title": "스텔라이브 2기생 아라하시 타비 님...",
@@ -676,6 +1225,33 @@
         "reviewReasons": []
       }
     },
+    "pwJ16DmFyME": {
+      "videoId": "pwJ16DmFyME",
+      "title": "타비의 사쿠란보 챌린지🍒 #shorts #vtuber #타비",
+      "previousTitles": [],
+      "channelKey": "arahashi-tabi",
+      "seenOnChannels": [
+        "arahashi-tabi"
+      ],
+      "publishedAt": "2026-12-19T04:00:07+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "arahashi-tabi"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "EjtMOJeZ_rg": {
       "videoId": "EjtMOJeZ_rg",
       "title": "이런 걸 원한 거지? 엉덩이 대",
@@ -698,6 +1274,60 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "QDgP28hYMV0": {
+      "videoId": "QDgP28hYMV0",
+      "title": "[2026.12.04 유즈하 리코] Eve - 마음에 드시는 대로",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-18T15:30:09+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLHNTPMs6seXo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "5gtFZ9NwJVU": {
+      "videoId": "5gtFZ9NwJVU",
+      "title": "[2026.12.04 유즈하 리코] 홍진영 - 산다는 건",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-18T14:30:25+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLHNTPMs6seXo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -822,7 +1452,7 @@
       "publishedAt": "2026-12-18T04:00:18+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-19T05:24:57Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -833,6 +1463,141 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "7ckCgouOog8": {
+      "videoId": "7ckCgouOog8",
+      "title": "지금뭐해?지금뭐해?지금뭐해?지금뭐해?지금뭐해?지금뭐해?지금뭐해?지금뭐해?지금뭐해?지금뭐해? #shorts #vtuber",
+      "previousTitles": [],
+      "channelKey": "sakihane-fuya",
+      "seenOnChannels": [
+        "sakihane-fuya"
+      ],
+      "publishedAt": "2026-12-17T22:00:10+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "UeP-Zc2QPE8": {
+      "videoId": "UeP-Zc2QPE8",
+      "title": "[2026.12.04 유즈하 리코] 하현상 - 불꽃놀이",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-17T13:15:06+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLHNTPMs6seXo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "VHDYhVE0pFM": {
+      "videoId": "VHDYhVE0pFM",
+      "title": "[2026.12.04 유즈하 리코] 비비 - 밤양갱",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-17T12:30:04+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLHNTPMs6seXo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "QvIIz9OUUqw": {
+      "videoId": "QvIIz9OUUqw",
+      "title": "[2026.12.04 유즈하 리코] 티아라 - Day By Day",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-17T12:00:04+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLHNTPMs6seXo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "IALs3S1fay0": {
+      "videoId": "IALs3S1fay0",
+      "title": "[2026.12.04 유즈하 리코] YOASOBI - 밤을 달리다",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-17T11:45:08+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLHNTPMs6seXo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -957,7 +1722,7 @@
       "publishedAt": "2026-12-17T07:04:51+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-19T05:24:57Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -1527,7 +2292,7 @@
       "publishedAt": "2026-12-16T05:45:22+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-19T05:24:57Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -1535,6 +2300,33 @@
         "category": "excluded_short",
         "members": [
           "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "6bspvytBOrM": {
+      "videoId": "6bspvytBOrM",
+      "title": "스텔 빠따치는 정리제식 야라라라 #cover #shorts",
+      "previousTitles": [],
+      "channelKey": "akane-lize",
+      "seenOnChannels": [
+        "akane-lize"
+      ],
+      "publishedAt": "2026-12-16T05:30:08+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "akane-lize"
         ],
         "matchedRules": [
           "R10-short"
@@ -1676,6 +2468,33 @@
         "reviewReasons": []
       }
     },
+    "eTd7sqaJJ08": {
+      "videoId": "eTd7sqaJJ08",
+      "title": "유즈하 리코 - 꿈꾸던 어른이 되었나요? (머무르) Live cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-15T08:30:25+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "cPlgtWbvH_Y": {
       "videoId": "cPlgtWbvH_Y",
       "title": "글X 페토들 집합💢",
@@ -1795,7 +2614,7 @@
       "publishedAt": "2026-12-14T08:00:39+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-19T06:30:04Z",
-      "lastSeenInFeedAt": "2026-12-19T06:30:04Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -1822,7 +2641,7 @@
       "publishedAt": "2026-12-14T05:14:27+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-15T07:34:08Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -1849,7 +2668,7 @@
       "publishedAt": "2026-12-14T05:00:23+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-14T05:35:46Z",
-      "lastSeenInFeedAt": "2026-12-16T06:37:44Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -1857,6 +2676,33 @@
         "category": "excluded_short",
         "members": [
           "shirayuki-hina"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "3gftAxETUaw": {
+      "videoId": "3gftAxETUaw",
+      "title": "귀엽네 마치 나처럼ㅋㅋ #쁘띠플래닛 #HoYoverse #shorts",
+      "previousTitles": [],
+      "channelKey": "arahashi-tabi",
+      "seenOnChannels": [
+        "arahashi-tabi"
+      ],
+      "publishedAt": "2026-12-14T04:00:02+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "arahashi-tabi"
         ],
         "matchedRules": [
           "R10-short"
@@ -1887,6 +2733,33 @@
         ],
         "matchedRules": [
           "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "n6gpTE1f6nk": {
+      "videoId": "n6gpTE1f6nk",
+      "title": "바쿠오빠∼바쿠언니∼ #shorts #vtuber",
+      "previousTitles": [],
+      "channelKey": "sakihane-fuya",
+      "seenOnChannels": [
+        "sakihane-fuya"
+      ],
+      "publishedAt": "2026-12-13T22:00:38+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "R10-short"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -2010,7 +2883,7 @@
       "publishedAt": "2026-12-13T08:00:13+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-19T05:24:57Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -2064,7 +2937,7 @@
       "publishedAt": "2026-12-13T07:10:35+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-13T07:42:58Z",
-      "lastSeenInFeedAt": "2026-12-13T07:42:58Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -2255,7 +3128,7 @@
       "publishedAt": "2026-12-12T06:01:49+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-15T07:34:08Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -2263,6 +3136,33 @@
         "category": "excluded_short",
         "members": [
           "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "HA8_tASXyjY": {
+      "videoId": "HA8_tASXyjY",
+      "title": "리제의 인생 첫 알리오 올리오 #vtuber #shorts",
+      "previousTitles": [],
+      "channelKey": "akane-lize",
+      "seenOnChannels": [
+        "akane-lize"
+      ],
+      "publishedAt": "2026-12-12T05:30:34+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "akane-lize"
         ],
         "matchedRules": [
           "R10-short"
@@ -2527,7 +3427,7 @@
       "publishedAt": "2026-12-11T05:00:30+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-14T05:35:46Z",
-      "lastSeenInFeedAt": "2026-12-16T06:37:44Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -2608,7 +3508,7 @@
       "publishedAt": "2026-12-10T09:00:30+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-18T07:51:32Z",
-      "lastSeenInFeedAt": "2026-12-18T07:51:32Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -2662,7 +3562,7 @@
       "publishedAt": "2026-12-10T08:00:34+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-12T05:10:23Z",
-      "lastSeenInFeedAt": "2026-12-19T06:30:04Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -2689,7 +3589,7 @@
       "publishedAt": "2026-12-09T09:58:47+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-19T05:24:57Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -2835,6 +3735,60 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "vbdfc35OHz0": {
+      "videoId": "vbdfc35OHz0",
+      "title": "자기소개조차 평범하지 않은 그녀들 #vtuber #shorts",
+      "previousTitles": [],
+      "channelKey": "akane-lize",
+      "seenOnChannels": [
+        "akane-lize"
+      ],
+      "publishedAt": "2026-12-09T05:30:21+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "m8ni32oVHe0": {
+      "videoId": "m8ni32oVHe0",
+      "title": "☘️[24.09.11] 유즈하 리코 - 어른(손디아) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-08T15:36:38+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -3027,6 +3981,33 @@
         "reviewReasons": []
       }
     },
+    "-3sZ5yXAP0Q": {
+      "videoId": "-3sZ5yXAP0Q",
+      "title": "타비도 미안 이제 곶감! #shorts #vtuber #타비",
+      "previousTitles": [],
+      "channelKey": "arahashi-tabi",
+      "seenOnChannels": [
+        "arahashi-tabi"
+      ],
+      "publishedAt": "2026-12-07T03:00:37+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "arahashi-tabi"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "dn7Vt4utAJM": {
       "videoId": "dn7Vt4utAJM",
       "title": "지능이 올라가는 브금 #shorts #vtuber",
@@ -3038,7 +4019,7 @@
       "publishedAt": "2026-12-06T22:00:31+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-09T06:30:31Z",
-      "lastSeenInFeedAt": "2026-12-13T07:42:58Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -3740,7 +4721,7 @@
       "publishedAt": "2026-12-05T03:00:37+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-18T07:51:32Z",
-      "lastSeenInFeedAt": "2026-12-18T07:51:32Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -3886,6 +4867,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "Krz41ppvoC8": {
+      "videoId": "Krz41ppvoC8",
+      "title": "따비가 째포하게써!🚨 #shorts #vtuber #타비",
+      "previousTitles": [],
+      "channelKey": "arahashi-tabi",
+      "seenOnChannels": [
+        "arahashi-tabi"
+      ],
+      "publishedAt": "2026-12-04T04:04:05+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "arahashi-tabi"
+        ],
+        "matchedRules": [
+          "R10-short"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -4039,7 +5047,7 @@
       "publishedAt": "2026-12-03T05:00:16+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-14T05:35:46Z",
-      "lastSeenInFeedAt": "2026-12-16T06:37:44Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -4172,7 +5180,7 @@
       "publishedAt": "2026-12-02T08:00:11+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-19T05:24:57Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -4226,7 +5234,7 @@
       "publishedAt": "2026-12-02T07:00:36+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-15T05:29:51Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -4280,7 +5288,7 @@
       "publishedAt": "2026-12-01T22:00:06+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-09T06:30:31Z",
-      "lastSeenInFeedAt": "2026-12-13T07:42:58Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -4522,7 +5530,7 @@
       "publishedAt": "2026-11-30T08:00:31+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-12T05:10:23Z",
-      "lastSeenInFeedAt": "2026-12-19T06:30:04Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -4530,6 +5538,33 @@
         "category": "excluded_short",
         "members": [
           "hanako-nana"
+        ],
+        "matchedRules": [
+          "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "nSH19zfWSxQ": {
+      "videoId": "nSH19zfWSxQ",
+      "title": "타비랑 뿡댕이, 누가 먼저 좋아했나요? 🩵 #shorts #vtuber #타비",
+      "previousTitles": [],
+      "channelKey": "arahashi-tabi",
+      "seenOnChannels": [
+        "arahashi-tabi"
+      ],
+      "publishedAt": "2026-11-30T04:00:17+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "excluded_short",
+        "members": [
+          "arahashi-tabi"
         ],
         "matchedRules": [
           "R10-short"
@@ -4587,6 +5622,141 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "BLZxDl1gkkg": {
+      "videoId": "BLZxDl1gkkg",
+      "title": "☘️[24.09.09] 유즈하 리코 - 미룬이(이제규) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-29T09:45:53+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "tA3ULz2xyqc": {
+      "videoId": "tA3ULz2xyqc",
+      "title": "☘️[24.09.06] 유즈하 리코 - 케세라세라(ケセラセラ) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-29T09:03:56+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "w4ZQ4keRcLM": {
+      "videoId": "w4ZQ4keRcLM",
+      "title": "☘️[24.09.06] 유즈하 리코 - 만찬가(晩餐歌) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-29T09:03:52+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "I1AIKmpBm4k": {
+      "videoId": "I1AIKmpBm4k",
+      "title": "☘️[24.09.06] 유즈하 리코 - 역광(逆光) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-29T09:03:47+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "qWp71eGNGXI": {
+      "videoId": "qWp71eGNGXI",
+      "title": "☘️[24.09.06] 유즈하 리코 - 증표(소드 아트 온라인ost) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-29T09:03:05+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -5142,6 +6312,39 @@
         "reviewReasons": []
       }
     },
+    "7VwRNtQZxHg": {
+      "videoId": "7VwRNtQZxHg",
+      "title": "MV | 아야츠노 유니 - 자그만 기적 (A Tiny Miracle) ['호랑이 들어와요 2' OP]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-27",
+      "source": "manual",
+      "firstSeenAt": "2026-12-23T13:16:40Z",
+      "lastSeenInFeedAt": null,
+      "status": "active",
+      "statusCheckedAt": "2026-12-23T13:16:40Z",
+      "failStreak": 0,
+      "isShort": false,
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "ayatsuno-yuni"
+        ],
+        "matchedRules": [
+          "M01-manual-clip"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      },
+      "manual": {
+        "song": "자그만 기적 (A Tiny Miracle)",
+        "uploader": "DanalEntertainment",
+        "uploaderUrl": "https://www.youtube.com/@DanalEntertainment",
+        "note": "호랑이 들어와요 2 공식 OP MV (overrides.json에서 original 확정)",
+        "addedAt": "2026-12-23T13:16:40Z"
+      }
+    },
     "SF7xfmTAuk0": {
       "videoId": "SF7xfmTAuk0",
       "title": "이제부터 네 이름은 범식이여 - [스텔라 핫클립]",
@@ -5259,7 +6462,7 @@
       "publishedAt": "2026-11-26T08:00:26+00:00",
       "source": "rss",
       "firstSeenAt": "2026-11-28T05:49:27Z",
-      "lastSeenInFeedAt": "2026-12-13T07:42:58Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -5326,6 +6529,168 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "ySV0WuWvipk": {
+      "videoId": "ySV0WuWvipk",
+      "title": "☘️[24.09.04] 유즈하 리코 - Yellow(Coldplay) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-25T14:55:24+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "Lf2_YBQSbEY": {
+      "videoId": "Lf2_YBQSbEY",
+      "title": "☘️[24.09.04] 유즈하 리코 - Close To You(Carpenters) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-25T14:55:19+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "hFCn4Emx_aw": {
+      "videoId": "hFCn4Emx_aw",
+      "title": "☘️[24.09.04] 유즈하 리코 - Take Me Home, Country Roads(John Denver) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-25T14:55:04+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "e5TDs96-Ucs": {
+      "videoId": "e5TDs96-Ucs",
+      "title": "☘️[24.09.03] 유즈하 리코 - 누군가의 빛나던(위수) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-25T14:54:55+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "69bgPsAPg0M": {
+      "videoId": "69bgPsAPg0M",
+      "title": "☘️[24.09.03] 유즈하 리코 - WAY 4 LUV(플레이브) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-25T14:53:18+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "uqLEJLy3ig0": {
+      "videoId": "uqLEJLy3ig0",
+      "title": "☘️[24.09.03] 유즈하 리코 - 청춘(우효) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-25T14:52:19+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -5439,6 +6804,33 @@
         "reviewReasons": []
       }
     },
+    "e59O74U7zr4": {
+      "videoId": "e59O74U7zr4",
+      "title": "☘️[24.09.02] 유즈하 리코 - 고민중독(QWER) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-25T06:17:16+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "XWzvqDQbT2k": {
       "videoId": "XWzvqDQbT2k",
       "title": "선배님 쫄? #vtuber #shorts",
@@ -5504,7 +6896,7 @@
       "publishedAt": "2026-11-24T22:00:33+00:00",
       "source": "rss",
       "firstSeenAt": "2026-11-27T05:54:16Z",
-      "lastSeenInFeedAt": "2026-12-13T07:42:58Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -5560,7 +6952,7 @@
       "publishedAt": "2026-11-24T10:00:05+00:00",
       "source": "rss",
       "firstSeenAt": "2026-11-26T19:54:40Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -5612,7 +7004,7 @@
       "publishedAt": "2026-11-24T09:00:25+00:00",
       "source": "rss",
       "firstSeenAt": "2026-12-15T05:29:51Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -6051,7 +7443,7 @@
       "publishedAt": "2026-11-22T04:00:01+00:00",
       "source": "rss",
       "firstSeenAt": "2026-11-28T05:49:27Z",
-      "lastSeenInFeedAt": "2026-12-19T06:30:04Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -6568,7 +7960,7 @@
       "publishedAt": "2026-11-19T08:00:05Z",
       "source": "backfill",
       "firstSeenAt": "2026-11-21T00:54:02Z",
-      "lastSeenInFeedAt": "2026-12-19T06:30:04Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -7198,6 +8590,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "xMJfxirt9Rc": {
+      "videoId": "xMJfxirt9Rc",
+      "title": "토아 음색 진짜 미쳤음;;(positive)🎵 ROSÉ - toxic till the end",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-15T08:24:00+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLTYJqgV9VvP8",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shizuki-toa"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -7840,6 +9259,33 @@
         "reviewReasons": []
       }
     },
+    "Tq1IGky4gaA": {
+      "videoId": "Tq1IGky4gaA",
+      "title": "[싱크룸/어비스] 시즈키 토아 - toxic till the end lyrics 가사",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-12T13:35:40+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLRD-EhUFupVo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shizuki-toa"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "enWE_c4lGAY": {
       "videoId": "enWE_c4lGAY",
       "title": "나는 싱싱한 후배 보러 왔어",
@@ -7975,6 +9421,33 @@
         "reviewReasons": []
       }
     },
+    "Ye5fjtjA9S8": {
+      "videoId": "Ye5fjtjA9S8",
+      "title": "안녕 디지몬 | 하나요 히요리",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-12T02:54:36+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLF1mjprky2Ww",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "hanayo-hiyori"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "Lj5ZZmLSO3I": {
       "videoId": "Lj5ZZmLSO3I",
       "title": "\"유니야.\" #삐질게챌린지 #bbijilgechallenge #스텔라이브 #ステライブ #후야 #sakihanehuya #vtuber",
@@ -7997,6 +9470,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "-Q-6mv2jUs4": {
+      "videoId": "-Q-6mv2jUs4",
+      "title": "살구송 | 하나요 히요리",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-11T21:32:16+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLF1mjprky2Ww",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "hanayo-hiyori"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -8734,6 +10234,33 @@
         "reviewReasons": []
       }
     },
+    "NgkHaaF6Tew": {
+      "videoId": "NgkHaaF6Tew",
+      "title": "mosi mosi?(楽音/사사네) | 하나요 히요리 cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-09T13:31:01+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLF1mjprky2Ww",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "hanayo-hiyori"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "l0kkrNdU5Ww": {
       "videoId": "l0kkrNdU5Ww",
       "title": "[싱크룸/어비스] 토키노메리 × 코가네 랑 × 시즈키 토아 × 하나요 히요리 - 실루엣 lyrics 가사",
@@ -9216,6 +10743,33 @@
         "reviewReasons": []
       }
     },
+    "WaWaA3dfSzc": {
+      "videoId": "WaWaA3dfSzc",
+      "title": "심술 | 하나요 히요리 cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-07T06:07:13+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLF1mjprky2Ww",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "hanayo-hiyori"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "qCRD78-OPQo": {
       "videoId": "qCRD78-OPQo",
       "title": "하핫이 누나와 즈하핫 누나 [10월 핫클립]",
@@ -9265,6 +10819,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "w0Hbc5dlvY4": {
+      "videoId": "w0Hbc5dlvY4",
+      "title": "당신의 연인이 되고싶어(貴方の恋人になりたい) | 하나요 히요리 cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-07T05:23:00+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLF1mjprky2Ww",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "hanayo-hiyori"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -10417,6 +11998,33 @@
         "reviewReasons": []
       }
     },
+    "bsgCbrzIdz4": {
+      "videoId": "bsgCbrzIdz4",
+      "title": "토아의 매력이 잘 드러나는 곡🩷 DEAN - Instagram",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-05T07:15:31+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLRD-EhUFupVo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shizuki-toa"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "mlViDLWB5to": {
       "videoId": "mlViDLWB5to",
       "title": "어비스Abyss cover - BLACK★ROCK SHOOTER(ryo)",
@@ -11044,6 +12652,33 @@
         "category": "stream_song",
         "members": [
           "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "MQc09RdOMOU": {
+      "videoId": "MQc09RdOMOU",
+      "title": "토기도문 직전 토아가 부른 노래 🎶 요루시카 - 잊어주세요",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-11-02T13:05:36+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLTYJqgV9VvP8",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shizuki-toa"
         ],
         "matchedRules": [
           "P01-playlist-song"
@@ -12062,6 +13697,33 @@
         "reviewReasons": []
       }
     },
+    "9PpeiD_wMdA": {
+      "videoId": "9PpeiD_wMdA",
+      "title": "토아의 잔잔한 새벽 노래💕 태연 - 11:11",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-30T12:39:17+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLRD-EhUFupVo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shizuki-toa"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "MrjBZzuUSj4": {
       "videoId": "MrjBZzuUSj4",
       "title": "스텔 부족의 가장 #shorts #vtuber",
@@ -12705,6 +14367,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "RseAGlADSj4": {
+      "videoId": "RseAGlADSj4",
+      "title": "나만 봄 2 | 하나요 히요리 cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-27T06:39:22+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLF1mjprky2Ww",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "hanayo-hiyori"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -13485,6 +15174,87 @@
         "reviewReasons": []
       }
     },
+    "cs9a6nwJiNc": {
+      "videoId": "cs9a6nwJiNc",
+      "title": "나만 봄 | 하나요 히요리 cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-25T13:18:49+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLF1mjprky2Ww",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "hanayo-hiyori"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "pVXvPlcove0": {
+      "videoId": "pVXvPlcove0",
+      "title": "봄도둑(春泥棒) | 하나요 히요리 cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-25T11:54:55+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLF1mjprky2Ww",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "hanayo-hiyori"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "SdUHR_oCUO8": {
+      "videoId": "SdUHR_oCUO8",
+      "title": "사인은 B(サインはB) | 하나요 히요리 cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-25T11:14:00+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLF1mjprky2Ww",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "hanayo-hiyori"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "XJ3UryaoWsw": {
       "videoId": "XJ3UryaoWsw",
       "title": "[Giga - G4L] 시즈키 토아 Live Cover",
@@ -13821,6 +15591,36 @@
         "reviewReasons": []
       }
     },
+    "62LwNLqnao8": {
+      "videoId": "62LwNLqnao8",
+      "title": "실루엣(シルエット) / [STELLIVE] ABYSS cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-24T11:00:45+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLF1mjprky2Ww",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri",
+          "shizuki-toa",
+          "hanayo-hiyori",
+          "kogane-rang"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "mKlXtQBrB_E": {
       "videoId": "mKlXtQBrB_E",
       "title": "사랑하고 있는거야(恋しているのさ) | 하나요 히요리,코가네 랑 cover",
@@ -13872,6 +15672,60 @@
         "category": "stream_song",
         "members": [
           "tokino-meri",
+          "hanayo-hiyori"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "xZEdqPrieF4": {
+      "videoId": "xZEdqPrieF4",
+      "title": "사랑하게 될거야 | 하나요 히요리 cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-24T10:11:30+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLF1mjprky2Ww",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "hanayo-hiyori"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "y7Ho7zHnJOw": {
+      "videoId": "y7Ho7zHnJOw",
+      "title": "멜랑콜릭(メランコリック) | 하나요 히요리 cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-24T09:40:18+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLF1mjprky2Ww",
+      "auto": {
+        "category": "stream_song",
+        "members": [
           "hanayo-hiyori"
         ],
         "matchedRules": [
@@ -14130,6 +15984,33 @@
         ]
       }
     },
+    "2DB9Ei0HwHE": {
+      "videoId": "2DB9Ei0HwHE",
+      "title": "rack n roll - Avril lavigne | 시즈키 토아 {COVER}",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-23T09:44:25+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLTYJqgV9VvP8",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shizuki-toa"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "SRMTyNLUnZY": {
       "videoId": "SRMTyNLUnZY",
       "title": "Letters to me [이환 OST / 아카네 린] l 사키하네 후야(Sakihane Huya) Cover",
@@ -14149,17 +16030,15 @@
       "viewCount": 242826,
       "viewCountAt": "2026-11-28T13:55:07Z",
       "auto": {
-        "category": "original",
+        "category": "solo_cover",
         "members": [
           "sakihane-fuya"
         ],
         "matchedRules": [
-          "R35-original"
+          "R40-cover"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "category_conflict"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "q4ABdGflPbc": {
@@ -14484,6 +16363,33 @@
       "playlistId": "PLaWgFzmpw2bQ",
       "viewCount": 74748,
       "viewCountAt": "2026-11-28T12:45:44Z",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shizuki-toa"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "d7Nx1ZIABrc": {
+      "videoId": "d7Nx1ZIABrc",
+      "title": "GIGA - G4L ｜ Live Cover by 시즈키 토아",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-22T10:17:25+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLRD-EhUFupVo",
       "auto": {
         "category": "stream_song",
         "members": [
@@ -15134,7 +17040,7 @@
       "publishedAt": "2026-10-20T09:02:57Z",
       "source": "backfill",
       "firstSeenAt": "2026-11-21T00:54:02Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -15161,7 +17067,7 @@
       "publishedAt": "2026-10-20T09:02:52Z",
       "source": "backfill",
       "firstSeenAt": "2026-11-21T00:54:02Z",
-      "lastSeenInFeedAt": "2026-12-15T05:29:51Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -15188,7 +17094,7 @@
       "publishedAt": "2026-10-20T09:02:45Z",
       "source": "backfill",
       "firstSeenAt": "2026-11-21T00:54:02Z",
-      "lastSeenInFeedAt": "2026-12-18T07:51:32Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -15215,7 +17121,7 @@
       "publishedAt": "2026-10-20T09:02:35Z",
       "source": "backfill",
       "firstSeenAt": "2026-11-21T00:54:02Z",
-      "lastSeenInFeedAt": "2026-12-19T05:24:57Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -16266,6 +18172,60 @@
         "reviewReasons": []
       }
     },
+    "qIaoGlQBYcs": {
+      "videoId": "qIaoGlQBYcs",
+      "title": "Avril Lavigne(에이브릴 라빈) - rock n roll cover.시즈키 토아",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-17T20:16:12+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLRD-EhUFupVo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shizuki-toa"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "WwHNbgpHgrY": {
+      "videoId": "WwHNbgpHgrY",
+      "title": "토아 G4L - GIGA",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-17T19:19:01+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLTYJqgV9VvP8",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shizuki-toa"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "RTqhomASoh8": {
       "videoId": "RTqhomASoh8",
       "title": "『 Rock N Roll - Avril Lavigne 』｜시즈키 토아Shizuki Toa 3D💜",
@@ -16527,6 +18487,33 @@
         "reviewReasons": []
       }
     },
+    "FVqq7TFf8fs": {
+      "videoId": "FVqq7TFf8fs",
+      "title": "시즈키 토아-Ready For Love",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-10-17T08:51:57+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLRD-EhUFupVo",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shizuki-toa"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "brsd0gJ42Ss": {
       "videoId": "brsd0gJ42Ss",
       "title": "그냥 너무 좋잖아요.",
@@ -16715,17 +18702,15 @@
       "viewCount": 1762810,
       "viewCountAt": "2026-11-28T13:55:07Z",
       "auto": {
-        "category": "original",
+        "category": "solo_cover",
         "members": [
           "kogane-rang"
         ],
         "matchedRules": [
-          "R35-original"
+          "R40-cover"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "category_conflict"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "UDY4DXnWQ2k": {
@@ -21071,17 +23056,15 @@
       "viewCount": 626638,
       "viewCountAt": "2026-11-28T13:55:07Z",
       "auto": {
-        "category": "original",
+        "category": "solo_cover",
         "members": [
           "akane-lize"
         ],
         "matchedRules": [
-          "R35-original"
+          "R40-cover"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "category_conflict"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "34H_PRfSfCo": {
@@ -25070,6 +27053,39 @@
         ],
         "reviewRequired": false,
         "reviewReasons": []
+      }
+    },
+    "LcGrXP-xfHY": {
+      "videoId": "LcGrXP-xfHY",
+      "title": "[PLATiNA :: LAB] SYNC 100% (feat. 아카네 리제) by Mayo (Official MV)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-09-04",
+      "source": "manual",
+      "firstSeenAt": "2026-12-23T13:16:37Z",
+      "lastSeenInFeedAt": null,
+      "status": "active",
+      "statusCheckedAt": "2026-12-23T13:16:37Z",
+      "failStreak": 0,
+      "isShort": false,
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "M01-manual-clip"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      },
+      "manual": {
+        "song": "SYNC 100%",
+        "uploader": "PLATiNA :: LAB",
+        "uploaderUrl": "https://www.youtube.com/@PLATiNA_LAB",
+        "note": "PLATiNA :: LAB 공식 MV (overrides.json에서 original 확정)",
+        "addedAt": "2026-12-23T13:16:37Z"
       }
     },
     "ArCxPMRkhVo": {
@@ -31900,6 +33916,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -32062,6 +34079,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -32236,6 +34254,33 @@
         "reviewReasons": []
       }
     },
+    "A9ARwf_ovoc": {
+      "videoId": "A9ARwf_ovoc",
+      "title": "유즈하 리코 / 호시 아이 - cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-07-25T13:30:34+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "KmGi0PHUlJk": {
       "videoId": "KmGi0PHUlJk",
       "title": "신난 망아지 볼 사람",
@@ -32278,6 +34323,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -32413,6 +34459,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -40365,6 +42412,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [],
@@ -44992,6 +47040,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [],
@@ -45842,6 +47891,33 @@
         "reviewReasons": []
       }
     },
+    "u1I7IFRzQUI": {
+      "videoId": "u1I7IFRzQUI",
+      "title": "텐코 시부키/취기를 빌려(취향저격)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-05-14T11:15:16+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "Dr1fV4AyRRg": {
       "videoId": "Dr1fV4AyRRg",
       "title": "아오쿠모 정신 #shorts #vtuber",
@@ -45964,6 +48040,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -46732,6 +48809,33 @@
         "reviewReasons": []
       }
     },
+    "hg2Fs4d5-0c": {
+      "videoId": "hg2Fs4d5-0c",
+      "title": "텐코 시부키/Refrain(Aimer)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-05-09T10:26:53+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "8Xyj8x7gXKs": {
       "videoId": "8Xyj8x7gXKs",
       "title": "드르렁..zzZ",
@@ -47000,6 +49104,47 @@
         "reviewReasons": []
       }
     },
+    "tD9N1BhSrCI": {
+      "videoId": "tD9N1BhSrCI",
+      "title": "To You, My Light",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-05-08",
+      "source": "manual",
+      "firstSeenAt": "2026-12-23T13:16:32Z",
+      "lastSeenInFeedAt": null,
+      "status": "active",
+      "statusCheckedAt": "2026-12-23T13:16:32Z",
+      "failStreak": 0,
+      "isShort": false,
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "ayatsuno-yuni",
+          "akane-lize",
+          "shirayuki-hina",
+          "neneko-mashiro",
+          "arahashi-tabi",
+          "tenko-shibuki",
+          "aokumo-rin",
+          "hanako-nana",
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "M01-manual-clip"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      },
+      "manual": {
+        "song": "To You, My Light",
+        "uploader": "StelLive - Topic",
+        "uploaderUrl": "https://www.youtube.com/channel/UCbiWR9pa5YTRknGPzn0l8Ww",
+        "note": "STAR TRAIL 수록곡 공식 음원 (overrides.json에서 original 확정)",
+        "addedAt": "2026-12-23T13:16:32Z"
+      }
+    },
     "v094-E3Pmtk": {
       "videoId": "v094-E3Pmtk",
       "title": "스텔라이브 (StelLive) I 'STAR TRAIL (스타트레일)'",
@@ -47138,6 +49283,60 @@
         "reviewReasons": []
       }
     },
+    "5uoOI2gAV4E": {
+      "videoId": "5uoOI2gAV4E",
+      "title": "유즈하 리코/ cover-무희(Vaundy)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-05-06T12:51:14+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "2LoAgeqzH7U": {
+      "videoId": "2LoAgeqzH7U",
+      "title": "유즈하 리코/ cover-나랑 아니면(검정치마)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-05-06T12:33:12+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "jLRW3x2vRzc": {
       "videoId": "jLRW3x2vRzc",
       "title": "익명의 후원자로 보내도 다 보인다는 사실 아십니까? #shorts #vtuber",
@@ -47219,6 +49418,33 @@
         "reviewReasons": []
       }
     },
+    "3app2SsW7S4": {
+      "videoId": "3app2SsW7S4",
+      "title": "텐코 시부키 - Henceforth cover [가사] #텐코시부키 #스텔라이브",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-05-05T15:00:33+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLQ-cvRG5Q7Eg",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "6mVByQMyxdY": {
       "videoId": "6mVByQMyxdY",
       "title": "그때 그 시절, 추억의 투니버스 메들리🎈 [StelLive🎀]",
@@ -47234,6 +49460,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -48580,6 +50807,33 @@
         "reviewReasons": []
       }
     },
+    "dQJiLHjZ1Fk": {
+      "videoId": "dQJiLHjZ1Fk",
+      "title": "유즈하 리코/ cover-숙성!! 로리신 레퀴엠☆(しぐれうい)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-27T10:57:16+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "a1k7oHtkqeA": {
       "videoId": "a1k7oHtkqeA",
       "title": "니 마이 드세요 vs 아니 니가 마이 드세요",
@@ -48897,6 +51151,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "5-fT1UWHC6g": {
+      "videoId": "5-fT1UWHC6g",
+      "title": "텐코 시부키/오빠야(신현희)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-26T08:21:47+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -49275,6 +51556,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "XC0kWel3ZhY": {
+      "videoId": "XC0kWel3ZhY",
+      "title": "텐코 시부키/첫눈처럼 너에게 가겠다(에일리)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-23T06:47:19+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -49905,6 +52213,33 @@
         "reviewReasons": []
       }
     },
+    "-ZWfSaG-jp8": {
+      "videoId": "-ZWfSaG-jp8",
+      "title": "유즈하 리코/ cover-썸 탈꺼야(볼빨간 사춘기)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-19T07:44:04+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "wfkyjli1rlE": {
       "videoId": "wfkyjli1rlE",
       "title": "좋은 거 알려주는 삼촌",
@@ -50419,6 +52754,33 @@
         "reviewReasons": []
       }
     },
+    "RxelRIfqlJE": {
+      "videoId": "RxelRIfqlJE",
+      "title": "텐코 시부키/심술(볼빨간 사춘기)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-16T10:40:17+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "PStYBJ3jO4s": {
       "videoId": "PStYBJ3jO4s",
       "title": "유니가 뭐 잘못해써...?",
@@ -50527,6 +52889,33 @@
         "reviewReasons": []
       }
     },
+    "G5iLxsBagMA": {
+      "videoId": "G5iLxsBagMA",
+      "title": "텐코 시부키 - Drowning cover [가사] #텐코시부키 #스텔라이브",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-15T23:15:01+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLQ-cvRG5Q7Eg",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "M4t0G6mYZWY": {
       "videoId": "M4t0G6mYZWY",
       "title": "맛있게 먹으렴~",
@@ -50549,6 +52938,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "_nnQjLxP22c": {
+      "videoId": "_nnQjLxP22c",
+      "title": "텐코 시부키/우주를 건너(백예린)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-15T08:40:41+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -51013,6 +53429,33 @@
         "reviewReasons": []
       }
     },
+    "e-sABc4-AHQ": {
+      "videoId": "e-sABc4-AHQ",
+      "title": "유즈하 리코/ cover-도망가자(선우정아)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-13T04:12:39+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "fLLX2R-RwVE": {
       "videoId": "fLLX2R-RwVE",
       "title": "숨바꼭질 [ かくれんぼㅣAliA ] / 유즈하 리코 Yuzuha Riko cover",
@@ -51146,6 +53589,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "EIvsjTsu_Lk": {
+      "videoId": "EIvsjTsu_Lk",
+      "title": "텐코 시부키/낮에 뜨는 달(안예은)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-12T07:19:22+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -51448,6 +53918,33 @@
         "reviewReasons": []
       }
     },
+    "Oc5pao459kc": {
+      "videoId": "Oc5pao459kc",
+      "title": "텐코 시부키/선잠(제이레빗)-cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-10T11:35:32+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "lZE8nklz5mA": {
       "videoId": "lZE8nklz5mA",
       "title": "끝없이 내려가는 바평에 업그레이드 되는 매",
@@ -51544,6 +54041,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [],
@@ -51608,6 +54106,60 @@
         "reviewReasons": []
       }
     },
+    "ow6fleYrOSE": {
+      "videoId": "ow6fleYrOSE",
+      "title": "아카네 리제 - 한 페이지가 될 수 있게 Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-10T05:05:00+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "1ydLAvC6L44": {
+      "videoId": "1ydLAvC6L44",
+      "title": "아카네 리제 - シャンティ(SHANTI) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-10T05:00:05+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "2Q6-CWf6Fow": {
       "videoId": "2Q6-CWf6Fow",
       "title": "내가 왜 효녀야 엄마가 효모지 #vtuber #shorts",
@@ -51630,6 +54182,33 @@
         ],
         "matchedRules": [
           "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "Nhn4L7AJdgc": {
+      "videoId": "Nhn4L7AJdgc",
+      "title": "유즈하 리코 - 그것이 당신의 행복이라 할지라도 (それがあなたの幸せとしても Korean ver) Live cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-09T22:37:05+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -51741,6 +54320,60 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "Meb0njl4jvo": {
+      "videoId": "Meb0njl4jvo",
+      "title": "아카네 리제 - 六兆年と一夜物語(육조 년과 하룻밤 이야기) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-09T05:05:00+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "TfUy8pjZp-4": {
+      "videoId": "TfUy8pjZp-4",
+      "title": "아카네 리제 - Welcome to the Show (2) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-09T05:00:23+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -51935,6 +54568,33 @@
         "reviewReasons": []
       }
     },
+    "zMXloRtRVXE": {
+      "videoId": "zMXloRtRVXE",
+      "title": "아카네 리제 - 踊り子(무희) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-08T05:05:02+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "y1fD7je6gZg": {
       "videoId": "y1fD7je6gZg",
       "title": "신박한 토끼 다이브 엔딩 #붉은사막 #crimsondesert #vtuber #shorts",
@@ -51957,6 +54617,33 @@
         ],
         "matchedRules": [
           "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "1XYcm7Tsz3o": {
+      "videoId": "1XYcm7Tsz3o",
+      "title": "아카네 리제 - 僕のこと(나라는 것) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-08T05:00:04+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -52124,6 +54811,141 @@
         "reviewReasons": []
       }
     },
+    "vLlre9L5dl0": {
+      "videoId": "vLlre9L5dl0",
+      "title": "아카네 리제-밤양갱 Cover.",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-07T05:50:00+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLV66EiBlCCp1fpHjHJNHChu_p5stcN2Oy",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "gmmAxzJAPPE": {
+      "videoId": "gmmAxzJAPPE",
+      "title": "아카네 리제-Welcome to the Show Cover.(2)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-07T05:40:01+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLV66EiBlCCp1fpHjHJNHChu_p5stcN2Oy",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "oFnCk77OTFk": {
+      "videoId": "oFnCk77OTFk",
+      "title": "아카네 리제-한 페이지가 될 수 있게 Cover.",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-07T05:30:18+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLV66EiBlCCp1fpHjHJNHChu_p5stcN2Oy",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "-lCxC6LRBYI": {
+      "videoId": "-lCxC6LRBYI",
+      "title": "아카네 리제-踊り子(무희) Cover.",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-07T05:23:23+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLV66EiBlCCp1fpHjHJNHChu_p5stcN2Oy",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "vCcYLCayiCQ": {
+      "videoId": "vCcYLCayiCQ",
+      "title": "아카네 리제 - 死神(사신) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-07T05:15:02+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "iOiJPmj7Kqk": {
       "videoId": "iOiJPmj7Kqk",
       "title": "\"전설의 그 클립\" #vtuber #shorts",
@@ -52146,6 +54968,33 @@
         ],
         "matchedRules": [
           "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "Vzkt6feMgIo": {
+      "videoId": "Vzkt6feMgIo",
+      "title": "아카네 리제 - 밤양갱(Bam Yang Gang) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-07T05:00:34+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -52202,6 +55051,60 @@
         ],
         "matchedRules": [
           "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "peJRFLxJiFE": {
+      "videoId": "peJRFLxJiFE",
+      "title": "아카네 리제-僕のこと(나라는 것) Cover.(3)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-06T18:25:24+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLV66EiBlCCp1fpHjHJNHChu_p5stcN2Oy",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "aspuvm-Z9Ok": {
+      "videoId": "aspuvm-Z9Ok",
+      "title": "아카네 리제- 悪魔の子(악마의 아이) Cover.(2)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-06T18:24:16+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLV66EiBlCCp1fpHjHJNHChu_p5stcN2Oy",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -52315,6 +55218,33 @@
         "reviewReasons": []
       }
     },
+    "uX-Fjp6Hflc": {
+      "videoId": "uX-Fjp6Hflc",
+      "title": "아카네 리제 - 悪魔の子(악마의 아이) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-06T06:00:45+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "LhztT3IjBVw": {
       "videoId": "LhztT3IjBVw",
       "title": "납작할 수 없어 #vtuber #shorts #스텔라이브 #리코 #용사툰",
@@ -52337,6 +55267,87 @@
         ],
         "matchedRules": [
           "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "_zLuGCj3_aI": {
+      "videoId": "_zLuGCj3_aI",
+      "title": "아카네 리제-死神(사신) Cover(2)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-05T19:35:01+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLV66EiBlCCp1fpHjHJNHChu_p5stcN2Oy",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "1VYAUapH0pM": {
+      "videoId": "1VYAUapH0pM",
+      "title": "아카네 리제-六兆年と一夜物語(육조 년과 하룻 밤 이야기) Cover.(2)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-05T19:30:01+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLV66EiBlCCp1fpHjHJNHChu_p5stcN2Oy",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "553ydn4JkDE": {
+      "videoId": "553ydn4JkDE",
+      "title": "아카네 리제-シャンティ(Shanti) Cover.",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-05T19:25:00+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLV66EiBlCCp1fpHjHJNHChu_p5stcN2Oy",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -52391,6 +55402,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "OUMsaf74pz8": {
+      "videoId": "OUMsaf74pz8",
+      "title": "아카네 리제 - 홀로(HOLO) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-05T07:00:31+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -52580,6 +55618,33 @@
         ],
         "matchedRules": [
           "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "FP51QA3XyrM": {
+      "videoId": "FP51QA3XyrM",
+      "title": "아카네 리제 - 抜錨(출항/발묘) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-04-04T12:00:19+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -53696,6 +56761,33 @@
         ],
         "matchedRules": [
           "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "1qlc4vFozyI": {
+      "videoId": "1qlc4vFozyI",
+      "title": "텐코 시부키 - 逆光(역광) cover [가사] #텐코시부키 #스텔라이브",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-03-29T23:00:03+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLQ-cvRG5Q7Eg",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -55078,17 +58170,15 @@
       "viewCount": 874272,
       "viewCountAt": "2026-11-28T13:55:07Z",
       "auto": {
-        "category": "original",
+        "category": "solo_cover",
         "members": [
           "hanako-nana"
         ],
         "matchedRules": [
-          "R35-original"
+          "R40-cover"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "category_conflict"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "_RFBcOtN5lE": {
@@ -57292,6 +60382,33 @@
         "reviewReasons": []
       }
     },
+    "MUKWccnA8vY": {
+      "videoId": "MUKWccnA8vY",
+      "title": "텐코 시부키/배텔기우스(유우리)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-03-10T08:39:36+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "dg4tUtpHEWQ": {
       "videoId": "dg4tUtpHEWQ",
       "title": "수상할 정도로 사장님 남친 조건에 딱 맞는 아빠(?)",
@@ -57609,6 +60726,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "mZHC9vr1qkY": {
+      "videoId": "mZHC9vr1qkY",
+      "title": "유즈하 리코/ cover-첫사랑(백아)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-03-08T08:03:18+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -58427,6 +61571,33 @@
         "reviewReasons": []
       }
     },
+    "kYoaM2czQDQ": {
+      "videoId": "kYoaM2czQDQ",
+      "title": "텐코 시부키/만찬가(tuki)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-03-03T09:41:01+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "8VxX9xCKGwg": {
       "videoId": "8VxX9xCKGwg",
       "title": "그대 춤을 추는 나무 같아요 #shorts #카더가든",
@@ -59215,6 +62386,33 @@
         "reviewReasons": []
       }
     },
+    "RWfAlBXx6Ps": {
+      "videoId": "RWfAlBXx6Ps",
+      "title": "텐코 시부키/호시아이(GUMI)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-02-27T05:49:05+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "dbA1H7WjHxk": {
       "videoId": "dbA1H7WjHxk",
       "title": "서로 곤란하게 하지 말자 - [스텔라 핫클립]",
@@ -59771,6 +62969,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [],
@@ -61134,6 +64333,33 @@
         "reviewReasons": []
       }
     },
+    "dBpz7uqvAOY": {
+      "videoId": "dBpz7uqvAOY",
+      "title": "유즈하 리코/ cover-잘 지내자 우리(최유리)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-02-16T08:50:39+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "92dmgwLHD4A": {
       "videoId": "92dmgwLHD4A",
       "title": "유니버스가 인정한 역대급 미소녀들",
@@ -61686,6 +64912,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "WhkhE8GfjzM": {
+      "videoId": "WhkhE8GfjzM",
+      "title": "텐코 시부키/내 손을 잡아(아이유)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-02-14T06:32:30+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -64069,6 +67322,87 @@
         "reviewReasons": []
       }
     },
+    "Y5CTtQP3TVw": {
+      "videoId": "Y5CTtQP3TVw",
+      "title": "텐코 시부키/나라는 것(Mrs. GREEN APPLE)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-02-02T05:29:57+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "m8jsbbaokRA": {
+      "videoId": "m8jsbbaokRA",
+      "title": "☘️[24.08.30] 유즈하 리코 - 어두운 마음은 오늘 밤 지나갈거야(김고은) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-02-01T22:45:04+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "BclfHXxx9s0": {
+      "videoId": "BclfHXxx9s0",
+      "title": "☘️[24.08.30] 유즈하 리코 - 아이와 나의 바다(아이유) cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-02-01T22:30:02+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "yLzcVGW-MsE": {
       "videoId": "yLzcVGW-MsE",
       "title": "동의게임에 히든엔딩이? #shorts #vtuber",
@@ -66132,6 +69466,33 @@
         "reviewReasons": []
       }
     },
+    "AR_tPAT-rEI": {
+      "videoId": "AR_tPAT-rEI",
+      "title": "유즈하 리코 - 능소화 Live cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-01-24T01:01:09+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "Milkr-MLBbA": {
       "videoId": "Milkr-MLBbA",
       "title": "하나코 나나 - 마루노우치 새디스틱 ( 丸ノ内サディスティック ) Live Cover. [가사/해석]",
@@ -67160,17 +70521,15 @@
       "viewCount": 2294895,
       "viewCountAt": "2026-11-28T13:55:07Z",
       "auto": {
-        "category": "original",
+        "category": "solo_cover",
         "members": [
           "hanako-nana"
         ],
         "matchedRules": [
-          "R35-original"
+          "R40-cover"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "category_conflict"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "9es3Y_4CmKU": {
@@ -67571,6 +70930,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "0Snek5f-ecQ": {
+      "videoId": "0Snek5f-ecQ",
+      "title": "유즈하 리코/ cover-시대를 초월한 마음(이누아샤OST)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-01-17T08:47:13+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -69766,6 +73152,34 @@
         "reviewReasons": []
       }
     },
+    "EU2YNhmliOE": {
+      "videoId": "EU2YNhmliOE",
+      "title": "유즈하 리코,하나코 나나/ cover-우연히 봄(로꼬,유주)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-01-06T09:41:27+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "hanako-nana",
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "k-M3EkKejPY": {
       "videoId": "k-M3EkKejPY",
       "title": "당신의 선택은?",
@@ -70007,6 +73421,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "mwGdHMIloiI": {
+      "videoId": "mwGdHMIloiI",
+      "title": "유즈하 리코/ cover-아이와 나의 바다(아이유)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-01-05T04:44:02+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -74145,6 +77586,33 @@
         "reviewReasons": []
       }
     },
+    "TDJ721gglCs": {
+      "videoId": "TDJ721gglCs",
+      "title": "유즈하 리코/ cover-숲(최유리)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-12-17T12:38:00+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "qvPhJFdCNvI": {
       "videoId": "qvPhJFdCNvI",
       "title": "저 그렇게 안 커요 진짜루!!",
@@ -76308,6 +79776,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "HLbk42W3kcA": {
+      "videoId": "HLbk42W3kcA",
+      "title": "유즈하 리코/ cover-시간과 낙엽(AKMU)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-12-07T08:10:46+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -81243,13 +84738,14 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
-        "category": "non_music",
+        "category": "original",
         "members": [
           "ayatsuno-yuni"
         ],
         "matchedRules": [
-          "R90-none"
+          "R35-original"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -81361,6 +84857,39 @@
         ],
         "reviewRequired": false,
         "reviewReasons": []
+      }
+    },
+    "TDn37k6Ccw0": {
+      "videoId": "TDn37k6Ccw0",
+      "title": "CHEWING LUV",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-11-12",
+      "source": "manual",
+      "firstSeenAt": "2026-12-23T13:16:38Z",
+      "lastSeenInFeedAt": null,
+      "status": "active",
+      "statusCheckedAt": "2026-12-23T13:16:38Z",
+      "failStreak": 0,
+      "isShort": false,
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "ayatsuno-yuni"
+        ],
+        "matchedRules": [
+          "M01-manual-clip"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      },
+      "manual": {
+        "song": "CHEWING LUV",
+        "uploader": "Ayatsuno Yuni - Topic",
+        "uploaderUrl": "https://www.youtube.com/channel/UCV4WeySMDmS1CoTypSJoQmg",
+        "note": "슈퍼삐질게하는법 수록곡 공식 음원 (overrides.json에서 original 확정)",
+        "addedAt": "2026-12-23T13:16:38Z"
       }
     },
     "xf5LwxoEUYQ": {
@@ -86895,6 +90424,222 @@
         "reviewReasons": []
       }
     },
+    "WjbOZnoxIqo": {
+      "videoId": "WjbOZnoxIqo",
+      "title": "사키하네 후야 - 가을 아침",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-10-17T13:00:23+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "rZu-l2MSnPg": {
+      "videoId": "rZu-l2MSnPg",
+      "title": "사키하네 후야 - 금요일에 만나요",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-10-17T12:51:02+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "ygd6W5-1sTQ": {
+      "videoId": "ygd6W5-1sTQ",
+      "title": "사키하네 후야 - Snow Halation",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-10-17T12:02:23+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "TGAP43d_SkU": {
+      "videoId": "TGAP43d_SkU",
+      "title": "사키하네 후야 - READY!!",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-10-17T11:57:30+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "CB_CceJrTBA": {
+      "videoId": "CB_CceJrTBA",
+      "title": "사키하네 후야 - 희망",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-10-17T11:51:20+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "ReTRTYQxCHM": {
+      "videoId": "ReTRTYQxCHM",
+      "title": "사키하네 후야 - Always",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-10-17T11:47:07+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "-S6pdZ1QaKA": {
+      "videoId": "-S6pdZ1QaKA",
+      "title": "사키하네 후야 - 잔혹한 천사의 테제",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-10-17T11:36:50+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "EgEFwJR5jPA": {
+      "videoId": "EgEFwJR5jPA",
+      "title": "시카하네 후야 - 나의 마음을 담아",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-10-17T11:00:57+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "zYTrluud5bk": {
       "videoId": "zYTrluud5bk",
       "title": "나의 닭가슴살이 되어줄래",
@@ -87371,17 +91116,15 @@
       "viewCount": 608908,
       "viewCountAt": "2026-11-28T13:55:07Z",
       "auto": {
-        "category": "original",
+        "category": "solo_cover",
         "members": [
           "hanako-nana"
         ],
         "matchedRules": [
-          "R35-original"
+          "R40-cover"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "category_conflict"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "GEScXv-n63E": {
@@ -88200,10 +91943,8 @@
         "matchedRules": [
           "P01-playlist-song"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "playlist_official_candidate"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "1Uyg0ap-834": {
@@ -90139,6 +93880,33 @@
         "reviewReasons": []
       }
     },
+    "4tL4gJjkFPU": {
+      "videoId": "4tL4gJjkFPU",
+      "title": "힘든가요 - 사키하네 후야 (Sakihane Huya) Cover [2025.10.02]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-10-03T09:56:34+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "jsC3ZLoCjE4": {
       "videoId": "jsC3ZLoCjE4",
       "title": "약한소리뱉기 - 유즈하 리코 (Yuzuha Riko) cover",
@@ -90981,6 +94749,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "T1A1uvijNiA": {
+      "videoId": "T1A1uvijNiA",
+      "title": "수고했어 오늘도 - 사키하네 후야(Sakihane Huya) Cover [2025.09.29]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-09-29T16:55:38+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -92385,6 +96180,33 @@
         "reviewReasons": []
       }
     },
+    "Et-RvTPIiOo": {
+      "videoId": "Et-RvTPIiOo",
+      "title": "[사키하네 후야] 라일락 Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-09-22T23:08:38+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "8P_GkCXoPWs": {
       "videoId": "8P_GkCXoPWs",
       "title": "소나기 - 유즈하 리코 (Yuzuha Riko) cover",
@@ -92688,6 +96510,36 @@
         "reviewReasons": []
       }
     },
+    "GdjhLcvH_Bw": {
+      "videoId": "GdjhLcvH_Bw",
+      "title": "서현진 - Grip!(이누야샤 4기 OP&ED.) ｜ Live Cover by 샤키하네 후야",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-09-21T10:48:25+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri",
+          "shizuki-toa",
+          "hanayo-hiyori",
+          "kogane-rang"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "rOjbRbXH-bg": {
       "videoId": "rOjbRbXH-bg",
       "title": "중급닌자 시라유키 히나 #vtuber #스텔라이브 #히나",
@@ -92848,6 +96700,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "pheruoQtF3E": {
+      "videoId": "pheruoQtF3E",
+      "title": "사키하네 후야 - Mela!",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-09-21T04:34:41+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "sakihane-fuya"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -93857,6 +97736,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -96076,19 +99956,17 @@
       "viewCount": 1254332,
       "viewCountAt": "2026-11-28T13:55:07Z",
       "auto": {
-        "category": "original",
+        "category": "collab_cover",
         "members": [
           "ayatsuno-yuni",
           "akane-lize",
           "yuzuha-riko"
         ],
         "matchedRules": [
-          "R35-original"
+          "R41-collab"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "category_conflict"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "nv1PsPoamCo": {
@@ -100452,10 +104330,8 @@
         "matchedRules": [
           "P01-playlist-song"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "playlist_official_candidate"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "60Pw7vsJFTg": {
@@ -100622,6 +104498,39 @@
         ],
         "reviewRequired": false,
         "reviewReasons": []
+      }
+    },
+    "m5XU_4r1yV0": {
+      "videoId": "m5XU_4r1yV0",
+      "title": "하나 둘 팬클럽 (いーあるふぁんくらぶ)ㅣ네네코 마시로 x 강지 Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-08-06",
+      "source": "manual",
+      "firstSeenAt": "2026-12-23T13:16:34Z",
+      "lastSeenInFeedAt": null,
+      "status": "active",
+      "statusCheckedAt": "2026-12-23T13:16:34Z",
+      "failStreak": 0,
+      "isShort": false,
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "neneko-mashiro"
+        ],
+        "matchedRules": [
+          "M01-manual-clip"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      },
+      "manual": {
+        "song": "하나 둘 팬클럽",
+        "uploader": "강 지",
+        "uploaderUrl": "https://www.youtube.com/@GANGZI1",
+        "note": "마시로 x 강지 공식 커버 (overrides.json에서 solo_cover 확정)",
+        "addedAt": "2026-12-23T13:16:34Z"
       }
     },
     "PV2aqOm_4qU": {
@@ -101734,6 +105643,33 @@
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
       "viewCount": 6432,
       "viewCountAt": "2026-11-28T13:55:07Z",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "a9fBScvEW1E": {
+      "videoId": "a9fBScvEW1E",
+      "title": "유즈하 리코 - 입춘 Live cover. (2) [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-08-01T19:29:27+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
       "auto": {
         "category": "stream_song",
         "members": [
@@ -104508,6 +108444,39 @@
         "reviewReasons": []
       }
     },
+    "vW2U2ZheON4": {
+      "videoId": "vW2U2ZheON4",
+      "title": "5.5주년 기념 OST ‘불꽃(Seed of Hope)’ MV(With Hina)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-07-17",
+      "source": "manual",
+      "firstSeenAt": "2026-12-23T13:16:35Z",
+      "lastSeenInFeedAt": null,
+      "status": "active",
+      "statusCheckedAt": "2026-12-23T13:16:35Z",
+      "failStreak": 0,
+      "isShort": false,
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shirayuki-hina"
+        ],
+        "matchedRules": [
+          "M01-manual-clip"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      },
+      "manual": {
+        "song": "불꽃 (Seed of Hope)",
+        "uploader": "명일방주 공식 채널",
+        "uploaderUrl": "https://www.youtube.com/@Arknights_KR_Official",
+        "note": "명일방주 5.5주년 공식 OST MV (overrides.json에서 original 확정)",
+        "addedAt": "2026-12-23T13:16:35Z"
+      }
+    },
     "Tx7sfqkv9Gg": {
       "videoId": "Tx7sfqkv9Gg",
       "title": "하나코 나나 - 황혼의 Bay city Live Cover. (3) [가사/해석]",
@@ -105429,17 +109398,15 @@
       "viewCount": 591477,
       "viewCountAt": "2026-11-28T13:55:07Z",
       "auto": {
-        "category": "original",
+        "category": "solo_cover",
         "members": [
           "hanako-nana"
         ],
         "matchedRules": [
-          "R35-original"
+          "R40-cover"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "category_conflict"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "Y7I9o3RKwJA": {
@@ -108514,10 +112481,8 @@
         "matchedRules": [
           "P01-playlist-song"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "playlist_official_candidate"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "2R2DUhJT_tY": {
@@ -108822,6 +112787,33 @@
         "reviewReasons": []
       }
     },
+    "gwBTpE0UjAw": {
+      "videoId": "gwBTpE0UjAw",
+      "title": "아카네 리제 - 超絶かわいい(초절정 귀여워)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-06-20T08:00:48+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "QXQORSkr_4E": {
       "videoId": "QXQORSkr_4E",
       "title": "왜 작업거세용~? #vtuber #shorts",
@@ -109060,6 +113052,33 @@
         ],
         "matchedRules": [
           "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "Do4sxS00X64": {
+      "videoId": "Do4sxS00X64",
+      "title": "아카네 리제 - ノニナ (Nonina)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-06-18T12:30:17+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "akane-lize"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -114500,7 +118519,7 @@
       "viewCount": 1921446,
       "viewCountAt": "2026-11-28T13:55:07Z",
       "auto": {
-        "category": "original",
+        "category": "collab_cover",
         "members": [
           "tenko-shibuki",
           "aokumo-rin",
@@ -114508,11 +118527,10 @@
           "yuzuha-riko"
         ],
         "matchedRules": [
-          "R35-original"
+          "R41-collab"
         ],
-        "reviewRequired": true,
+        "reviewRequired": false,
         "reviewReasons": [
-          "category_conflict",
           "unit_expansion"
         ]
       }
@@ -116101,17 +120119,15 @@
       "viewCount": 778953,
       "viewCountAt": "2026-11-28T13:55:07Z",
       "auto": {
-        "category": "original",
+        "category": "solo_cover",
         "members": [
           "aokumo-rin"
         ],
         "matchedRules": [
-          "R35-original"
+          "R40-cover"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "category_conflict"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "kjxAj_w8mFk": {
@@ -117248,13 +121264,14 @@
       "status": "active",
       "statusCheckedAt": "2026-11-22T01:29:35Z",
       "failStreak": 0,
+      "isShort": false,
       "auto": {
-        "category": "non_music",
+        "category": "original",
         "members": [
           "shirayuki-hina"
         ],
         "matchedRules": [
-          "R90-none"
+          "R35-original"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -121107,6 +125124,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -125637,6 +129655,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -127436,6 +131455,60 @@
         "reviewReasons": []
       }
     },
+    "bJC2u9tUUWo": {
+      "videoId": "bJC2u9tUUWo",
+      "title": "유즈하 리코 - Shout Baby (녹황색사회) Live cover. [가사/해석]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-02-20T23:30:04+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "UrJGefC6uCs": {
+      "videoId": "UrJGefC6uCs",
+      "title": "유즈하 리코 - 오르트구름 Live cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-02-20T22:00:32+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "JTMAVnFAff0": {
       "videoId": "JTMAVnFAff0",
       "title": "Beyond the way / [하나코 나나 x 유즈하 리코 x 아오쿠모 린] COVER",
@@ -128169,6 +132242,33 @@
         "reviewReasons": []
       }
     },
+    "9DPq_JA7nC0": {
+      "videoId": "9DPq_JA7nC0",
+      "title": "텐코 시부키 - 만찬가 ( 晩餐歌 ) Live Cover. [가사/해석]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-02-15T09:49:33+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLQ-cvRG5Q7Eg",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "mlylnNQoFII": {
       "videoId": "mlylnNQoFII",
       "title": "나나의 현실 미연시 【핫클립】",
@@ -128732,6 +132832,87 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "bwsX2w2Oow4": {
+      "videoId": "bwsX2w2Oow4",
+      "title": "유즈하 리코 - 나랑 아니면 Live cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-02-13T00:00:25+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "ojVs-vuh8Zo": {
+      "videoId": "ojVs-vuh8Zo",
+      "title": "유즈하 리코 - 길에서 Live cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-02-12T23:00:46+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "J9OQlzeP6cU": {
+      "videoId": "J9OQlzeP6cU",
+      "title": "유즈하 리코 - 호랑이소굴 Live cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-02-12T22:00:13+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -129439,6 +133620,33 @@
         "reviewReasons": []
       }
     },
+    "_-UJMvlzQUk": {
+      "videoId": "_-UJMvlzQUk",
+      "title": "유즈하 리코 - 해야 할 일 ( 겨울왕국2 ost 번안 ) Live cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-02-07T08:30:14+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "JB6-0oBwOx4": {
       "videoId": "JB6-0oBwOx4",
       "title": "리쪽이 드리프트 【스텔라이브 단체 여행 썰】",
@@ -129488,6 +133696,33 @@
         ],
         "matchedRules": [
           "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "r7kRigvzJok": {
+      "videoId": "r7kRigvzJok",
+      "title": "유즈하 리코 - 이정표 ( みちしるべ ) Live cover. [가사/해석]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-02-07T07:30:18+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -129547,6 +133782,33 @@
         "reviewReasons": []
       }
     },
+    "DAn5ARQicNI": {
+      "videoId": "DAn5ARQicNI",
+      "title": "유즈하 리코 - 열애중 Live cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-02-07T06:24:33+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "XGh6q_yagdE": {
       "videoId": "XGh6q_yagdE",
       "title": "너.. 뿡며든거야.. - 복귀 기념! 타비 애교(야..라..ㄹ) 모음.ZIP!",
@@ -129594,6 +133856,33 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "dkThsS9yquo": {
+      "videoId": "dkThsS9yquo",
+      "title": "유즈하 리코 - Drowning Live cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-02-07T05:22:20+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -131172,6 +135461,60 @@
         "reviewReasons": []
       }
     },
+    "BVh51dDNFR4": {
+      "videoId": "BVh51dDNFR4",
+      "title": "유즈하 리코 - 오늘 뭐 했는지 말해봐 Live cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-01-30T14:16:21+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "JFUgUun_bmY": {
+      "videoId": "JFUgUun_bmY",
+      "title": "유즈하 리코 - 어른 Live cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-01-30T13:00:33+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "yuzuha-riko"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "ZHaIiPMCOBw": {
       "videoId": "ZHaIiPMCOBw",
       "title": "유니콘과 다니면 생기는 일",
@@ -132576,6 +136919,60 @@
         "reviewReasons": []
       }
     },
+    "F0bNdwmGyrs": {
+      "videoId": "F0bNdwmGyrs",
+      "title": "우예린 - 붉은 장미 ｜ Live Cover by 시라유키 히나",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-01-23T16:02:55+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLA6iKPOjQ3zc",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shirayuki-hina"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "IdMMsmcK4pA": {
+      "videoId": "IdMMsmcK4pA",
+      "title": "아이유 - Blueming ｜ Live Cover by 시라유키 히나",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-01-23T15:59:14+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLA6iKPOjQ3zc",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shirayuki-hina"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "wJD-uQCKAnE": {
       "videoId": "wJD-uQCKAnE",
       "title": "Giga - CH4NGE (cover by 아오쿠모 린)",
@@ -133265,6 +137662,33 @@
         "members": [],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "pffInbm3sf4": {
+      "videoId": "pffInbm3sf4",
+      "title": "푸른 산호초 / 시라유키 히나 Cover. [가사/해석]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2025-01-20T14:09:28+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLA6iKPOjQ3zc",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shirayuki-hina"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -136554,10 +140978,8 @@
         "matchedRules": [
           "P01-playlist-song"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "playlist_official_candidate"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "jVx8VltkFNw": {
@@ -139220,13 +143642,14 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
-        "category": "non_music",
+        "category": "original",
         "members": [
           "hanako-nana"
         ],
         "matchedRules": [
-          "R90-none"
+          "R35-original"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -143085,6 +147508,33 @@
         "reviewReasons": []
       }
     },
+    "a1HiXaQfvNQ": {
+      "videoId": "a1HiXaQfvNQ",
+      "title": "사랑하긴 했었나요... / 아오쿠모 린 Cover. [가사]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2024-11-14T07:48:22+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLTNrtSK3w6KE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "aokumo-rin"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "MMnvooxV7aE": {
       "videoId": "MMnvooxV7aE",
       "title": "Bunny Girl - AKASAKI #shorts #vtuber #스텔라이브 #리코",
@@ -143912,6 +148362,7 @@
       "status": "active",
       "statusCheckedAt": "2026-11-22T01:29:35Z",
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -152112,6 +156563,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -155750,6 +160202,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -156727,6 +161180,33 @@
         "reviewReasons": []
       }
     },
+    "o9eWsnMFjj0": {
+      "videoId": "o9eWsnMFjj0",
+      "title": "제제로감 (第ゼロ感) / 아오쿠모 린 Cover. [가사/해석]",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2024-09-08T08:40:50+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLTNrtSK3w6KE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "aokumo-rin"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "p3ikxogg_Sw": {
       "videoId": "p3ikxogg_Sw",
       "title": "너는 죽어야겠다",
@@ -157013,13 +161493,14 @@
       "status": "active",
       "statusCheckedAt": "2026-11-21T00:24:54Z",
       "failStreak": 0,
+      "isShort": false,
       "auto": {
-        "category": "non_music",
+        "category": "solo_cover",
         "members": [
           "airi-kanna"
         ],
         "matchedRules": [
-          "R90-none"
+          "R40-cover"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -160233,6 +164714,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [],
@@ -160821,6 +165303,39 @@
         ],
         "reviewRequired": false,
         "reviewReasons": []
+      }
+    },
+    "6vcJ5bVRcjA": {
+      "videoId": "6vcJ5bVRcjA",
+      "title": "The Last Flower",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2024-08-21",
+      "source": "manual",
+      "firstSeenAt": "2026-12-23T13:16:41Z",
+      "lastSeenInFeedAt": null,
+      "status": "active",
+      "statusCheckedAt": "2026-12-23T13:16:41Z",
+      "failStreak": 0,
+      "isShort": false,
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "airi-kanna"
+        ],
+        "matchedRules": [
+          "M01-manual-clip"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      },
+      "manual": {
+        "song": "The Last Flower (JP)",
+        "uploader": "AIRI KANNA - Topic",
+        "uploaderUrl": "https://www.youtube.com/channel/UCF0gMpV-shm_lc_cXXQdsPg",
+        "note": "최종화 일본어판 공식 음원 (overrides.json에서 original 확정)",
+        "addedAt": "2026-12-23T13:16:41Z"
       }
     },
     "tyvxKOb463w": {
@@ -165104,6 +169619,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -170163,6 +174679,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -174664,13 +179181,14 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
-        "category": "non_music",
+        "category": "original",
         "members": [
           "ayatsuno-yuni"
         ],
         "matchedRules": [
-          "R90-none"
+          "R35-original"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -186047,6 +190565,33 @@
         "reviewReasons": []
       }
     },
+    "tL5ZEKwbYR8": {
+      "videoId": "tL5ZEKwbYR8",
+      "title": "Ado - Show(唱) ｜ Cover by 아오쿠모 린",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2024-05-18T21:50:54+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLTNrtSK3w6KE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "aokumo-rin"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "drmFtevGyPg": {
       "videoId": "drmFtevGyPg",
       "title": "아카네 리제-My dearest Cover.(2)",
@@ -188029,6 +192574,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [],
@@ -189887,6 +194433,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -190074,7 +194621,7 @@
       "publishedAt": "2024-04-18T13:50:27Z",
       "source": "backfill",
       "firstSeenAt": "2026-11-21T00:54:02Z",
-      "lastSeenInFeedAt": "2026-12-19T06:30:04Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -191509,6 +196056,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -193995,7 +198543,7 @@
       "publishedAt": "2024-03-10T13:50:24Z",
       "source": "backfill",
       "firstSeenAt": "2026-11-21T00:54:02Z",
-      "lastSeenInFeedAt": "2026-12-19T06:30:04Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -194593,7 +199141,7 @@
       "publishedAt": "2024-03-03T14:19:47Z",
       "source": "backfill",
       "firstSeenAt": "2026-11-21T00:54:02Z",
-      "lastSeenInFeedAt": "2026-12-19T06:30:04Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -195558,14 +200106,29 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
-        "category": "non_music",
-        "members": [],
-        "matchedRules": [
-          "R90-none"
+        "category": "original",
+        "members": [
+          "airi-kanna",
+          "ayatsuno-yuni",
+          "sakihane-fuya",
+          "akane-lize",
+          "shirayuki-hina",
+          "neneko-mashiro",
+          "arahashi-tabi",
+          "tenko-shibuki",
+          "aokumo-rin",
+          "hanako-nana",
+          "yuzuha-riko"
         ],
-        "reviewRequired": false,
-        "reviewReasons": []
+        "matchedRules": [
+          "R35-original"
+        ],
+        "reviewRequired": true,
+        "reviewReasons": [
+          "group_expansion"
+        ]
       }
     },
     "PYPltfP1fsE": {
@@ -198722,7 +203285,7 @@
       "publishedAt": "2024-02-01T09:00:31Z",
       "source": "backfill",
       "firstSeenAt": "2026-11-21T00:54:02Z",
-      "lastSeenInFeedAt": "2026-12-19T06:30:04Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -198891,7 +203454,7 @@
       "publishedAt": "2024-01-31T11:21:07Z",
       "source": "backfill",
       "firstSeenAt": "2026-11-21T00:54:02Z",
-      "lastSeenInFeedAt": "2026-12-19T06:30:04Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
@@ -202726,6 +207289,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -205719,6 +210283,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -207697,17 +212262,15 @@
       "viewCount": 3734231,
       "viewCountAt": "2026-11-28T13:55:07Z",
       "auto": {
-        "category": "original",
+        "category": "solo_cover",
         "members": [
           "airi-kanna"
         ],
         "matchedRules": [
-          "R35-original"
+          "R40-cover"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "category_conflict"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "gu0QkiHrI9s": {
@@ -216066,10 +220629,8 @@
         "matchedRules": [
           "P01-playlist-song"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "playlist_official_candidate"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "1dUlkyMqqEg": {
@@ -219761,10 +224322,8 @@
         "matchedRules": [
           "P01-playlist-song"
         ],
-        "reviewRequired": true,
-        "reviewReasons": [
-          "playlist_official_candidate"
-        ]
+        "reviewRequired": false,
+        "reviewReasons": []
       }
     },
     "ZwYnrcumwsM": {
@@ -221124,13 +225683,14 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
-        "category": "non_music",
+        "category": "original",
         "members": [
           "ayatsuno-yuni"
         ],
         "matchedRules": [
-          "R90-none"
+          "R35-original"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -223139,6 +227699,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
@@ -224747,6 +229308,60 @@
         ],
         "matchedRules": [
           "R10-short"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "qASbMrPEb9o": {
+      "videoId": "qASbMrPEb9o",
+      "title": "보아 - 아틀란티스 소녀 ｜ Cover by 시라유키 히나",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2023-06-23T19:26:26+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLA6iKPOjQ3zc",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shirayuki-hina"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "O-iuSGMh-_0": {
+      "videoId": "O-iuSGMh-_0",
+      "title": "주시크 - 너를 생각해 ｜ Cover by 시라유키 히나",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2023-06-23T19:15:02+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-23T13:16:47Z",
+      "lastSeenInFeedAt": "2026-12-23T13:16:47Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLA6iKPOjQ3zc",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "shirayuki-hina"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -227177,13 +231792,14 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
-        "category": "non_music",
+        "category": "original",
         "members": [
           "airi-kanna"
         ],
         "matchedRules": [
-          "R90-none"
+          "R35-original"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -229566,6 +234182,7 @@
       "status": "unverified",
       "statusCheckedAt": null,
       "failStreak": 0,
+      "isShort": false,
       "auto": {
         "category": "non_music",
         "members": [
