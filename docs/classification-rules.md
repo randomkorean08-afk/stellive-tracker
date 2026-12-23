@@ -44,8 +44,9 @@ const tok = (kw) => new RegExp(`(?<![\\p{L}\\p{N}])${escape(kw)}(?![\\p{L}\\p{N}
 | SONG_CTX (하이라이트가 음악인지 판정) | `노래`, `노래방송`, `歌`, `歌枠`, `song`, `karaoke`, `cover`, `커버` |
 | LIVE_STRONG | `3d live`, `3d 라이브`, `live clip`, `라이브 클립`, `live ver`, `live stage`, `무보정 라이브`, `방종 라이브`, `concert clip`, `콘서트 클립` |
 | LIVE_WEAK | `live`, `라이브`, `3d`, `무대`, `콘서트`, `concert`, `무보정` |
-| ORIGINAL | `official mv`, `official audio`, `official music video`, `mv`, `m/v`, `오리지널`, `original`, `ost`, `acoustic ver` |
-| COVER | `cover`, `커버`, `歌ってみた`, `불러보았다` |
+| ORIGINAL | `official mv`, `official audio`, `official music video`, `mv`, `m/v`, `오리지널`, `original`, `acoustic ver` |
+| OST | `ost` |
+| COVER | `cover`, `커버`, `라이브커버`, `라이브 커버`, `歌ってみた`, `불러보았다` |
 | COLLAB_SEP | 멤버 별칭 사이의 ` x `, ` × `, ` & `, `with`, `w.`, `feat` |
 
 > `하이라이트`·`콘서트`·`무대` 단독은 게임 하이라이트·공지·브이로그에서 흔하므로 강한 신호로 쓰지 않는다.
@@ -58,12 +59,13 @@ const tok = (kw) => new RegExp(`(?<![\\p{L}\\p{N}])${escape(kw)}(?![\\p{L}\\p{N}
 | 2 | R20-stream | STREAM 이고 CLIP 없음 | `excluded_stream` |
 | 3 | R25-song-highlight | CLIP 이고 SONG_CTX | `live_special` (노래방송 하이라이트·공식 클립) |
 | 4 | R30-live | LIVE_STRONG | `live_special` (커버·오리지널보다 우선: "3D Live Cover"는 3D·특수) |
-| 5 | R35-original | ORIGINAL (COVER 동시 매치 시 reason `category_conflict`) | `original` |
-| 6 | R40-cover | COVER, 감지 멤버 ≤ 1 (0명이면 reason `no_member_detected`) | `solo_cover` |
-| 7 | R41-collab | COVER, 감지 멤버 ≥ 2 | `collab_cover` |
+| 5 | R35-original | ORIGINAL (COVER 동시 매치 시 reason `category_conflict`), 또는 OST 이고 COVER 없음 | `original` |
+| 6 | R40-cover | COVER (`OST` 동시 매치 포함, `category_conflict` 없음), 감지 멤버 ≤ 1 (0명이면 reason `no_member_detected`) | `solo_cover` |
+| 7 | R41-collab | COVER (`OST` 동시 매치 포함, `category_conflict` 없음), 감지 멤버 ≥ 2 | `collab_cover` |
 | 8 | R50-weak-live | LIVE_WEAK만 있음 | `unknown` + reason `weak_live_token` |
 | 9 | R90-none | 아무것도 없음 | `non_music` |
 
+`OST`는 단독(`COVER` 없음)일 때만 `R35-original`로 분류된다. `OST` + `COVER` 조합은 `category_conflict` 없이 `R40-cover` / `R41-collab`로 내려가며, `Official MV` 등 강한 `ORIGINAL` 키워드와 `COVER`의 동시 매치만 `category_conflict`를 발생시킨다.
 `non_music`·`excluded_*`에는 멤버 관련 review 사유를 붙이지 않는다(검토 큐 오염 방지).
 
 ## 5. 멤버 감지

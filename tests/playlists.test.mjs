@@ -452,6 +452,27 @@ test("review 1: official-looking playlist uploads (original / live_special) wait
   assert.equal(plain.reviewRequired, false);
 });
 
+test("playlistAuto: OST + Live Cover stays stream_song with no review; OST without Cover triggers playlist_official_candidate", () => {
+  const ostCover = playlistAuto(
+    { title: "APPETITE - 명조: 워더링 웨이브 OST | 토키노 메리 (Tokino Mary) Live Cover", publishedAt: null },
+    ["tokino-meri"],
+    lock,
+  );
+  assert.equal(ostCover.category, "stream_song");
+  assert.deepEqual(ostCover.members, ["tokino-meri"]);
+  assert.equal(ostCover.reviewRequired, false);
+  assert.deepEqual(ostCover.reviewReasons, []);
+
+  const ostOnly = playlistAuto(
+    { title: "코가네 랑 이누야샤 ost - 시대를 초월한 마음 (flute)", publishedAt: null },
+    ["kogane-rang"],
+    lock,
+  );
+  assert.equal(ostOnly.category, "stream_song");
+  assert.equal(ostOnly.reviewRequired, true);
+  assert.deepEqual(ostOnly.reviewReasons, ["playlist_official_candidate"]);
+});
+
 test("review 2: title with whole tokens 방송 + 풀버전 -> review (playlist_full_stream_candidate)", () => {
   const a = playlistAuto({ title: "[방송] 아카네 리제 풀버전", publishedAt: null }, ["akane-lize"], lock);
   assert.equal(a.category, "stream_song");
