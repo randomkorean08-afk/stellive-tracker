@@ -91,3 +91,24 @@ test("OST without Cover classifies as original; strong ORIGINAL + Cover still fl
   assert.equal(conflict.reviewRequired, true);
   assert.ok(conflict.reviewReasons.includes("category_conflict"));
 });
+
+test("Music Video / Official Video / Official Sound Track classify as original", () => {
+  for (const title of [
+    "아오쿠모 린 'Maid My Way' Music Video",
+    "아카네 리제 'Ready to Fire!' Official Video",
+    "시라유키 히나 'Seed of Hope' Official Sound Track",
+  ]) {
+    const r = classify({ title, channelKey: "stellive", publishedAt: "2026-11-01" }, lock);
+    assert.equal(r.category, "original", title);
+  }
+});
+
+test("Korean vowel pipe ㅣ acts as separator before Cover", () => {
+  const r = classify({
+    title: "空奏列車 (Orangestar) Coverㅣ 藍璃かんな x VESPERBELL ヨミ",
+    channelKey: "airi-kanna",
+    publishedAt: "2024-09-06",
+  }, lock);
+  assert.equal(r.category, "solo_cover");
+  assert.deepEqual(r.members, ["airi-kanna"]);
+});

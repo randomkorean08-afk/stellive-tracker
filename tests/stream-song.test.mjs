@@ -84,6 +84,12 @@ test("add-clip CLI: args and member names", () => {
   assert.throws(() => resolveMembers(["없는멤버"], lock));
 });
 
+test("add-clip CLI: parseArgs parses --date", () => {
+  const o = parseArgs(["UwtJiwxKfGU", "--members", "ayatsuno-yuni", "--date", "2026-12-20"]);
+  assert.equal(o.target, "UwtJiwxKfGU");
+  assert.equal(o.date, "2026-12-20");
+});
+
 test("search filters: 방송노래 only / 정식 투고만 / score sort ignores 방송노래", () => {
   const rows = [
     { videoId: "s", title: "a", category: "stream_song", members: ["m"], publishedAt: "2026-01-02", listed: true, counted: false, songScore: 99 },

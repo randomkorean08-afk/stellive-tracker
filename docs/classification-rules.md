@@ -44,7 +44,7 @@ const tok = (kw) => new RegExp(`(?<![\\p{L}\\p{N}])${escape(kw)}(?![\\p{L}\\p{N}
 | SONG_CTX (하이라이트가 음악인지 판정) | `노래`, `노래방송`, `歌`, `歌枠`, `song`, `karaoke`, `cover`, `커버` |
 | LIVE_STRONG | `3d live`, `3d 라이브`, `live clip`, `라이브 클립`, `live ver`, `live stage`, `무보정 라이브`, `방종 라이브`, `concert clip`, `콘서트 클립` |
 | LIVE_WEAK | `live`, `라이브`, `3d`, `무대`, `콘서트`, `concert`, `무보정` |
-| ORIGINAL | `official mv`, `official audio`, `official music video`, `mv`, `m/v`, `오리지널`, `original`, `acoustic ver` |
+| ORIGINAL | `official mv`, `official audio`, `official music video`, `music video`, `official video`, `official sound track`, `mv`, `m/v`, `오리지널`, `original`, `acoustic ver` |
 | OST | `ost` |
 | COVER | `cover`, `커버`, `라이브커버`, `라이브 커버`, `歌ってみた`, `불러보았다` |
 | COLLAB_SEP | 멤버 별칭 사이의 ` x `, ` × `, ` & `, `with`, `w.`, `feat` |

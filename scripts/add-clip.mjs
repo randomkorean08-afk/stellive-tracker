@@ -29,7 +29,7 @@ const readJson = async (p) => JSON.parse((await readFile(p, "utf8")).replace(/^ï
 const fail = (msg) => { console.error(`error: ${msg}`); process.exit(1); };
 
 export function parseArgs(argv) {
-  const o = { target: null, members: [], song: null, note: null, dryRun: false };
+  const o = { target: null, members: [], song: null, note: null, date: null, dryRun: false };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--members") {
@@ -42,6 +42,7 @@ export function parseArgs(argv) {
       o.members = parts.join(" ").split(",").map((s) => s.trim()).filter(Boolean);
     } else if (a === "--song") o.song = argv[++i] ?? null;
     else if (a === "--note") o.note = argv[++i] ?? null;
+    else if (a === "--date") o.date = argv[++i] ?? null;
     else if (a === "--dry-run") o.dryRun = true;
     else if (!o.target) o.target = a;
   }
@@ -89,6 +90,7 @@ async function main() {
       views = parseVideoStats(j)[id] ?? null;
     } else console.warn(`[warn] videos.list HTTP ${res.status}; date/views left empty`); // never print the URL (contains key)
   }
+  if (!publishedAt && opts.date) publishedAt = opts.date;
 
   const now = new Date().toISOString().replace(/\.\d{3}Z$/, "Z");
   const entry = buildManualClip({ videoId: id, title: meta.title, members, song: opts.song, authorName: meta.author_name ?? null, authorUrl: meta.author_url ?? null, publishedAt, note: opts.note }, now);
