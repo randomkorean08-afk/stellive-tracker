@@ -15,6 +15,21 @@
     { "playlistId": "PLdUzWHjXdudE", "member": "tokino-meri", "note": "ID가 짧음(13자). API가 거부하면 RSS(최신 15개)로 대체" },
     { "playlistId": "PLaWgFzmpw2bQ", "member": "shizuki-toa", "note": "ID가 짧음(13자). API가 거부하면 RSS(최신 15개)로 대체" },
     { "playlistId": "PLWq_FnYQsJmM", "member": "kogane-rang", "note": "ID가 짧음(13자). API가 거부하면 RSS(최신 15개)로 대체" },
-    { "playlistId": "PLFlLdtTq_r_U", "member": "hanayo-hiyori", "note": "ID가 짧음(13자). API가 거부하면 RSS(최신 15개)로 대체" }
+    { "playlistId": "PLFlLdtTq_r_U", "member": "hanayo-hiyori", "note": "ID가 짧음(13자). API가 거부하면 RSS(최신 15개)로 대체" },
+    { "playlistId": "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG", "member": "sakihane-fuya", "note": "후야스미 사키하네 후야 노래 모음 (2026-12 검증)" },
+    { "playlistId": "PLPFvJl-iePRw", "member": "ayatsuno-yuni", "note": "서아린 아야츠노 유니 모음 (13자 ID, 2026-12 활성)" },
+    { "playlistId": "PLV66EiBlCCp1fpHjHJNHChu_p5stcN2Oy", "member": "akane-lize", "note": "리제 노래 아카이브 (최신순, 2026-12 검증)" },
+    { "playlistId": "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R", "member": "akane-lize", "note": "피엔나야 클립따줘 리제 노래 (최신순, 2026-12 검증)" },
+    { "playlistId": "PLA6iKPOjQ3zc", "member": "shirayuki-hina", "note": "게임하는쥐 히나 솔로 모음 (13자 ID, 2026-12 검증)" },
+    { "playlistId": "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU", "member": "tenko-shibuki", "note": "치이나리의 노래 저장소 텐코 시부키 라이브 노래 (최신순, 2026-12 검증)" },
+    { "playlistId": "PLQ-cvRG5Q7Eg", "member": "tenko-shibuki", "note": "게임하는쥐 시부키 솔로 모음 (13자 ID, 2026-12 검증)" },
+    { "playlistId": "PLTNrtSK3w6KE", "member": "aokumo-rin", "note": "게임하는쥐 린 솔로 모음 (13자 ID, 2026-12 검증)" },
+    { "playlistId": "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq", "member": "yuzuha-riko", "note": "어오세 저장소 리코 노래 (최신순, 2026-12 활성)" },
+    { "playlistId": "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE", "member": "yuzuha-riko", "note": "리코인노래방 리코 노래 모음 (최신순, 2026-12 활성)" },
+    { "playlistId": "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c", "member": "yuzuha-riko", "note": "치이나리의 노래 저장소 유즈하 리코 라이브 노래 (최신순, 2026-12 검증)" },
+    { "playlistId": "PLHNTPMs6seXo", "member": "yuzuha-riko", "note": "서아린 유즈하 리코 모음 (13자 ID, 2026-12 활성)" },
+    { "playlistId": "PLRD-EhUFupVo", "member": "shizuki-toa", "note": "MEIYING RUI 시즈키 토아 노래 모음 (13자 ID, 2026-12 검증)" },
+    { "playlistId": "PLTYJqgV9VvP8", "member": "shizuki-toa", "note": "쉬고싶은 견 토아 노래 모음 (13자 ID, 2026-12 검증)" },
+    { "playlistId": "PLF1mjprky2Ww", "member": "hanayo-hiyori", "note": "Ar4b1 히요리 노래 모음 (13자 ID, 2026-12 검증)" }
   ]
 }

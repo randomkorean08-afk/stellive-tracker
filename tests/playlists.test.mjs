@@ -24,16 +24,16 @@ const fan = (over = {}) => ({
 
 // ---------------------------------------------------------------- data/playlists.json
 
-test("playlists.json: valid, 14 entries, member keys exist; clip-channels.json is gone", () => {
+test("playlists.json: valid, 29 entries, member keys exist; clip-channels.json is gone", () => {
   const cfg = readJson("data/playlists.json");
   assert.equal(cfg.schemaVersion, 1);
   assert.equal(typeof cfg._note, "string");
-  assert.equal(cfg.playlists.length, 14);
+  assert.equal(cfg.playlists.length, 29);
   const r = validatePlaylists(cfg, lock);
   assert.deepEqual(r.errors, []);
-  assert.equal(r.valid.length, 14);
+  assert.equal(r.valid.length, 29);
   const members = new Set(r.valid.map((p) => p.member));
-  assert.equal(members.size, 12, "12 members (aokumo-rin and tenko-shibuki have two playlists each)");
+  assert.equal(members.size, 14, "14 members covered");
   assert.ok(members.has("tokino-meri") && !members.has("tokino-mary"), "internal key is tokino-meri");
   assert.ok(!existsSync(path.join(ROOT, "data", "clip-channels.json")));
 });
@@ -419,12 +419,27 @@ const EXPECTED_PLAYLISTS = {
   "PLaWgFzmpw2bQ": "shizuki-toa",
   "PLWq_FnYQsJmM": "kogane-rang",
   "PLFlLdtTq_r_U": "hanayo-hiyori",
+  "PLBTkPWd4G5OkubLDyrC5PpgzaDdiKX-TG": "sakihane-fuya",
+  "PLPFvJl-iePRw": "ayatsuno-yuni",
+  "PLV66EiBlCCp1fpHjHJNHChu_p5stcN2Oy": "akane-lize",
+  "PLBBdWLerUY9gV2OnAX0un5ux6kFOvtJ1R": "akane-lize",
+  "PLA6iKPOjQ3zc": "shirayuki-hina",
+  "PLyGXc9Y6Ar9up1INtMTVQiQvywsR1PXKU": "tenko-shibuki",
+  "PLQ-cvRG5Q7Eg": "tenko-shibuki",
+  "PLTNrtSK3w6KE": "aokumo-rin",
+  "PLv3H3C09yvpgPSZv0zalHHU7C-pQhiLxq": "yuzuha-riko",
+  "PL-XpbNEkcpJg-mHsZiYBIlmdhn8NSSOTE": "yuzuha-riko",
+  "PLyGXc9Y6Ar9uZ9Ipc-UgBiExY1a0Cff8c": "yuzuha-riko",
+  "PLHNTPMs6seXo": "yuzuha-riko",
+  "PLRD-EhUFupVo": "shizuki-toa",
+  "PLTYJqgV9VvP8": "shizuki-toa",
+  "PLF1mjprky2Ww": "hanayo-hiyori",
 };
 
 test("data/playlists.json: exact playlistId -> member map; rssOnly mechanism is gone", () => {
   const cfg = readJson("data/playlists.json");
   assert.deepEqual(Object.fromEntries(cfg.playlists.map((p) => [p.playlistId, p.member])), EXPECTED_PLAYLISTS);
-  assert.equal(cfg.playlists.length, 14);
+  assert.equal(cfg.playlists.length, 29);
   assert.ok(cfg.playlists.every((p) => !("rssOnly" in p)), "no rssOnly flag on any entry");
   assert.ok(!/rssOnly/.test(readFileSync(path.join(ROOT, "data", "playlists.json"), "utf8")));
   assert.ok(validatePlaylists(cfg, lock).valid.every((p) => !("rssOnly" in p)));
