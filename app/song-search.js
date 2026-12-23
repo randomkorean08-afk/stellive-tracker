@@ -4,7 +4,7 @@ import { CATEGORIES } from "../lib/derive.mjs";
 import { CATEGORY_FILTERS, SORT_OPTIONS, filterSongs, sortSongs, formatDateOnly, formatViews } from "../lib/song-search.mjs";
 
 const noEvalLabel = (r) => (r.category === "stream_song" ? "방송노래" : r.groupSong ? "단체곡" : null); // 평가 제외 대상
-const filters = { member: "", query: "", category: "", sort: "newest" }; // music only (counted); no hidden toggle
+const filters = { member: "", query: "", category: "official", sort: "newest" }; // official releases by default; no hidden toggle
 const catLabel = (k) => CATEGORIES.find((c) => c.key === k)?.label ?? k;
 const isAdmin = () => new URLSearchParams(globalThis.location?.search ?? "").has("admin");
 const sortOptions = () => (isAdmin() ? SORT_OPTIONS : SORT_OPTIONS.filter((o) => o.key !== "score"));

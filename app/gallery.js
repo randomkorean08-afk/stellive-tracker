@@ -20,11 +20,18 @@ const isAdmin = () => new URLSearchParams(globalThis.location?.search ?? "").has
 const sortOptions = () => (isAdmin() ? SORT_OPTIONS : SORT_OPTIONS.filter((o) => o.key !== "score"));
 
 /** Per-view state, kept across re-renders. */
-export const newBrowserState = (member = "") => ({ f: { member, category: "", query: "", sort: "newest" }, selectedId: null, playing: false, showDups: false });
-const galleryState = newBrowserState();
+export const newBrowserState = (member = "", category = "") => ({ f: { member, category, query: "", sort: "newest" }, selectedId: null, playing: false, showDups: false });
+const galleryState = newBrowserState("", "official");
 
 /** Open a specific video in the gallery preview (e.g. from another tab). */
-export function openInGallery(id) { galleryState.selectedId = id; galleryState.playing = false; }
+export function openInGallery(id) {
+  if (galleryState.f.category === "official" && state.repo) {
+    const row = derived().videoRows.find((r) => r.videoId === id);
+    if (row?.category === "stream_song") galleryState.f.category = "";
+  }
+  galleryState.selectedId = id;
+  galleryState.playing = false;
+}
 
 /**
  * Song browser: preview + filters + card grid. opts.fixedMember locks the member filter (멤버별 보기);
@@ -151,6 +158,6 @@ export function renderSongBrowser(root, st, { fixedMember = null, precomputed = 
 export function renderGallery(root) {
   clear(root);
   renderSongBrowser(root, galleryState, {
-    note: "노래 영상(개인커버·협동커버·오리지널·3D/라이브)과 방송노래(방송에서 부른 노래 클립)만 표시합니다. 쇼츠·잡담 클립·방송 다시보기·제외/검토 대기 영상은 나오지 않습니다. 같은 멤버가 같은 곡을 3일 이내에 부른 방송노래 클립이 여러 개면 조회수가 가장 높은 1개만 보입니다.",
+    note: "기본으로 정식 투고만(개인커버·협동커버·오리지널·3D/라이브)을 표시하며, 카테고리에서 전체나 방송노래(방송에서 부른 노래 클립)를 선택할 수 있습니다. 쇼츠·잡담 클립·방송 다시보기·제외/검토 대기 영상은 나오지 않습니다. 같은 멤버가 같은 곡을 3일 이내에 부른 방송노래 클립이 여러 개면 조회수가 가장 높은 1개만 보입니다.",
   });
 }
