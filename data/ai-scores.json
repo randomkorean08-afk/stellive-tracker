@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-23T21:48:08Z",
+  "updatedAt": "2026-12-24T09:45:52Z",
   "usage": {
     "2026-12-18": {
       "seconds": 7500,
@@ -28,6 +28,10 @@
     "2026-12-23": {
       "seconds": 300,
       "requests": 1
+    },
+    "2026-12-24": {
+      "seconds": 600,
+      "requests": 2
     }
   },
   "videos": {
@@ -605,6 +609,29 @@
           },
           "confidence": "high",
           "rationale": "쿨하고 단단한 톤으로 일렉트로닉 비트 위를 파고드는 발성과 딕션이 인상적이며, 중고음 성구 전환과 리듬감이 안정적임."
+        }
+      }
+    },
+    "7VwRNtQZxHg": {
+      "scoredAt": "2026-12-24T09:45:52Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "ayatsuno-yuni": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9,
+            "rhythm": 9,
+            "range": 8.5,
+            "volume": 8.4,
+            "tone": 9.4,
+            "technique": 8.6,
+            "expression": 9.2,
+            "breath": 8.5,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "애니메이션 오프닝에 최적화된 밝고 사랑스러운 캐릭터 톤과 명료한 딕션이 돋보이며, 통통 튀는 리듬감과 경쾌한 고음 프레이징을 매력적으로 소화함."
         }
       }
     },
@@ -4653,6 +4680,29 @@
       "scoredAt": "2026-12-05T09:44:42Z",
       "promptVersion": 3,
       "skipped": "not_singing"
+    },
+    "vxcPsriAAj0": {
+      "scoredAt": "2026-12-24T09:45:52Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.3,
+            "rhythm": 9.2,
+            "range": 8.9,
+            "volume": 8.7,
+            "tone": 9.5,
+            "technique": 9.2,
+            "expression": 9.4,
+            "breath": 9.1,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "따뜻하고 청아한 고유 음색과 섬세한 감정 표현이 돋보이며, 부드러운 성구 전환과 숨결이 실린 유려한 프레이징으로 원곡의 서정적인 서사를 훌륭하게 전달함."
+        }
+      }
     },
     "wdoM12AJtpk": {
       "scoredAt": "2026-12-13T11:08:00Z",
