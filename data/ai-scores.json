@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-24T09:45:52Z",
+  "updatedAt": "2026-12-25T09:48:14Z",
   "usage": {
     "2026-12-19": {
       "seconds": 5100,
@@ -26,6 +26,10 @@
       "requests": 1
     },
     "2026-12-24": {
+      "seconds": 600,
+      "requests": 2
+    },
+    "2026-12-25": {
       "seconds": 600,
       "requests": 2
     }
@@ -51,6 +55,29 @@
           },
           "confidence": "high",
           "rationale": "통통 튀는 리믹스 비트에 맞춘 정교한 딕션과 독보적인 귀여운 캐릭터 음색이 돋보임. 빠른 템포와 높은 음역대를 산뜻하고 안정적인 성구 연결과 발랄한 표현력으로 완성도 높게 소화함."
+        }
+      }
+    },
+    "-ZzdM-prO8w": {
+      "scoredAt": "2026-12-25T09:48:14Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "arahashi-tabi": {
+          "items": {
+            "vocalization": 12.7,
+            "pitch": 8.9,
+            "rhythm": 8.9,
+            "range": 8.4,
+            "volume": 8.1,
+            "tone": 9.3,
+            "technique": 8.6,
+            "expression": 9,
+            "breath": 8.6,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 달콤하고 청량한 음색 매력이 돋보이며, 리드미컬한 팝 그루브와 가성 전환 및 섬세한 끝음 처리가 자연스럽고 사랑스럽게 표현되었습니다."
         }
       }
     },
@@ -605,6 +632,29 @@
           },
           "confidence": "high",
           "rationale": "쿨하고 단단한 톤으로 일렉트로닉 비트 위를 파고드는 발성과 딕션이 인상적이며, 중고음 성구 전환과 리듬감이 안정적임."
+        }
+      }
+    },
+    "6wW4LMeLkjw": {
+      "scoredAt": "2026-12-25T09:48:14Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9,
+            "rhythm": 8.9,
+            "range": 8.8,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "원곡의 아련한 분위기에 어울리는 맑고 청아한 음색이 돋보이며, 고음 도약 구간에서도 안정적인 두성·가성 전환과 섬세한 강약 및 호흡 조절을 들려줍니다."
         }
       }
     },
