@@ -1,8 +1,62 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T08:22:46Z",
+  "updatedAt": "2026-12-26T15:28:18Z",
   "_note": "기준선 PDF(2026-11-17) 시드 27개. 제목의 조회수 표기는 제거함. status=unverified: 첫 수집 실행 때 oEmbed로 실존·업로드 채널을 검증해야 함(PDF 추출 ID는 l/1/0/O 혼동 위험).",
   "videos": {
+    "y4t1nk8K7Sc": {
+      "videoId": "y4t1nk8K7Sc",
+      "title": "영어를 잘하면 인도영어도 잘할까? [영국영어 배우기]",
+      "previousTitles": [],
+      "channelKey": "aokumo-rin",
+      "seenOnChannels": [
+        "aokumo-rin"
+      ],
+      "publishedAt": "2026-12-26T09:00:30+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "non_music",
+        "members": [
+          "aokumo-rin"
+        ],
+        "matchedRules": [
+          "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "lid1conAyKA": {
+      "videoId": "lid1conAyKA",
+      "title": "캥캥이 키우실 분? 주식은 양념갈비!!",
+      "previousTitles": [],
+      "channelKey": "tenko-shibuki",
+      "seenOnChannels": [
+        "tenko-shibuki"
+      ],
+      "publishedAt": "2026-12-26T09:00:17+00:00",
+      "source": "rss",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "unverified",
+      "statusCheckedAt": null,
+      "failStreak": 0,
+      "auto": {
+        "category": "non_music",
+        "members": [
+          "tenko-shibuki"
+        ],
+        "matchedRules": [
+          "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "VuFc0lUq6ic": {
       "videoId": "VuFc0lUq6ic",
       "title": "이름부터 당황스러운 게임",
@@ -30,6 +84,168 @@
         "reviewReasons": []
       }
     },
+    "x_jFk_FNBcE": {
+      "videoId": "x_jFk_FNBcE",
+      "title": "아름다운 세상 - 유리상자 (Yurisangja) | 토키노 메리 (Tokino Mary) (feat. 토아) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-26T06:24:17+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "QErwcuXjpjE": {
+      "videoId": "QErwcuXjpjE",
+      "title": "몸매 - 박재범 (Jay Park) (feat. Ugly Duck) | 토키노 메리 (Tokino Mary) (feat. 토아) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-26T06:18:29+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "Tz04lM2kJuA": {
+      "videoId": "Tz04lM2kJuA",
+      "title": "몸매 - 박재범 (Jay Park) | 토키노 메리 (Tokino Mary) (feat. 토아) Live Cover (AI 트로트 버전)",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-26T06:13:08+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "3VjivagES34": {
+      "videoId": "3VjivagES34",
+      "title": "BLACKPINK - PLAYING WITH FIRE | 토키노 메리 (Tokino Mary) (feat. 토아) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-26T06:10:41+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "F6_bu7iGhok": {
+      "videoId": "F6_bu7iGhok",
+      "title": "Troublemaker - 트러블 메이커 | 토키노 메리 (Tokino Mary) (feat. 토아) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-26T05:33:32+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "Ozge0ryrT7A": {
+      "videoId": "Ozge0ryrT7A",
+      "title": "All For You - 서인국, 정은지 | 토키노 메리 (Tokino Mary) (feat. 토아) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-26T05:11:45+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
     "xEQMQw1COW4": {
       "videoId": "xEQMQw1COW4",
       "title": "히포티의 다음 타겟이 된 4기생?!",
@@ -52,6 +268,249 @@
         ],
         "matchedRules": [
           "R90-none"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "EQDNeZlN9bw": {
+      "videoId": "EQDNeZlN9bw",
+      "title": "잔소리 - 아이유 (IU) (With 임슬옹 of 2AM) | 토키노 메리 (Tokino Mary) (feat. 토아) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-26T04:38:13+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "e_R5XzstwFQ": {
+      "videoId": "e_R5XzstwFQ",
+      "title": "Must Have Love - SG워너비, 브라운아이드걸스 | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-25T19:37:25+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "0emDDyXesRQ": {
+      "videoId": "0emDDyXesRQ",
+      "title": "크리스마스니까 - 성시경, 박효신, 이석훈, 서인국, 빅스 | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-25T19:35:55+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "TcDx_lZ-nPg": {
+      "videoId": "TcDx_lZ-nPg",
+      "title": "첫 눈 (The First Snow) - EXO | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-25T19:29:14+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "-aKXZ3VaIOY": {
+      "videoId": "-aKXZ3VaIOY",
+      "title": "예술이야 - 싸이 (PSY) | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-25T19:28:54+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "sIWu_K79AFc": {
+      "videoId": "sIWu_K79AFc",
+      "title": "Let It Go - Idina Menzel | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-25T19:18:53+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "3PTn2rz8vK0": {
+      "videoId": "3PTn2rz8vK0",
+      "title": "FANFARE! - STELLIVE | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-25T19:18:35+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "mZu0RUD2irg": {
+      "videoId": "mZu0RUD2irg",
+      "title": "メルト (Melt) - ryo | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-25T19:18:19+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
+        ],
+        "reviewRequired": false,
+        "reviewReasons": []
+      }
+    },
+    "nbpjcuxACSE": {
+      "videoId": "nbpjcuxACSE",
+      "title": "Tori Kelly - Confetti | 토키노 메리 (Tokino Mary) Live Cover",
+      "previousTitles": [],
+      "channelKey": null,
+      "seenOnChannels": [],
+      "publishedAt": "2026-12-25T19:18:01+00:00",
+      "source": "playlist",
+      "firstSeenAt": "2026-12-26T15:28:18Z",
+      "lastSeenInFeedAt": "2026-12-26T15:28:18Z",
+      "status": "active",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
+      "failStreak": 0,
+      "isShort": false,
+      "playlistId": "PLdUzWHjXdudE",
+      "auto": {
+        "category": "stream_song",
+        "members": [
+          "tokino-meri"
+        ],
+        "matchedRules": [
+          "P01-playlist-song"
         ],
         "reviewRequired": false,
         "reviewReasons": []
@@ -10918,7 +11377,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T11:21:31Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -11989,7 +12448,7 @@
       "firstSeenAt": "2026-11-23T13:58:32Z",
       "lastSeenInFeedAt": "2026-11-23T13:58:32Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLWq_FnYQsJmM",
@@ -12019,7 +12478,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T11:21:31Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -12939,7 +13398,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T11:21:31Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -15255,7 +15714,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T11:21:31Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLdUzWHjXdudE",
@@ -17744,7 +18203,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T11:21:31Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLaWgFzmpw2bQ",
@@ -18613,7 +19072,7 @@
       "firstSeenAt": "2026-11-24T12:56:38Z",
       "lastSeenInFeedAt": "2026-11-24T12:56:38Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T11:21:31Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLWq_FnYQsJmM",
@@ -80984,7 +81443,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
@@ -98554,7 +99013,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-19T11:21:31Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 221856,
@@ -98586,7 +99045,7 @@
       "firstSeenAt": "2026-11-21T00:54:02Z",
       "lastSeenInFeedAt": null,
       "status": "active",
-      "statusCheckedAt": "2026-12-19T11:21:31Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "viewCount": 290979,
@@ -105132,7 +105591,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
@@ -107801,7 +108260,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
@@ -140912,7 +141371,7 @@
       "firstSeenAt": "2026-11-23T13:58:32Z",
       "lastSeenInFeedAt": "2026-11-23T13:58:32Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLxXdp-Ka6v4f0_kX4lkqNIOAJ6i0FcW67",
@@ -148956,7 +149415,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLv3H3C09yvpgRGSqTDSWGSERzlrFRw_Qb",
@@ -149729,7 +150188,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLxXdp-Ka6v4f0_kX4lkqNIOAJ6i0FcW67",
@@ -153446,7 +153905,7 @@
       "firstSeenAt": "2026-11-23T13:58:32Z",
       "lastSeenInFeedAt": "2026-11-23T13:58:32Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLpnXmaljWC7OYKuR4NDkFXIJ_HddLplt2",
@@ -153670,7 +154129,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
@@ -160575,7 +161034,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLxXdp-Ka6v4f0_kX4lkqNIOAJ6i0FcW67",
@@ -160986,7 +161445,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLv3H3C09yvpgRGSqTDSWGSERzlrFRw_Qb",
@@ -169023,7 +169482,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLv3H3C09yvpgRGSqTDSWGSERzlrFRw_Qb",
@@ -172455,7 +172914,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLIEEZFchbPfo7mcT2gJZErPkmX4K0gAFd",
@@ -173843,7 +174302,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLIEEZFchbPfo7mcT2gJZErPkmX4K0gAFd",
@@ -177022,7 +177481,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
@@ -177329,7 +177788,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLxXdp-Ka6v4f0_kX4lkqNIOAJ6i0FcW67",
@@ -178001,7 +178460,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLxXdp-Ka6v4f0_kX4lkqNIOAJ6i0FcW67",
@@ -178770,7 +179229,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLIEEZFchbPfo7mcT2gJZErPkmX4K0gAFd",
@@ -179331,7 +179790,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLBHBs3cCXwbRm_I-iGgyOyOIFbKZHw41_",
@@ -181040,7 +181499,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkTfHUsbPfKW2cDW6jBPvltEXleOWo1ji",
@@ -184880,7 +185339,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -186439,7 +186898,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -187588,7 +188047,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLxXdp-Ka6v4f0_kX4lkqNIOAJ6i0FcW67",
@@ -190308,7 +190767,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLv3H3C09yvpgRGSqTDSWGSERzlrFRw_Qb",
@@ -192007,7 +192466,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -194791,7 +195250,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkTfHUsbPfKW2cDW6jBPvltEXleOWo1ji",
@@ -200341,7 +200800,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLDrTKwLrFhOf9nTergtjGnb7TC6CpFzae",
@@ -200428,7 +200887,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLDrTKwLrFhOf9nTergtjGnb7TC6CpFzae",
@@ -206085,7 +206544,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLDrTKwLrFhOf9nTergtjGnb7TC6CpFzae",
@@ -206114,7 +206573,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLDrTKwLrFhOf9nTergtjGnb7TC6CpFzae",
@@ -211764,7 +212223,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLDrTKwLrFhOf9nTergtjGnb7TC6CpFzae",
@@ -215531,7 +215990,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLDrTKwLrFhOf9nTergtjGnb7TC6CpFzae",
@@ -217600,7 +218059,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -218176,7 +218635,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -218377,7 +218836,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYszCTHPI9Qual0EAKuwE7gu-",
@@ -225714,7 +226173,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLDrTKwLrFhOf9nTergtjGnb7TC6CpFzae",
@@ -230219,7 +230678,7 @@
       "firstSeenAt": "2026-11-23T14:20:22Z",
       "lastSeenInFeedAt": "2026-11-23T14:20:22Z",
       "status": "active",
-      "statusCheckedAt": "2026-12-19T10:22:05Z",
+      "statusCheckedAt": "2026-12-26T15:28:18Z",
       "failStreak": 0,
       "isShort": false,
       "playlistId": "PLkpE8OHnsYsw0qfl6F3a37hYqYACI93B-",
