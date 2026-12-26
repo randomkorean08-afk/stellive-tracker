@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-25T09:48:14Z",
+  "updatedAt": "2026-12-26T08:23:40Z",
   "usage": {
     "2026-12-20": {
       "seconds": 1800,
@@ -28,6 +28,10 @@
     "2026-12-25": {
       "seconds": 600,
       "requests": 2
+    },
+    "2026-12-26": {
+      "seconds": 300,
+      "requests": 1
     }
   },
   "videos": {
@@ -2035,6 +2039,29 @@
           },
           "confidence": "high",
           "rationale": "연극적이고 광기 어린 곡의 서사를 완벽히 구현한 음색과 표현력이 돋보이며, 3D 라이브 퍼포먼스 속에서도 탄탄한 발성 지지력과 폭발적인 성량, 정확한 피치를 유지함."
+        }
+      }
+    },
+    "P030aTaTgyY": {
+      "scoredAt": "2026-12-26T08:23:40Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tokino-meri": {
+          "items": {
+            "vocalization": 13.5,
+            "pitch": 9.3,
+            "rhythm": 9.2,
+            "range": 9.1,
+            "volume": 8.8,
+            "tone": 9.5,
+            "technique": 9.2,
+            "expression": 9.4,
+            "breath": 9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "치명적이고 매혹적인 톤 컬러와 탄탄한 믹스보이스 고음이 돋보이며, 감각적인 호흡 배치와 강약 완급 조절로 곡의 다크한 분위기를 극대화함."
         }
       }
     },
