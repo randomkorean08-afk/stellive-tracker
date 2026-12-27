@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-27T17:15:59Z",
+  "updatedAt": "2026-12-27T21:49:22Z",
   "usage": {
     "2026-12-21": {
       "seconds": 1200,
@@ -30,8 +30,8 @@
       "requests": 1
     },
     "2026-12-27": {
-      "seconds": 300,
-      "requests": 1
+      "seconds": 1200,
+      "requests": 4
     }
   },
   "videos": {
@@ -770,6 +770,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 엣지 있는 매력적인 음색과 고난도 랩 파트의 타이트한 그루브·딕션이 돋보이며, 가성과 믹스보이스의 세련된 완급 조절로 원곡의 다크한 무드를 완성도 높게 구현함."
+        }
+      }
+    },
+    "9FNFLI3izMo": {
+      "scoredAt": "2026-12-27T21:49:22Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.1,
+            "rhythm": 8.9,
+            "range": 8.8,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.9,
+            "expression": 9.1,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "사랑스럽고 따뜻한 음색 매력이 돋보이며, 믹스와 두성을 유연하게 오가는 R&B 스타일의 런과 꺾기 기교, 곡 특유의 리드미컬한 그루브를 세련되게 표현함."
         }
       }
     },
@@ -1768,6 +1791,29 @@
           },
           "confidence": "high",
           "rationale": "곡의 애틋한 무드에 최적화된 청아하고 독보적인 음색이 돋보이며, 3D 무대 중에도 섬세한 호흡 제어와 안정적인 음정으로 원곡의 서정적 감정선을 탁월하게 살려냄."
+        }
+      }
+    },
+    "LcGrXP-xfHY": {
+      "scoredAt": "2026-12-27T21:49:22Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.4,
+            "pitch": 9.2,
+            "rhythm": 9.3,
+            "range": 8.8,
+            "volume": 8.6,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.1,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "일렉트로닉 비트 위에서 선명하고 매력적인 음색과 타이트한 리듬감, 곡의 독특한 무드를 살리는 섬세한 뉘앙스 표현이 돋보입니다."
         }
       }
     },
@@ -3010,6 +3056,29 @@
           },
           "confidence": "high",
           "rationale": "빠른 템포의 16분음표 딕션과 싱코페이션을 탄력 있게 소화함. 특유의 청량하고 개성 있는 톤과 장난기 섞인 시티팝 뉘앙스를 세련되게 살린 표현력이 돋보임."
+        }
+      }
+    },
+    "ZYSQLv_L26Y": {
+      "scoredAt": "2026-12-27T21:49:22Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.1,
+            "rhythm": 9.3,
+            "range": 8.6,
+            "volume": 8.7,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "스윙 리듬 특유의 빠른 템포와 딕션을 타이트하게 소화하며, 귀여움과 서늘한 광기를 유연하게 오가는 음색 운용과 입체적인 캐릭터 서사 표현력이 뛰어납니다."
         }
       }
     },
