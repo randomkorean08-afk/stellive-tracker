@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-26T08:23:40Z",
+  "updatedAt": "2026-12-27T17:15:59Z",
   "usage": {
     "2026-12-21": {
       "seconds": 1200,
@@ -26,6 +26,10 @@
       "requests": 2
     },
     "2026-12-26": {
+      "seconds": 300,
+      "requests": 1
+    },
+    "2026-12-27": {
       "seconds": 300,
       "requests": 1
     }
@@ -1056,6 +1060,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 맑고 청아한 미성이 곡의 서정적인 감성과 완벽하게 어우러지며, 매끄러운 성구 전환과 섬세한 호흡 및 끝음 처리를 통해 아련한 서사를 훌륭하게 살려냈습니다."
+        }
+      }
+    },
+    "C9J1wADTHWs": {
+      "scoredAt": "2026-12-27T17:15:59Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "neneko-mashiro": {
+          "items": {
+            "vocalization": 12.1,
+            "pitch": 8.9,
+            "rhythm": 8.8,
+            "range": 8.1,
+            "volume": 7.9,
+            "tone": 9.3,
+            "technique": 8.3,
+            "expression": 8.9,
+            "breath": 8.4,
+            "live": 4
+          },
+          "confidence": "high",
+          "rationale": "특유의 아기자기하고 포근한 음색이 곡의 따뜻한 감성과 완벽히 어우러집니다. 가벼운 공기감 위주의 발성으로 성량과 파워는 절제되었으나, 섬세한 어조와 사랑스러운 표현력이 돋보입니다."
         }
       }
     },
