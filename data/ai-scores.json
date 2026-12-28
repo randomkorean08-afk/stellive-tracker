@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-28T09:14:03Z",
+  "updatedAt": "2026-12-28T20:34:02Z",
   "usage": {
     "2026-12-22": {
       "seconds": 600,
@@ -30,8 +30,8 @@
       "requests": 4
     },
     "2026-12-28": {
-      "seconds": 600,
-      "requests": 2
+      "seconds": 1500,
+      "requests": 5
     }
   },
   "videos": {
@@ -1479,6 +1479,29 @@
         }
       }
     },
+    "IQbeBUIVmdw": {
+      "scoredAt": "2026-12-28T20:34:02Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "ayatsuno-yuni": {
+          "items": {
+            "vocalization": 12.4,
+            "pitch": 8.9,
+            "rhythm": 9,
+            "range": 8.2,
+            "volume": 8.1,
+            "tone": 9.3,
+            "technique": 8.4,
+            "expression": 9.2,
+            "breath": 8.5,
+            "live": 4
+          },
+          "confidence": "high",
+          "rationale": "특유의 귀엽고 선명한 시그니처 음색과 발랄한 캐릭터 표현력이 돋보입니다. 빠른 템포와 빽빽한 가사 리듬을 통통 튀게 소화했으며 스튜디오 트랙 특유의 정교한 튠과 믹싱이 조화롭습니다."
+        }
+      }
+    },
     "IoBUWPQ3dwc": {
       "scoredAt": "2026-12-12T14:56:48Z",
       "model": "gemini-flash-latest",
@@ -2162,6 +2185,29 @@
       "promptVersion": 3,
       "skipped": "not_singing"
     },
+    "P_oxx3_VpIY": {
+      "scoredAt": "2026-12-28T20:34:02Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.4,
+            "pitch": 9.3,
+            "rhythm": 9.3,
+            "range": 8.7,
+            "volume": 8.6,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.3,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "통통 튀는 선명한 캐릭터 음색과 빠른 딕션을 소화하는 탄탄한 리듬감이 돋보이며, 나레이션과 가창을 오가는 유쾌하고 입체적인 곡 표현력이 뛰어남."
+        }
+      }
+    },
     "PcM0MCXeWgE": {
       "scoredAt": "2026-12-13T11:08:00Z",
       "model": "gemini-flash-latest",
@@ -2605,6 +2651,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 몽환적이고 감미로운 음색과 섬세한 숨결 처리가 로우파이 시티팝 분위기에 완벽히 부합하며, 속삭이듯 여린 가성과 진성 전환의 감정선 표현력이 돋보입니다."
+        }
+      }
+    },
+    "TDn37k6Ccw0": {
+      "scoredAt": "2026-12-28T20:34:02Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "ayatsuno-yuni": {
+          "items": {
+            "vocalization": 12.6,
+            "pitch": 9.1,
+            "rhythm": 9.2,
+            "range": 8.5,
+            "volume": 8.3,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 9.2,
+            "breath": 8.6,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 통통 튀고 귀여운 음색과 장난기 넘치는 딕션이 곡의 발랄한 콘셉트를 완벽히 살렸으며, 빠른 템포 속 리듬감과 캐치한 프레이징이 돋보입니다."
         }
       }
     },
