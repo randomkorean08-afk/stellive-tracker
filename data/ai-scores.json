@@ -3,12 +3,8 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-28T20:34:02Z",
+  "updatedAt": "2026-12-29T03:25:34Z",
   "usage": {
-    "2026-12-22": {
-      "seconds": 600,
-      "requests": 2
-    },
     "2026-12-23": {
       "seconds": 300,
       "requests": 1
@@ -32,6 +28,10 @@
     "2026-12-28": {
       "seconds": 1500,
       "requests": 5
+    },
+    "2026-12-29": {
+      "seconds": 300,
+      "requests": 1
     }
   },
   "videos": {
@@ -2007,6 +2007,45 @@
           },
           "confidence": "high",
           "rationale": "몽환적이고 투명한 음색이 곡의 신비로운 분위기와 완벽히 어우러지며, 두성과 가성을 넘나드는 고음 도약 및 섬세한 호흡 제어와 감정선 표현이 매우 뛰어남."
+        }
+      }
+    },
+    "NGyCzUHjorI": {
+      "scoredAt": "2026-12-29T03:25:34Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "aokumo-rin": {
+          "items": {
+            "vocalization": 13.6,
+            "pitch": 9.3,
+            "rhythm": 9.3,
+            "range": 9.1,
+            "volume": 9,
+            "tone": 9.4,
+            "technique": 9,
+            "expression": 9.2,
+            "breath": 9,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "날카롭고 깔끔한 믹스 보이스와 선명한 딕션으로 록/EDM 비트를 탄탄하게 이끌며, 후렴 합창에서도 단단한 공명과 피치 안정감을 뽐냅니다."
+        },
+        "hanako-nana": {
+          "items": {
+            "vocalization": 13.8,
+            "pitch": 9.3,
+            "rhythm": 9.2,
+            "range": 9.2,
+            "volume": 9.2,
+            "tone": 9.4,
+            "technique": 9.1,
+            "expression": 9.4,
+            "breath": 9.1,
+            "live": 4.4
+          },
+          "confidence": "high",
+          "rationale": "도입부와 브릿지, 클라이맥스 고음 벨팅에서 돋보이는 호소력 짙은 감정선과 두터운 성량 투사력이 테마송의 비장미를 극대화합니다."
         }
       }
     },
