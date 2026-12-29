@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-29T03:25:34Z",
+  "updatedAt": "2026-12-29T11:57:17Z",
   "usage": {
     "2026-12-23": {
       "seconds": 300,
@@ -30,8 +30,8 @@
       "requests": 5
     },
     "2026-12-29": {
-      "seconds": 300,
-      "requests": 1
+      "seconds": 1200,
+      "requests": 4
     }
   },
   "videos": {
@@ -796,6 +796,29 @@
         }
       }
     },
+    "9KFsI34I1bs": {
+      "scoredAt": "2026-12-29T11:57:17Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13,
+            "pitch": 9,
+            "rhythm": 9.3,
+            "range": 8.8,
+            "volume": 8.4,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 8.8,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "빠르고 촘촘한 16분음표 딕션과 엇박 리듬을 탄력 있게 소화함. 특유의 장난스럽고 당돌한 캐릭터 음색을 극대화하여 곡의 독특한 서사와 그루브를 훌륭하게 표현함."
+        }
+      }
+    },
     "9S3if_u5n_Q": {
       "scoredAt": "2026-12-06T08:10:11Z",
       "model": "gemini-flash-latest",
@@ -1198,6 +1221,29 @@
           },
           "confidence": "high",
           "rationale": "고음역 후렴에서도 성대 접촉과 공명 배치가 탄탄하며, 섬세한 벌스와 폭발적인 클라이맥스의 다이나믹 대비 및 곡의 벅차오르는 서사 전달력이 매우 뛰어남."
+        }
+      }
+    },
+    "DLFDx_CZwf8": {
+      "scoredAt": "2026-12-29T11:57:17Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.1,
+            "rhythm": 9.1,
+            "range": 8.7,
+            "volume": 8.7,
+            "tone": 9.2,
+            "technique": 8.7,
+            "expression": 9.1,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "맑고 청량한 미성과 경쾌한 리듬감으로 청춘 애니메이션풍 OST를 완벽하게 소화함. 매끄러운 믹스보이스 전환과 정확한 한국어 딕션, 곡의 밝은 분위기를 살리는 전달력이 돋보임."
         }
       }
     },
@@ -2267,6 +2313,45 @@
           },
           "confidence": "high",
           "rationale": "타이트한 랩 플로우와 멜로디컬한 파트를 유연하게 오가며, 음색 질감의 대비와 탁월한 그루브감으로 힙합 트랙 특유의 스웨거를 완벽히 살림."
+        }
+      }
+    },
+    "PdiTCYldc6k": {
+      "scoredAt": "2026-12-29T11:57:17Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "tenko-shibuki": {
+          "items": {
+            "vocalization": 12.9,
+            "pitch": 8.9,
+            "rhythm": 9.2,
+            "range": 8.4,
+            "volume": 8.5,
+            "tone": 9.3,
+            "technique": 8.7,
+            "expression": 9.1,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 장난스럽고 통통 튀는 음색 매력이 돋보이며, 빠른 템포의 가사 구간에서도 딕션과 리듬 그루브를 탄력 있게 소화함."
+        },
+        "yuzuha-riko": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9,
+            "rhythm": 9.1,
+            "range": 8.5,
+            "volume": 8.5,
+            "tone": 9.2,
+            "technique": 8.7,
+            "expression": 9,
+            "breath": 8.8,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "맑고 또렷한 발성과 안정적인 음정 처리가 인상적이며, 빠른 박자의 프레이즈에서도 깔끔한 호흡 조절과 산뜻한 감정선을 잘 전달함."
         }
       }
     },
