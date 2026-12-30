@@ -3,12 +3,8 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-29T11:57:17Z",
+  "updatedAt": "2026-12-30T01:07:38Z",
   "usage": {
-    "2026-12-23": {
-      "seconds": 300,
-      "requests": 1
-    },
     "2026-12-24": {
       "seconds": 600,
       "requests": 2
@@ -32,6 +28,10 @@
     "2026-12-29": {
       "seconds": 1200,
       "requests": 4
+    },
+    "2026-12-30": {
+      "seconds": 600,
+      "requests": 2
     }
   },
   "videos": {
@@ -701,6 +701,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 몽환적이고 맑은 위스퍼 톤과 섬세한 감정선이 돋보이며, 부드러운 가성 전환과 서정적인 프레이징을 완성도 높게 구현함."
+        }
+      }
+    },
+    "8gDsaqNwUbo": {
+      "scoredAt": "2026-12-30T01:07:38Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "akane-lize": {
+          "items": {
+            "vocalization": 13.9,
+            "pitch": 9.3,
+            "rhythm": 9.2,
+            "range": 9.2,
+            "volume": 9.4,
+            "tone": 9.4,
+            "technique": 9.2,
+            "expression": 9.3,
+            "breath": 9.1,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "강렬한 록 사운드를 뚫고 나오는 단단한 발성과 폭발적인 성량이 인상적이며, 곡 콘셉트에 걸맞은 당차고 직선적인 톤과 파워풀한 고음 벨팅을 안정적으로 소화함."
         }
       }
     },
@@ -4383,6 +4406,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 맑고 청량한 미성과 정교한 믹스보이스로 군청의 높은 음역과 빠른 딕션을 깔끔하게 소화함. 성량의 압도감보다는 섬세한 호흡과 감정 표현이 돋보임."
+        }
+      }
+    },
+    "m5XU_4r1yV0": {
+      "scoredAt": "2026-12-30T01:07:38Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "neneko-mashiro": {
+          "items": {
+            "vocalization": 12.8,
+            "pitch": 9,
+            "rhythm": 9.1,
+            "range": 8.4,
+            "volume": 8.3,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.2,
+            "breath": 8.7,
+            "live": 4.1
+          },
+          "confidence": "high",
+          "rationale": "특유의 통통 튀는 귀여운 음색과 장난기 넘치는 캐릭터 연기가 곡과 완벽히 부합하며, 빠른 박자의 가사 전달과 리듬 밀착도가 매우 뛰어남."
         }
       }
     },
