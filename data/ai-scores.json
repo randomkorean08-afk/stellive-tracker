@@ -3,7 +3,7 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-30T01:07:38Z",
+  "updatedAt": "2026-12-30T22:39:05Z",
   "usage": {
     "2026-12-24": {
       "seconds": 600,
@@ -30,8 +30,8 @@
       "requests": 4
     },
     "2026-12-30": {
-      "seconds": 600,
-      "requests": 2
+      "seconds": 900,
+      "requests": 3
     }
   },
   "videos": {
@@ -3603,6 +3603,29 @@
           },
           "confidence": "high",
           "rationale": "특유의 귀엽고 앙칼진 음색과 츠케테/말맛을 살린 연기적 표현력이 압도적이며, 빠른 템포의 가사 밀집 구간에서도 또렷한 딕션과 탄력적인 리듬감을 훌륭하게 소화함."
+        }
+      }
+    },
+    "bgUIxaeJGws": {
+      "scoredAt": "2026-12-30T22:39:05Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "sakihane-fuya": {
+          "items": {
+            "vocalization": 13.1,
+            "pitch": 9,
+            "rhythm": 9,
+            "range": 8.6,
+            "volume": 8.4,
+            "tone": 9.3,
+            "technique": 8.8,
+            "expression": 9.1,
+            "breath": 8.9,
+            "live": 4.2
+          },
+          "confidence": "high",
+          "rationale": "맑고 사랑스러운 고유 음색이 돋보이며, 산뜻한 리듬감과 섬세한 호흡 배분으로 곡 특유의 동화적이고 따스한 정서를 안정감 있게 전달함."
         }
       }
     },
