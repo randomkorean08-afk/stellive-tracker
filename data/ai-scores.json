@@ -3,12 +3,8 @@
   "model": "gemini-flash-latest",
   "promptVersion": 3,
   "scoreSince": "2000-01-01T00:00:00Z",
-  "updatedAt": "2026-12-30T22:39:05Z",
+  "updatedAt": "2026-12-31T03:21:43Z",
   "usage": {
-    "2026-12-24": {
-      "seconds": 600,
-      "requests": 2
-    },
     "2026-12-25": {
       "seconds": 600,
       "requests": 2
@@ -32,6 +28,10 @@
     "2026-12-30": {
       "seconds": 900,
       "requests": 3
+    },
+    "2026-12-31": {
+      "seconds": 300,
+      "requests": 1
     }
   },
   "videos": {
@@ -5142,6 +5142,29 @@
           },
           "confidence": "high",
           "rationale": "동양풍 판타지 발라드에 맞춘 맑고 정교한 두성·믹스 발성과 섬세한 비브라토가 돋보이며, 도입부 보컬리즈부터 후렴구 고음까지 서정적인 감정선과 호흡 유지가 탁월함."
+        }
+      }
+    },
+    "vW2U2ZheON4": {
+      "scoredAt": "2026-12-31T03:21:43Z",
+      "model": "gemini-flash-latest",
+      "promptVersion": 3,
+      "members": {
+        "shirayuki-hina": {
+          "items": {
+            "vocalization": 13.2,
+            "pitch": 9.2,
+            "rhythm": 9.1,
+            "range": 8.9,
+            "volume": 8.6,
+            "tone": 9.4,
+            "technique": 8.9,
+            "expression": 9.2,
+            "breath": 9,
+            "live": 4.3
+          },
+          "confidence": "high",
+          "rationale": "맑고 서정적인 고유 음색이 곡의 희망찬 서사와 완벽히 부합하며, 성구 전환과 호흡 배분이 매우 매끄럽고 안정적인 스튜디오 보컬 완성도를 보여줌."
         }
       }
     },
