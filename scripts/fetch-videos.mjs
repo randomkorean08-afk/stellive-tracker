@@ -17,7 +17,7 @@
 // View counts: with YOUTUBE_API_KEY set, every listed song video's statistics.viewCount is refreshed when >= 55 min old
 // (hourly schedule); --force-views refreshes all immediately.
 
-import { readFile, writeFile } from "node:fs/promises";
+import { appendFile, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import {
@@ -147,7 +147,7 @@ async function main() {
       const entries = await fetchFeed(ch, opts.longform);
       for (const e of entries) incoming.push({ ...e, channelKey: ch.key, source: "rss" });
     } catch (e) {
-      feedErrors.push(`${ch.key}: ${e.message}`);
+      feedErrors.push(`${ch.key}: ${redactKey(e.message, apiKey)}`);
     }
     await sleep(DELAY_MS);
     if (opts.backfill && apiKey) {
@@ -203,10 +203,12 @@ async function main() {
 
   // ---- 3b) view counts (needs YOUTUBE_API_KEY; music videos only, max once per 24h) ----
   let viewsUpdated = 0;
+  let viewTargetsCount = 0;
   if (opts.views && apiKey && opts.viewsLimit > 0) {
     let overridesVideos = {};
     try { overridesVideos = (await readJson(OVERRIDES_PATH)).videos ?? {}; } catch { /* read-only, optional */ }
     const targets = pickViewTargets(videos, { overrides: overridesVideos, now, limit: opts.viewsLimit, ...(opts.forceViews ? { refreshHours: 0 } : {}) });
+    viewTargetsCount = targets.length;
     try {
       const stats = await fetchViewCounts(targets, apiKey);
       videos = applyViewCounts(videos, stats, now);
@@ -249,9 +251,20 @@ async function main() {
     for (const s of statusLog) console.log(`  ${s.id}  ${s.code}  ${s.authorName}${s.filledChannel ? `  [channelKey -> ${s.filledChannel}]` : ""}`);
   }
   console.log(`status changes: ${statusChanges.length ? "\n  " + statusChanges.join("\n  ") : "none"}`);
-  if (feedErrors.length) console.log(`feed errors:\n  ${feedErrors.join("\n  ")}`);
+  if (feedErrors.length) console.log(`feed errors:\n  ${feedErrors.map((e) => redactKey(e, apiKey)).join("\n  ")}`);
   console.log(`skipped (unverified or no channelId): ${skipped.length ? skipped.join(", ") : "none"}`);
   console.log(`data/videos.json changed: ${changed}`);
+
+  const safeErrors = feedErrors.map((e) => redactKey(e, apiKey).replace(/\r?\n/g, " "));
+  for (const err of safeErrors) {
+    console.log(`::warning::fetch-videos error: ${err}`);
+  }
+  if (plFailed > 0) {
+    console.log(`::warning::fetch-videos playlist errors: ${plFailed} playlist(s) failed`);
+  }
+  if (opts.views && apiKey && opts.viewsLimit > 0 && viewTargetsCount > 0 && viewsUpdated === 0) {
+    console.log(`::warning::fetch-videos view counts frozen: ${viewTargetsCount} target(s) requested but 0 updated`);
+  }
 
   if (opts.dryRun) {
     console.log("dry-run: no files written.");
@@ -260,6 +273,31 @@ async function main() {
     console.log("wrote data/videos.json");
   } else {
     console.log("no changes; file untouched.");
+  }
+
+  const summaryPath = process.env.GITHUB_STEP_SUMMARY;
+  if (!opts.dryRun && summaryPath) {
+    const lines = [
+      `### fetch-videos (${now})`,
+      "",
+      "| Metric | Value |",
+      "| --- | --- |",
+      `| YOUTUBE_API_KEY | ${apiKey ? `set (${apiKey.length} chars)` : "not set"} |`,
+      `| Videos (new / updated / total) | ${merged.added.length} / ${merged.updated.length} / ${Object.keys(videos).length} |`,
+      `| Views (updated / targets) | ${viewsUpdated} / ${viewTargetsCount} |`,
+      `| Playlists (ok / total / new) | ${plResult.ok} / ${plCheck.valid.length} / ${plMerged.added.length} |`,
+      `| Playlist errors | ${plFailed} |`,
+      `| Feed errors | ${safeErrors.length} |`,
+    ];
+    if (safeErrors.length > 0) {
+      lines.push("", "**Errors:**", ...safeErrors.map((e) => `- ${e}`));
+    }
+    const md = lines.join("\n");
+    try {
+      await appendFile(summaryPath, md + "\n", "utf8");
+    } catch (e) {
+      console.warn(`[warn] failed to write step summary: ${redactKey(e?.message ?? e, apiKey)}`);
+    }
   }
 }
 

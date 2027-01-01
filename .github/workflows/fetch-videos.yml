@@ -61,15 +61,41 @@ jobs:
           SCORE_LIMIT: ${{ github.event.inputs.score_limit || '15' }}
         run: node scripts/score-songs.mjs
 
+      - name: Build public catalog
+        run: |
+          if [ -f scripts/build-public-catalog.mjs ]; then
+            node scripts/build-public-catalog.mjs
+          fi
+
       - name: Commit data files if changed
         run: |
-          if git diff --quiet data/videos.json data/ai-scores.json; then
+          FILES="data/videos.json data/ai-scores.json"
+          HAS_CHANGES=0
+          if ! git diff --quiet $FILES; then
+            HAS_CHANGES=1
+          fi
+          if [ -f data/public-catalog.json ]; then
+            FILES="$FILES data/public-catalog.json"
+            if ! git diff --quiet data/public-catalog.json || [ -n "$(git ls-files --others --exclude-standard data/public-catalog.json)" ]; then
+              HAS_CHANGES=1
+            fi
+          fi
+          if [ "$HAS_CHANGES" -eq 0 ]; then
             echo "No changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/videos.json data/ai-scores.json
+          git add $FILES
           git commit -m "chore(data): update videos and ai-scores"
-          git pull --rebase
-          git push
+          for attempt in 1 2 3; do
+            if git pull --rebase && git push; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "git push failed (attempt $attempt/3), retrying in 5s..."
+              sleep 5
+            fi
+          done
+          echo "git push failed after 3 attempts."
+          exit 1

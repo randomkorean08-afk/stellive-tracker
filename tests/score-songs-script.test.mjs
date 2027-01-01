@@ -465,3 +465,100 @@ test("scoreSongs: re-scores v2 bot entry under PROMPT_VERSION 3 (storing rationa
   assert.equal(res.doc.videos[impId].promptVersion, "import-v1");
   assert.deepEqual(res.doc.videos[impId].members["akane-lize"].items, oldItems);
 });
+
+test("scoreSongs: live_special retries 1200s-1800s window when 0s-600s returns notSinging", async () => {
+  const id = "live3dRetry";
+  const videos = {
+    videos: {
+      [id]: {
+        ...mkVideo(id, "2026-11-30", "2026-11-28T01:00:00Z", {
+          category: "live_special",
+          members: ["akane-lize"],
+        }),
+        durationSec: null,
+      },
+    },
+  };
+  const baseAi = { schemaVersion: 1, scoreSince: "2026-11-28T00:00:00Z", usage: {}, videos: {} };
+
+  // (a) Window 1 returns notSinging: true, window 2 scores singing -> scored & both windows charged (1200s, 2 requests)
+  const callsA = [];
+  const resA = await scoreSongs({
+    videos,
+    lock,
+    aiScores: baseAi,
+    apiKey: "TEST_KEY",
+    delayMs: 0,
+    now: "2026-11-30T12:00:00Z",
+    sleepImpl: async () => {},
+    log: () => {},
+    warn: () => {},
+    fetchImpl: async (_url, init) => {
+      const body = JSON.parse(init.body);
+      callsA.push(body.contents[0].parts[0].videoMetadata);
+      if (callsA.length === 1) {
+        return { status: 200, json: async () => validPayload(["akane-lize"], true) };
+      }
+      return { status: 200, json: async () => validPayload(["akane-lize"], false) };
+    },
+  });
+  assert.deepEqual(callsA, [
+    { startOffset: "0s", endOffset: "600s" },
+    { startOffset: "1200s", endOffset: "1800s" },
+  ]);
+  assert.equal(resA.scored, 1);
+  assert.equal(resA.skipped, 0);
+  assert.ok(resA.doc.videos[id].members["akane-lize"]);
+  assert.deepEqual(resA.doc.usage["2026-11-30"], { seconds: 1200, requests: 2 });
+
+  // (b) Window 1 and window 2 both return notSinging: true -> skipped: "not_singing", retriedWindow: true
+  const callsB = [];
+  const resB = await scoreSongs({
+    videos,
+    lock,
+    aiScores: baseAi,
+    apiKey: "TEST_KEY",
+    delayMs: 0,
+    now: "2026-11-30T12:00:00Z",
+    sleepImpl: async () => {},
+    log: () => {},
+    warn: () => {},
+    fetchImpl: async (_url, init) => {
+      const body = JSON.parse(init.body);
+      callsB.push(body.contents[0].parts[0].videoMetadata);
+      return { status: 200, json: async () => validPayload(["akane-lize"], true) };
+    },
+  });
+  assert.equal(callsB.length, 2);
+  assert.equal(resB.scored, 0);
+  assert.equal(resB.skipped, 1);
+  assert.equal(resB.doc.videos[id].skipped, "not_singing");
+  assert.equal(resB.doc.videos[id].retriedWindow, true);
+  assert.deepEqual(resB.doc.usage["2026-11-30"], { seconds: 1200, requests: 2 });
+
+  // (c) Daily budget blocks window 2 -> stops cleanly with daily_budget and does NOT mark skipped
+  const callsC = [];
+  const resC = await scoreSongs({
+    videos,
+    lock,
+    aiScores: baseAi,
+    apiKey: "TEST_KEY",
+    dailySeconds: 600,
+    delayMs: 0,
+    now: "2026-11-30T12:00:00Z",
+    sleepImpl: async () => {},
+    log: () => {},
+    warn: () => {},
+    fetchImpl: async (_url, init) => {
+      const body = JSON.parse(init.body);
+      callsC.push(body.contents[0].parts[0].videoMetadata);
+      return { status: 200, json: async () => validPayload(["akane-lize"], true) };
+    },
+  });
+  assert.equal(callsC.length, 1);
+  assert.equal(resC.scored, 0);
+  assert.equal(resC.skipped, 0);
+  assert.equal(resC.stoppedReason, "daily_budget");
+  assert.equal(resC.doc.videos[id], undefined);
+  assert.deepEqual(resC.doc.usage["2026-11-30"], { seconds: 600, requests: 1 });
+});
