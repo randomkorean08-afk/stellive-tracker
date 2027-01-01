@@ -2,16 +2,42 @@
 // Group songs (단체곡) appear only for members listed in that song's members array.
 import { h, clear, fmt1, add } from "./dom.js";
 import { derived, state } from "./store.js";
+import { RUBRIC_ITEMS, computeAiCalibration } from "../lib/derive.mjs";
+import { computeMemberTimeline } from "../lib/analytics.mjs";
 import { filterSongs, memberSongSummary } from "../lib/song-search.mjs";
 import { collapseDuplicateClips } from "../lib/clip-dedupe.mjs";
+import { timelineChart } from "./charts.js";
 import { renderSongBrowser, newBrowserState, memberName } from "./gallery.js";
 
 let current = null;
 const states = new Map(); // member -> browser state (kept while switching)
 const statsCache = new WeakMap(); // derived() object -> Map<memberKey, { allListed, collapsed, rows, songs, videos }>
 
+const isAdmin = () => new URLSearchParams(globalThis.location?.search ?? "").has("admin");
+const isNum = (x) => typeof x === "number" && Number.isFinite(x);
+const hasAllRubricItems = (items) => !!items && RUBRIC_ITEMS.every((it) => isNum(items[it.key]));
+
 export function selectMember(key) { current = key; }
 export function getSelectedMember() { return current; }
+
+function buildAiByMember(videoRows, aiScores) {
+  if (!aiScores?.videos) return null;
+  const map = new Map();
+  for (const r of videoRows) {
+    if (!r.listed || r.status === "deleted" || r.status === "private" || !r.members?.length || r.groupSong) continue;
+    const ai = aiScores.videos[r.videoId];
+    if (!ai || ai.skipped || !ai.members) continue;
+    for (const m of r.members) {
+      const items = ai.members[m]?.items;
+      if (hasAllRubricItems(items)) {
+        let arr = map.get(m);
+        if (!arr) { arr = []; map.set(m, arr); }
+        arr.push(items);
+      }
+    }
+  }
+  return map;
+}
 
 function getStatsByMember(d, members) {
   let cached = statsCache.get(d);
@@ -42,7 +68,8 @@ function groupUnitsByGeneration(units, members) {
 }
 
 export function renderMembers(root, opts = {}) {
-  const { onMemberChange = null, onSelectVideo = null, initialCategory = undefined, initialVideoId = undefined } = opts ?? {};
+  const { onMemberChange = null, onSelectVideo = null, onFilterChange = null, initialCategory = undefined, initialVideoId = undefined } = opts ?? {};
+  const admin = isAdmin();
   clear(root);
   const d = derived();
   const lock = state.repo?.channels ?? {};
@@ -75,7 +102,7 @@ export function renderMembers(root, opts = {}) {
                 onclick: () => {
                   current = m.key;
                   onMemberChange?.(m.key);
-                  renderMembers(root, { onMemberChange, onSelectVideo });
+                  renderMembers(root, { onMemberChange, onSelectVideo, onFilterChange });
                 },
               }, m.displayName),
               m.status === "graduated" ? h("span", { class: "badge grad" }, "졸업") : null,
@@ -97,8 +124,17 @@ export function renderMembers(root, opts = {}) {
   const curName = memberName(current);
   const curInitial = curName.trim().charAt(0);
   const breakdownLine = card?.aiSongsN > 0 && card.priorRubricTotal != null && card.aiRubricTotal != null
-    ? `기준 ${fmt1(card.priorRubricTotal)} · AI ${fmt1(card.aiRubricTotal)} (${card.aiSongsN}곡) → 통합 ${fmt1(card.rubricTotal)}`
+    ? `기준 AI ${fmt1(card.priorRubricTotal)} · 곡별 AI ${fmt1(card.aiRubricTotal)} (${card.aiSongsN}곡) → 통합 ${fmt1(card.rubricTotal)}`
     : null;
+
+  const fifthStat = admin
+    ? h("div", { class: "stat" },
+        h("b", {}, card?.songAvg != null ? fmt1(card.songAvg) : "-"),
+        h("span", {}, `평균 기준 점수 (B) (${card?.songAvgN ?? 0}곡, 단체곡·방송노래 제외)`))
+    : h("div", { class: "stat" },
+        h("b", {}, String(card?.aiSongsN ?? 0)),
+        h("span", {}, "AI 평가 곡"),
+        h("span", { class: "stat-sub tiny muted" }, "루브릭 반영 곡 수"));
 
   add(root, h("section", { class: "card member-summary", style: `--accent: var(--c-${current}); --accent-edge: var(--e-${current})` },
     h("div", { class: "member-summary-head" },
@@ -115,9 +151,19 @@ export function renderMembers(root, opts = {}) {
       h("div", { class: "stat" }, h("b", {}, String(s.soloDuet)), h("span", {}, "솔로·듀엣")),
       h("div", { class: "stat" }, h("b", {}, String(s.group)), h("span", {}, "단체곡")),
       h("div", { class: "stat" }, h("b", {}, String(s.stream)), h("span", {}, "방송노래")),
-      h("div", { class: "stat" }, h("b", {}, card?.songAvg != null ? fmt1(card.songAvg) : "-"),
-        h("span", {}, `평균 기준 점수 (${card?.songAvgN ?? 0}곡, 단체곡·방송노래 제외)`))),
+      fifthStat),
   ));
+
+  const aiByMember = buildAiByMember(d.videoRows, state.repo?.aiScores);
+  const aiCalibration = aiByMember ? computeAiCalibration(aiByMember, state.repo?.ratings) : null;
+  const timeline = computeMemberTimeline(current, {
+    videoRows: d.videoRows,
+    aiScores: state.repo?.aiScores,
+    ratings: state.repo?.ratings,
+    aiCalibration,
+  });
+  const tlChart = timeline ? timelineChart(curName, current, timeline) : null;
+  if (tlChart) add(root, tlChart);
 
   if (!states.has(current)) states.set(current, newBrowserState(current));
   const memberState = states.get(current);
@@ -135,5 +181,6 @@ export function renderMembers(root, opts = {}) {
     precomputed: statsByMember.get(current),
     note: "이 멤버가 실제로 참여한 곡만 표시합니다. 단체곡은 참여 멤버 명단에 있는 멤버의 창에만 나타납니다.",
     onSelectVideo,
+    onFilterChange,
   });
 }

@@ -34,6 +34,7 @@ class FakeEl extends FakeNode {
   removeChild(c) { this.children.splice(this.children.indexOf(c), 1); }
   setAttribute(k, v) { this.attrs[k] = v; if (k.startsWith("data-")) this.dataset[k.slice(5)] = v; }
   addEventListener(type, fn) { (this.listeners[type] ??= []).push(fn); }
+  click() { for (const fn of this.listeners.click ?? []) fn({ currentTarget: this, target: this, stopPropagation() {} }); }
   set textContent(t) { this.children = [new FakeText(t)]; }
   get textContent() { return this.children.map((c) => c.textContent).join(""); }
 }
@@ -72,71 +73,143 @@ test("no rank-shortfall or missing-B placeholder strings anywhere in app/", () =
   }
 });
 
-test("scorecard dashboard: A mode renders all 15 without shortfall badge; B mode renders only ranked members in order", async () => {
+test("scorecard dashboard (public mode): hides B metrics/sort/미채점, collapses bars, shows evaluable count and CTA", async () => {
   setupDom();
-  const { state } = await import("../app/store.js");
-  const { renderScorecard, setSortMode } = await import("../app/scorecard.js");
-  const { deriveAll } = await import("../lib/derive.mjs");
+  const prevLoc = globalThis.location;
+  delete globalThis.location;
+  try {
+    const { state } = await import("../app/store.js");
+    const { renderScorecard, setSortMode } = await import("../app/scorecard.js");
+    const { deriveAll } = await import("../lib/derive.mjs");
 
-  const repo = loadRealRepo();
-  state.repo = { ...repo, fingerprint: fingerprintRepo(repo.ratings, repo.overrides) };
-  const d = deriveAll(repo);
+    const repo = loadRealRepo();
+    state.repo = { ...repo, fingerprint: fingerprintRepo(repo.ratings, repo.overrides) };
+    const d = deriveAll(repo);
 
-  const rankedB = d.memberCards.filter((c) => c.rankB !== null).sort((a, b) => a.rankB - b.rankB);
-  const unrankedB = d.memberCards.filter((c) => c.rankB === null);
-  assert.ok(rankedB.length > 0 && unrankedB.length > 0, "real data has both B-ranked and B-unranked members");
+    let galleryOpened = 0;
+    const root = new FakeEl("div");
+    setSortMode("B"); // public mode must still render in A order
+    renderScorecard(root, { openGallery: () => { galleryOpened += 1; } });
 
-  const root = new FakeEl("div");
-  setSortMode("A");
-  renderScorecard(root);
+    const cards = all(root, (e) => hasClass(e, "member-card"));
+    assert.equal(cards.length, 15, "public mode renders all 15 members in A order");
+    assert.deepEqual(
+      cards.map((c) => all(c, (e) => hasClass(e, "name"))[0].textContent),
+      d.memberCards.map((c) => c.displayName),
+    );
+    assert.equal(all(root, (e) => hasClass(e, "badge") && hasClass(e, "warn")).length, 0, "no shortfall warn badge in scorecard");
+    assert.equal(all(root, (e) => hasClass(e, "b-line")).length, 0, "no .b-line in public mode");
+    assert.ok(!root.textContent.includes("미채점"), "no 미채점 text in public mode");
+    assert.ok(!root.textContent.includes("B 곡 평균 순위"), "no B sort option in public mode");
+    assert.ok(!root.textContent.includes("기준 미달"));
+    assert.ok(!root.textContent.includes("B 없음"));
+    assert.ok(!root.textContent.includes("[object") && !/\bnull\b/.test(root.textContent));
 
-  const cardsA = all(root, (e) => hasClass(e, "member-card"));
-  assert.equal(cardsA.length, 15, "A mode renders all 15 members");
-  assert.deepEqual(
-    cardsA.map((c) => all(c, (e) => hasClass(e, "name"))[0].textContent),
-    d.memberCards.map((c) => c.displayName),
-  );
-  assert.equal(all(root, (e) => hasClass(e, "badge") && hasClass(e, "warn")).length, 0, "no shortfall warn badge in scorecard");
-  assert.ok(!root.textContent.includes("기준 미달"));
-  assert.ok(!root.textContent.includes("B 없음"));
-  assert.ok(!root.textContent.includes("[object") && !/\bnull\b/.test(root.textContent));
+    // Collapsible 10-item detail bars inside <details class="bars-details">
+    for (const card of cards) {
+      const details = all(card, (e) => e instanceof FakeEl && e.tag === "details" && hasClass(e, "bars-details"));
+      assert.equal(details.length, 1, "member card has collapsible .bars-details");
+      const summary = all(details[0], (e) => e instanceof FakeEl && e.tag === "summary" && hasClass(e, "bars-summary"));
+      assert.equal(summary.length, 1);
+      assert.equal(all(details[0], (e) => hasClass(e, "bar-row")).length, 10);
+      const btns = all(card, (e) => e instanceof FakeEl && e.tag === "button");
+      assert.ok(hasClass(btns[0], "member-card-btn"), "first button remains .member-card-btn");
+    }
 
-  // Unranked members still show their B average line without any B-rank badge
-  for (const u of unrankedB) {
-    const cardEl = cardsA.find((el) => all(el, (e) => hasClass(e, "name"))[0].textContent === u.displayName);
-    const bLine = all(cardEl, (e) => hasClass(e, "b-line"))[0];
-    assert.ok(bLine.textContent.startsWith("B. 곡 평균"), `B average line kept for ${u.displayName}`);
-    assert.equal(all(bLine, (e) => hasClass(e, "badge")).length, 0, `no B-rank badge for ${u.displayName}`);
+    // Evaluable song count excludes group songs
+    const groupCount = d.videoRows.filter((r) => r.counted && r.groupSong).length;
+    const evaluableCount = d.uniqueVideos - groupCount;
+    const statNums = all(root, (e) => hasClass(e, "stat-num")).map((e) => e.textContent);
+    assert.equal(statNums[2], evaluableCount.toLocaleString("en-US"));
+    assert.ok(root.textContent.includes(`단체 ${groupCount}곡 제외`));
+
+    // abChart in public mode has only A bars
+    assert.equal(all(root, (e) => hasClass(e, "bar-a")).length, d.memberCards.filter((c) => c.rubricTotal !== null).length);
+    assert.equal(all(root, (e) => hasClass(e, "bar-b")).length, 0);
+
+    // Search CTA button invokes openGallery
+    const ctaBtn = all(root, (e) => hasClass(e, "cta-btn"))[0];
+    assert.ok(ctaBtn && ctaBtn.textContent.includes("노래 갤러리에서 곡 검색"));
+    ctaBtn.click();
+    assert.equal(galleryOpened, 1);
+
+    // Activity section is rendered
+    assert.ok(all(root, (e) => hasClass(e, "activity-section")).length === 1);
+
+    setSortMode("A");
+  } finally {
+    if (prevLoc !== undefined) globalThis.location = prevLoc;
   }
+});
 
-  // A/B chart draws B bars only for members with songAvg !== null
-  const barBs = all(root, (e) => hasClass(e, "bar-b"));
-  assert.equal(barBs.length, d.memberCards.filter((c) => c.songAvg !== null).length);
+test("scorecard dashboard (?admin=1 mode): A mode renders all 15 with B metrics; B mode renders only ranked members in order", async () => {
+  setupDom();
+  const prevLoc = globalThis.location;
+  globalThis.location = { search: "?admin=1" };
+  try {
+    const { state } = await import("../app/store.js");
+    const { renderScorecard, setSortMode } = await import("../app/scorecard.js");
+    const { deriveAll } = await import("../lib/derive.mjs");
 
-  // Switch to B sort mode via the select control
-  const sortSelect = all(root, (e) => e instanceof FakeEl && e.tag === "select" && all(e, (o) => o instanceof FakeEl && (o.value ?? o.attrs.value) === "B").length > 0)[0];
-  assert.ok(sortSelect, "sort select rendered");
-  sortSelect.listeners.change[0]({ target: { value: "B" } });
+    const repo = loadRealRepo();
+    state.repo = { ...repo, fingerprint: fingerprintRepo(repo.ratings, repo.overrides) };
+    const d = deriveAll(repo);
 
-  const cardsB = all(root, (e) => hasClass(e, "member-card"));
-  assert.equal(cardsB.length, rankedB.length, "B mode renders ONLY ranked members");
-  assert.deepEqual(
-    cardsB.map((c) => all(c, (e) => hasClass(e, "name"))[0].textContent),
-    rankedB.map((c) => c.displayName),
-    "B mode cards are in rankB order",
-  );
-  for (let i = 0; i < cardsB.length; i++) {
-    const bLine = all(cardsB[i], (e) => hasClass(e, "b-line"))[0];
-    assert.ok(bLine.textContent.includes(`B 순위 #${rankedB[i].rankB}`));
+    const rankedB = d.memberCards.filter((c) => c.rankB !== null).sort((a, b) => a.rankB - b.rankB);
+    const unrankedB = d.memberCards.filter((c) => c.rankB === null);
+    assert.ok(rankedB.length > 0 && unrankedB.length > 0, "real data has both B-ranked and B-unranked members");
+
+    const root = new FakeEl("div");
+    setSortMode("A");
+    renderScorecard(root);
+
+    const cardsA = all(root, (e) => hasClass(e, "member-card"));
+    assert.equal(cardsA.length, 15, "A mode renders all 15 members");
+    assert.deepEqual(
+      cardsA.map((c) => all(c, (e) => hasClass(e, "name"))[0].textContent),
+      d.memberCards.map((c) => c.displayName),
+    );
+    assert.equal(all(root, (e) => hasClass(e, "badge") && hasClass(e, "warn")).length, 0, "no shortfall warn badge in scorecard");
+    assert.ok(!root.textContent.includes("기준 미달"));
+    assert.ok(!root.textContent.includes("B 없음"));
+    assert.ok(!root.textContent.includes("[object") && !/\bnull\b/.test(root.textContent));
+
+    for (const u of unrankedB) {
+      const cardEl = cardsA.find((el) => all(el, (e) => hasClass(e, "name"))[0].textContent === u.displayName);
+      const bLine = all(cardEl, (e) => hasClass(e, "b-line"))[0];
+      assert.ok(bLine.textContent.startsWith("B. 곡 평균"), `B average line kept for ${u.displayName}`);
+      assert.equal(all(bLine, (e) => hasClass(e, "badge")).length, 0, `no B-rank badge for ${u.displayName}`);
+    }
+
+    const barBs = all(root, (e) => hasClass(e, "bar-b"));
+    assert.equal(barBs.length, d.memberCards.filter((c) => c.songAvg !== null).length);
+
+    const sortSelect = all(root, (e) => e instanceof FakeEl && e.tag === "select" && all(e, (o) => o instanceof FakeEl && (o.value ?? o.attrs.value) === "B").length > 0)[0];
+    assert.ok(sortSelect, "sort select rendered in admin mode");
+    sortSelect.listeners.change[0]({ target: { value: "B" } });
+
+    const cardsB = all(root, (e) => hasClass(e, "member-card"));
+    assert.equal(cardsB.length, rankedB.length, "B mode renders ONLY ranked members");
+    assert.deepEqual(
+      cardsB.map((c) => all(c, (e) => hasClass(e, "name"))[0].textContent),
+      rankedB.map((c) => c.displayName),
+      "B mode cards are in rankB order",
+    );
+    for (let i = 0; i < cardsB.length; i++) {
+      const bLine = all(cardsB[i], (e) => hasClass(e, "b-line"))[0];
+      assert.ok(bLine.textContent.includes(`B 순위 #${rankedB[i].rankB}`));
+    }
+    for (const u of unrankedB) {
+      assert.ok(!cardsB.some((el) => all(el, (e) => hasClass(e, "name"))[0].textContent === u.displayName), `${u.displayName} omitted in B mode`);
+    }
+
+    assert.equal(all(root, (e) => hasClass(e, "bar-a")).length, d.memberCards.filter((c) => c.rubricTotal !== null).length);
+
+    setSortMode("A");
+  } finally {
+    if (prevLoc === undefined) delete globalThis.location;
+    else globalThis.location = prevLoc;
   }
-  for (const u of unrankedB) {
-    assert.ok(!cardsB.some((el) => all(el, (e) => hasClass(e, "name"))[0].textContent === u.displayName), `${u.displayName} omitted in B mode`);
-  }
-
-  // Charts remain intact with all 15 members in B mode
-  assert.equal(all(root, (e) => hasClass(e, "bar-a")).length, d.memberCards.filter((c) => c.rubricTotal !== null).length);
-
-  setSortMode("A");
 });
 
 test("members view still lists every member regardless of rankB", async () => {

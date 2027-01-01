@@ -68,7 +68,7 @@ function show(tab, opts = {}) {
     else syncHash({ tab });
   }
   try {
-    if (tab === "scorecard") renderScorecard(root, { openMember });
+    if (tab === "scorecard") renderScorecard(root, { openMember, openGallery: () => show("gallery") });
     else if (tab === "gallery") {
       renderGallery(root, {
         onSelectVideo: (id, st) => syncHash({
@@ -94,6 +94,12 @@ function show(tab, opts = {}) {
           member: getSelectedMember(),
           cat: st.f.category || null,
           v: id,
+        }),
+        onFilterChange: (st) => syncHash({
+          tab: "members",
+          member: getSelectedMember(),
+          cat: st.f.category || null,
+          v: st.selectedId,
         }),
       });
     } else if (tab === "review" && ADMIN) renderReview(root, rerender);
@@ -148,7 +154,7 @@ function header() {
   );
   add(document.getElementById("topbar"), brand, right);
   document.getElementById("banner").textContent = DISCLAIMER;
-  if (!storageOk) document.getElementById("memwarn").hidden = false;
+  if (ADMIN && !storageOk) document.getElementById("memwarn").hidden = false;
   const stale = h("div", { id: "stale", class: "stale-warn", role: "alert", hidden: true });
   document.getElementById("view").before(stale);
   const paintStale = () => renderStaleNotice(stale, () => show(current));
