@@ -5,7 +5,7 @@ import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import {
   reclassify, mergeEntries, mergePlaylistEntries, playlistAuto, parsePlaylistFeed, parsePlaylistItemsPage,
-  fetchPlaylistViaApi, collectPlaylists, validatePlaylists, parsePlaylistsListResponse, fetchPlaylistsMeta, redactKey, coverageRow, formatCoverageLine, pickShortTargets, applyShortFormat, applyStatusAndAuthor,
+  fetchPlaylistViaApi, collectPlaylists, validatePlaylists, parsePlaylistsListResponse, fetchPlaylistsMeta, redactKey, formatYoutubeApiError, coverageRow, formatCoverageLine, pickShortTargets, applyShortFormat, applyStatusAndAuthor,
 } from "../lib/collector.mjs";
 import { readJson, ROOT } from "./load.mjs";
 import { parseArgs, resolveMembers } from "../scripts/add-clip.mjs";
@@ -714,4 +714,80 @@ test("add-clip: URL after --members is not swallowed; 11-char member keys stay m
   const k = parseArgs(["ZZZZZZZZZZZ", "--members", "kogane-rang"]);
   assert.equal(k.target, "ZZZZZZZZZZZ");
   assert.deepEqual(resolveMembers(k.members, lock), ["kogane-rang"]);
+});
+
+// ---------------------------------------------------------------- YouTube API error diagnostics & apiKey trimming
+
+test("formatYoutubeApiError: empty/{}/invalid/throwing body returns exact base HTTP status", async () => {
+  assert.equal(await formatYoutubeApiError("playlists.list", reply(403, {}), "SECRETKEY"), "playlists.list HTTP 403");
+  assert.equal(await formatYoutubeApiError("playlists.list", { status: 403, text: async () => "", json: async () => { throw new Error("bad"); } }), "playlists.list HTTP 403");
+  assert.equal(await formatYoutubeApiError("playlists.list", { status: 403, text: async () => "<html>error</html>" }), "playlists.list HTTP 403");
+  assert.equal(await formatYoutubeApiError("playlists.list", {
+    status: 403,
+    text: async () => { throw new Error("read err"); },
+    json: async () => { throw new Error("json err"); },
+  }), "playlists.list HTTP 403");
+});
+
+test("formatYoutubeApiError: extracts reason/message, strips HTML, collapses whitespace, redacts key, and truncates", async () => {
+  const full = await formatYoutubeApiError("videos.list", new Response(JSON.stringify({
+    error: {
+      message: 'API key not valid. Please pass a valid <b>API</b>\n   key.   See <a href="https://example.com">docs</a>.',
+      errors: [{ reason: "  keyInvalid  " }],
+    },
+  }), { status: 400 }), "SECRETKEY");
+  assert.equal(full, "videos.list HTTP 400 (keyInvalid: API key not valid. Please pass a valid API key. See docs.)");
+
+  const reasonOnly = await formatYoutubeApiError("playlistItems", reply(403, JSON.stringify({
+    error: { errors: [{ reason: "quotaExceeded" }] },
+  })), "SECRETKEY");
+  assert.equal(reasonOnly, "playlistItems HTTP 403 (quotaExceeded)");
+
+  const msgOnly = await formatYoutubeApiError("videos.list", reply(403, {
+    error: { message: "Access Not Configured." },
+  }), "SECRETKEY");
+  assert.equal(msgOnly, "videos.list HTTP 403 (Access Not Configured.)");
+
+  const echoed = await formatYoutubeApiError("videos.list", new Response(JSON.stringify({
+    error: {
+      message: "Bad key SECRETKEY and url key=%20%20SECRETKEY%0A",
+      errors: [{ reason: "keyInvalid" }],
+    },
+  }), { status: 400 }), "  SECRETKEY\n");
+  assert.equal(echoed, "videos.list HTTP 400 (keyInvalid: Bad key [REDACTED] and url key=[REDACTED])");
+  assert.ok(!echoed.includes("SECRETKEY"));
+
+  const longMsg = "X".repeat(250);
+  const truncated = await formatYoutubeApiError("playlists.list", reply(403, {
+    error: { message: longMsg, errors: [{ reason: "forbidden" }] },
+  }), "");
+  const inner = truncated.match(/^playlists\.list HTTP 403 \((.*)\)$/)?.[1] ?? "";
+  assert.equal(inner.length, 160);
+  assert.ok(inner.startsWith("forbidden: "));
+});
+
+test("apiKey trimming: collectPlaylists treats whitespace-only key as unset; fetchPlaylistsMeta/fetchPlaylistViaApi trim key in URLs", async () => {
+  const urls = [];
+  const rss = await collectPlaylists([{ playlistId: "PLfull", member: "akane-lize" }], {
+    apiKey: "  \n ",
+    fetchImpl: async (url) => { urls.push(url); return reply(200, ATOM); },
+    log: () => {},
+  });
+  assert.equal(rss.metaCalls, 0);
+  assert.equal(rss.pages, 0);
+  assert.ok(urls.length === 1 && urls[0].includes("feeds/videos.xml"));
+
+  const apiUrls = [];
+  const fetchImpl = async (url) => {
+    apiUrls.push(url);
+    if (url.includes("googleapis.com/youtube/v3/playlists?")) return reply(200, LIST_ALL);
+    return reply(200, PAGE2);
+  };
+  await fetchPlaylistsMeta(["PLfull"], "  SECRETKEY\n", { fetchImpl });
+  await fetchPlaylistViaApi("PLfull", "  SECRETKEY\n", { fetchImpl });
+  assert.equal(apiUrls.length, 2);
+  for (const u of apiUrls) {
+    assert.ok(u.includes("key=SECRETKEY"), u);
+    assert.ok(!u.includes("%20") && !u.includes("%0A"), u);
+  }
 });
