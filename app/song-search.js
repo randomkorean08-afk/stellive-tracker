@@ -9,6 +9,25 @@ const catLabel = (k) => CATEGORIES.find((c) => c.key === k)?.label ?? k;
 const isAdmin = () => new URLSearchParams(globalThis.location?.search ?? "").has("admin");
 const sortOptions = () => (isAdmin() ? SORT_OPTIONS : SORT_OPTIONS.filter((o) => o.key !== "score"));
 
+const videoMetaCache = new WeakMap();
+const EMPTY_META = Object.freeze({ altTitles: {}, views: {} });
+
+function getVideoMeta() {
+  const repoVideos = state.repo?.videos;
+  if (!repoVideos || typeof repoVideos !== "object") return EMPTY_META;
+  let cached = videoMetaCache.get(repoVideos);
+  if (cached) return cached;
+  const altTitles = {};
+  const views = {};
+  for (const [id, v] of Object.entries(repoVideos.videos ?? {})) {
+    if (v?.previousTitles?.length) altTitles[id] = v.previousTitles;
+    if (typeof v?.viewCount === "number") views[id] = v.viewCount;
+  }
+  cached = { altTitles, views };
+  videoMetaCache.set(repoVideos, cached);
+  return cached;
+}
+
 /**
  * Build the member song search section for the scorecard dashboard.
  * Uses deriveAll() output (d.videoRows and d.memberCards) directly.
@@ -16,11 +35,13 @@ const sortOptions = () => (isAdmin() ? SORT_OPTIONS : SORT_OPTIONS.filter((o) =>
 export function songSearchSection(d) {
   const memberNames = new Map((state.repo?.channels?.channels ?? []).map((c) => [c.key, c.displayName]));
   const out = h("div", { class: "song-results" });
+  let searchTimer = null;
 
   function renderList() {
+    clearTimeout(searchTimer);
+    searchTimer = null;
     if (!isAdmin() && filters.sort === "score") filters.sort = "newest";
-    const altTitles = Object.fromEntries(Object.entries(state.repo?.videos?.videos ?? {}).map(([id, v]) => [id, v.previousTitles ?? []]));
-    const views = Object.fromEntries(Object.entries(state.repo?.videos?.videos ?? {}).filter(([, v]) => typeof v.viewCount === "number").map(([id, v]) => [id, v.viewCount]));
+    const { altTitles, views } = getVideoMeta();
     const rows = sortSongs(filterSongs(d.videoRows, { ...filters, altTitles }), filters.sort, views);
     clear(out);
     add(out, h("p", { class: "muted small song-count" }, `검색 결과 ${rows.length}곡`));
@@ -67,7 +88,7 @@ export function songSearchSection(d) {
         sortOptions().map((o) => h("option", { value: o.key, selected: filters.sort === o.key }, o.label)))),
     h("label", {}, "곡 검색 ",
       h("input", { type: "search", value: filters.query, placeholder: "곡명 입력…", "aria-label": "곡 키워드 검색",
-        oninput: (e) => { filters.query = e.target.value; renderList(); } })),
+        oninput: (e) => { filters.query = e.target.value; clearTimeout(searchTimer); searchTimer = setTimeout(renderList, 120); } })),
   );
 
   renderList();
