@@ -1,12 +1,15 @@
 import { h, s, clear, fmt1, add } from "./dom.js";
 import { derived, state } from "./store.js";
 import { RUBRIC_ITEMS, CATEGORIES } from "../lib/derive.mjs";
-import { radarChart, abChart, categoryChart } from "./charts.js";
-import { songSearchSection } from "./song-search.js";
+import { formatDateOnly } from "../lib/song-search.mjs";
+import { computeRecentActivity, computeMostCoveredSongs } from "../lib/analytics.mjs";
+import { radarChart, abChart, categoryChart, memberComparisonTable } from "./charts.js";
 
 let sortMode = "A";
 let radarMember = null;
 let radarCompare = "";
+
+const isAdmin = () => new URLSearchParams(globalThis.location?.search ?? "").has("admin");
 
 /** Test hook to switch dashboard sort mode ("A" | "B"). */
 export function setSortMode(mode) { sortMode = mode === "B" ? "B" : "A"; }
@@ -26,10 +29,10 @@ function buildShareUrl(key) {
 
 function aiSummaryText(c) {
   if (c.aiSongsN > 0 && c.priorRubricTotal != null && c.aiRubricTotal != null) {
-    return `AI 평가 ${c.aiSongsN}곡 반영 · 기준 ${fmt1(c.priorRubricTotal)} · AI ${fmt1(c.aiRubricTotal)} → 통합 ${fmt1(c.rubricTotal)}`;
+    return `AI 평가 ${c.aiSongsN}곡 반영 · 기준 AI ${fmt1(c.priorRubricTotal)} · 곡별 AI ${fmt1(c.aiRubricTotal)} → 통합 ${fmt1(c.rubricTotal)}`;
   }
   if (c.aiSongsN > 0) return `AI 평가 ${c.aiSongsN}곡 반영`;
-  if (c.aiSongsN === 0 && c.priorRubricTotal != null) return `기준 ${fmt1(c.priorRubricTotal)} (AI 미반영)`;
+  if (c.aiSongsN === 0 && c.priorRubricTotal != null) return `기준 AI ${fmt1(c.priorRubricTotal)} (곡별 AI 미반영)`;
   return null;
 }
 
@@ -47,10 +50,31 @@ function resolveMemberColors(key) {
   }
 }
 
+async function shareCard(c, statusEl) {
+  const url = buildShareUrl(c.key);
+  if (globalThis.navigator?.share) {
+    try {
+      await globalThis.navigator.share({ title: `${c.displayName} · 스텔라이브 보컬 아카이브`, url });
+      statusEl.textContent = "공유됨";
+      return;
+    } catch (err) {
+      if (err?.name === "AbortError") return;
+    }
+  }
+  try {
+    if (!globalThis.navigator?.clipboard?.writeText) throw new Error("clipboard unavailable");
+    await globalThis.navigator.clipboard.writeText(url);
+    statusEl.textContent = "링크 복사됨";
+  } catch {
+    statusEl.textContent = "복사 실패";
+  }
+}
+
 function exportMemberCardPng(c) {
   const canvas = document.createElement?.("canvas");
   const ctx = canvas?.getContext?.("2d");
   if (!ctx) return;
+  const admin = isAdmin();
   const W = 680, H = 440, DPR = 2;
   canvas.width = W * DPR;
   canvas.height = H * DPR;
@@ -191,13 +215,19 @@ function exportMemberCardPng(c) {
     ctx.fillText(val == null ? "-" : `${fmt1(val)}/${it.max}`, ix + 44, iy);
   });
 
-  const bStr = c.songAvg === null ? "B. 곡 평균 없음 (미채점)" : `B. 곡 평균 ${fmt1(c.songAvg)} (${c.songAvgN}곡)`;
-  ctx.fillStyle = "#eef2ff";
-  ctx.font = `700 13px ${fontSans}`;
-  ctx.fillText(bStr, rx, 336);
-  ctx.fillStyle = "#9aa4c4";
-  ctx.font = `500 12px ${fontSans}`;
-  ctx.fillText(`아카이브 슬롯 합계 ${c.slots.total} · 미채점 ${c.unratedCount}`, rx, 358);
+  if (admin) {
+    const bStr = c.songAvg === null ? "B. 곡 평균 없음 (미채점)" : `B. 곡 평균 ${fmt1(c.songAvg)} (${c.songAvgN}곡)`;
+    ctx.fillStyle = "#eef2ff";
+    ctx.font = `700 13px ${fontSans}`;
+    ctx.fillText(bStr, rx, 336);
+    ctx.fillStyle = "#9aa4c4";
+    ctx.font = `500 12px ${fontSans}`;
+    ctx.fillText(`아카이브 슬롯 합계 ${c.slots.total} · 미채점 ${c.unratedCount}`, rx, 358);
+  } else {
+    ctx.fillStyle = "#9aa4c4";
+    ctx.font = `500 12px ${fontSans}`;
+    ctx.fillText(`아카이브 슬롯 합계 ${c.slots.total}`, rx, 344);
+  }
 
   // Footer
   ctx.fillStyle = "#9aa4c4";
@@ -274,7 +304,7 @@ function statCard(kind, value, label, sub) {
   );
 }
 
-function memberCard(c, openMember) {
+function memberCard(c, openMember, admin) {
   const bars = RUBRIC_ITEMS.map((it) => {
     const v = c.rubricItems?.[it.key];
     return h(
@@ -296,22 +326,7 @@ function memberCard(c, openMember) {
     class: "small-btn share-btn",
     onclick: async (e) => {
       e?.stopPropagation?.();
-      const url = buildShareUrl(c.key);
-      if (globalThis.navigator?.share) {
-        try {
-          await globalThis.navigator.share({ title: `${c.displayName} · 스텔라이브 보컬 아카이브`, url });
-          statusEl.textContent = "공유됨";
-          return;
-        } catch (err) {
-          if (err?.name === "AbortError") return;
-        }
-      }
-      try {
-        await globalThis.navigator?.clipboard?.writeText?.(url);
-        statusEl.textContent = "링크 복사됨";
-      } catch {
-        statusEl.textContent = "복사 실패";
-      }
+      await shareCard(c, statusEl);
     },
   }, "공유");
   const pngBtn = h("button", {
@@ -322,6 +337,15 @@ function memberCard(c, openMember) {
       exportMemberCardPng(c);
     },
   }, "카드 저장");
+  const metaCountLine = admin
+    ? h("p", { class: "small muted" }, `미채점 ${c.unratedCount} · 삭제됨 ${c.deletedCount}`)
+    : c.deletedCount > 0
+      ? h("p", { class: "small muted" }, `삭제됨 ${c.deletedCount}`)
+      : null;
+  const footNote = admin
+    ? "A = 멤버 루브릭(10항목 · Gemini AI 반영), B = 채점된 영상 평균. 비공식 평가."
+    : "A = 멤버 루브릭(10항목 · Gemini AI 반영). 비공식 평가.";
+
   return h(
     "article",
     { class: "card member-card", style: `--accent: var(--c-${c.key}); --accent-edge: var(--e-${c.key}); --grade-fg: var(--on-${c.key}, #090b16)` },
@@ -343,47 +367,130 @@ function memberCard(c, openMember) {
     ),
     h("p", { class: "small" }, h("strong", {}, "A. 루브릭 총점"), ` (Gemini AI 평가) · 물리 ${fmt1(c.physical)}/55 · 해석 ${fmt1(c.interpretive)}/45`),
     aiText ? h("p", { class: "small muted ai-blended" }, aiText) : null,
-    h("div", { class: "bars" }, bars),
-    h("p", { class: "b-line" }, h("strong", {}, bText),
-      c.rankB !== null ? [" ", h("span", { class: "badge" }, `B 순위 #${c.rankB}`)] : null),
+    h("details", { class: "bars-details" },
+      h("summary", { class: "bars-summary" }, "세부 항목 10개 보기"),
+      h("div", { class: "bars" }, bars),
+    ),
+    admin
+      ? h("p", { class: "b-line" }, h("strong", {}, bText),
+          c.rankB !== null ? [" ", h("span", { class: "badge" }, `B 순위 #${c.rankB}`)] : null)
+      : null,
     h("p", { class: "slots small" }, "아카이브 슬롯 ",
       CATEGORIES.filter((k) => k.counted).map((k) => h("span", { class: "slot" }, `${k.label} ${c.slots[k.key]}`)),
       h("strong", {}, ` 합계 ${c.slots.total}`)),
-    h("p", { class: "small muted" }, `미채점 ${c.unratedCount} · 삭제됨 ${c.deletedCount}`),
+    metaCountLine,
     h("footer", { class: "member-card-foot" },
-      h("p", { class: "tiny muted member-card-note" }, "A = 멤버 루브릭(10항목 · Gemini AI 반영), B = 채점된 영상 평균. 비공식 평가."),
+      h("p", { class: "tiny muted member-card-note" }, footNote),
       h("span", { class: "member-card-hint", "aria-hidden": "true" }, "노래 모음 보기 →"),
     ),
     h("div", { class: "card-actions" }, shareBtn, pngBtn, statusEl),
   );
 }
 
+function activitySection(d) {
+  const memberNameMap = new Map(d.memberCards.map((c) => [c.key, c.displayName]));
+  const channels = state.repo?.channels?.channels ?? [];
+  const aliasesOf = (k) => {
+    const ch = channels.find((x) => x.key === k);
+    return ch ? [ch.displayName, ...(ch.aliases ?? [])] : [];
+  };
+  const catLabel = (k) => CATEGORIES.find((c) => c.key === k)?.label ?? k;
+  const memberNamesText = (keys) => keys.map((k) => memberNameMap.get(k) ?? k).join(", ");
+
+  const { recentUploads, recentEvaluations } = computeRecentActivity({
+    videoRows: d.videoRows,
+    aiScores: state.repo?.aiScores,
+    limit: 6,
+  });
+  const mostCovered = computeMostCoveredSongs(d.videoRows, { aliasesOf, minMembers: 2, limit: 8 });
+  if (!recentUploads.length && !recentEvaluations.length && !mostCovered.length) return null;
+
+  return h("section", { class: "card activity-section", "aria-label": "최근 활동 및 최다 커버 곡" },
+    h("div", { class: "activity-grid" },
+      h("div", { class: "activity-col" },
+        h("h3", { class: "activity-heading" }, "최근 업데이트"),
+        recentUploads.length ? h("div", { class: "activity-subblock" },
+          h("h4", { class: "activity-subhead muted small" }, "최근 정식 투고"),
+          h("ul", { class: "activity-list" }, recentUploads.map((u) => h("li", { class: "activity-item" },
+            h("a", { class: "activity-link", href: `#tab=gallery&v=${encodeURIComponent(u.videoId)}` }, u.title),
+            h("span", { class: "activity-meta tiny muted" },
+              `${memberNamesText(u.members)} · ${catLabel(u.category)} · ${formatDateOnly(u.publishedAt)}`),
+          ))),
+        ) : null,
+        recentEvaluations.length ? h("div", { class: "activity-subblock" },
+          h("h4", { class: "activity-subhead muted small" }, "최근 AI 평가"),
+          h("ul", { class: "activity-list" }, recentEvaluations.map((ev) => h("li", { class: "activity-item" },
+            h("a", { class: "activity-link", href: `#tab=gallery&v=${encodeURIComponent(ev.videoId)}` }, ev.title),
+            h("span", { class: "activity-meta tiny muted" },
+              `${memberNamesText(ev.members)} · ${formatDateOnly(ev.scoredAt)}${ev.model ? ` · ${ev.model}` : ""}`),
+          ))),
+        ) : null,
+      ),
+      h("div", { class: "activity-col" },
+        h("h3", { class: "activity-heading" }, "스텔라이브 최다 커버 곡"),
+        mostCovered.length
+          ? h("ul", { class: "covered-list" }, mostCovered.map((mc) => h("li", { class: "covered-item" },
+              h("div", { class: "covered-head" },
+                h("a", { class: "activity-link", href: `#tab=gallery&v=${encodeURIComponent(mc.sampleVideoId)}` }, mc.title),
+                h("span", { class: "badge covered-count" }, `${mc.memberKeys.length}명 · ${mc.videoCount}영상`),
+              ),
+              h("div", { class: "chips" }, mc.memberKeys.map((k) => h("span", { class: "chip" }, memberNameMap.get(k) ?? k))),
+            )))
+          : h("p", { class: "small muted" }, "여러 멤버가 공통으로 커버한 곡 데이터가 없습니다."),
+      ),
+    ),
+  );
+}
+
 export function renderScorecard(root, opts = {}) {
-  const { openMember } = opts ?? {};
+  const { openMember, openGallery } = opts ?? {};
+  const admin = isAdmin();
   clear(root);
   const d = derived();
   const totalVideos = state.repo?.videos?.totalCollectedVideos ?? Object.keys(state.repo?.videos?.videos ?? {}).length;
   const listedSongs = d.videoRows.filter((r) => r.listed).length;
+  const groupCount = d.videoRows.filter((r) => r.counted && r.groupSong).length;
+  const evaluableCount = d.uniqueVideos - groupCount;
   const reviewN = d.reviewQueue.length;
+
   add(root,
     heroBanner(),
     h("section", { class: "summary" },
       statCard("video", totalVideos.toLocaleString("en-US"), "전체 영상", "채널 수집 고유 영상"),
       statCard("members", String(d.memberCards.length), "멤버 수", `멤버 슬롯 ${d.totalSlots.toLocaleString("en-US")} · 삭제 ${d.deletedCount}`),
-      statCard("music", d.uniqueVideos.toLocaleString("en-US"), "평가 대상 노래", `방송노래 포함 ${listedSongs.toLocaleString("en-US")}곡`),
+      statCard("music", evaluableCount.toLocaleString("en-US"), "평가 대상 노래", `정식 투고 ${d.uniqueVideos.toLocaleString("en-US")}곡 (단체 ${groupCount}곡 제외) · 방송노래 포함 ${listedSongs.toLocaleString("en-US")}곡`),
       statCard("review", String(reviewN), "검토 대기", null),
     ),
-    songSearchSection(d),
-    h("div", { class: "sort-bar" },
-      h("label", { class: "inline" }, "정렬 ",
-        h("select", { onchange: (e) => { sortMode = e.target.value; renderScorecard(root, opts); } },
-          h("option", { value: "A", selected: sortMode === "A" }, "A 루브릭 순"),
-          h("option", { value: "B", selected: sortMode === "B" }, "B 곡 평균 순위")))),
+    h("section", { class: "card search-cta", "aria-label": "노래 갤러리 이동" },
+      h("div", { class: "search-cta-copy" },
+        h("strong", {}, "노래 검색 & 영상 감상"),
+        h("span", { class: "small muted" }, "곡명 검색, 카테고리 필터, 랜덤 재생, AI 감상평은 노래 갤러리에서 이용할 수 있습니다."),
+      ),
+      h("div", { class: "search-cta-actions" },
+        h("button", {
+          type: "button",
+          class: "cta-btn",
+          onclick: () => {
+            if (openGallery) openGallery();
+            else if (globalThis.location) globalThis.location.hash = "#tab=gallery";
+          },
+        }, "노래 갤러리에서 곡 검색 →"),
+        h("a", { class: "small cta-link", href: "#tab=gallery" }, "갤러리 링크"),
+      ),
+    ),
+    admin
+      ? h("div", { class: "sort-bar" },
+          h("label", { class: "inline" }, "정렬 ",
+            h("select", { onchange: (e) => { sortMode = e.target.value; renderScorecard(root, opts); } },
+              h("option", { value: "A", selected: sortMode === "A" }, "A 루브릭 순"),
+              h("option", { value: "B", selected: sortMode === "B" }, "B 곡 평균 순위"))))
+      : null,
   );
-  const cards = sortMode === "B"
+  const activeSort = admin ? sortMode : "A";
+  const cards = activeSort === "B"
     ? d.memberCards.filter((c) => c.rankB !== null).sort((a, b) => a.rankB - b.rankB)
     : d.memberCards;
-  add(root, h("div", { class: "grid" }, cards.map((c) => memberCard(c, openMember))));
+  add(root, h("div", { class: "grid" }, cards.map((c) => memberCard(c, openMember, admin))));
 
   radarMember ??= d.memberCards[0]?.key;
   const sel = h("select", { onchange: (e) => { radarMember = e.target.value; renderScorecard(root, opts); } },
@@ -392,15 +499,20 @@ export function renderScorecard(root, opts = {}) {
     h("option", { value: "", selected: radarCompare === "" }, "비교 안 함"),
     d.memberCards.map((c) => h("option", { value: c.key, selected: c.key === radarCompare }, c.displayName)));
   const primaryCard = d.memberCards.find((c) => c.key === radarMember) ?? d.memberCards[0];
-  const compareCard = radarCompare ? (d.memberCards.find((c) => c.key === radarCompare) ?? null) : null;
+  const rawCompare = radarCompare ? (d.memberCards.find((c) => c.key === radarCompare) ?? null) : null;
+  const compareCard = rawCompare && rawCompare.key !== primaryCard?.key ? rawCompare : null;
+
   const charts = h("section", { class: "charts" },
     h("h2", {}, "차트 ", h("span", { class: "tag" }, "Gemini AI 평가")),
     h("div", { class: "radar-controls" },
       h("label", { class: "inline" }, "레이더 멤버 ", sel),
       h("label", { class: "inline" }, "비교 멤버 ", cmpSel),
     ),
-    radarChart(primaryCard, compareCard),
-    abChart(d.memberCards),
+    h("div", { class: "compare-layout" },
+      radarChart(primaryCard, compareCard),
+      compareCard ? memberComparisonTable(primaryCard, compareCard) : null,
+    ),
+    abChart(d.memberCards, { showB: admin }),
     categoryChart(d.memberCards));
-  add(root, charts);
+  add(root, charts, activitySection(d));
 }

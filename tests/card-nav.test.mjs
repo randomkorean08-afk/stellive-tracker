@@ -62,50 +62,90 @@ function loadRealRepo() {
   };
 }
 
-test("clicking a scorecard member card invokes openMember with that member's key in both A and B sort modes", async () => {
+test("public mode: clicking a scorecard member card invokes openMember and .member-card-btn is the first button", async () => {
   setupDom();
-  const { state } = await import("../app/store.js");
-  const { renderScorecard, setSortMode } = await import("../app/scorecard.js");
+  const prevLoc = globalThis.location;
+  delete globalThis.location;
+  try {
+    const { state } = await import("../app/store.js");
+    const { renderScorecard, setSortMode } = await import("../app/scorecard.js");
 
-  const repo = loadRealRepo();
-  state.repo = { ...repo, fingerprint: fingerprintRepo(repo.ratings, repo.overrides) };
-  const d = deriveAll(repo);
+    const repo = loadRealRepo();
+    state.repo = { ...repo, fingerprint: fingerprintRepo(repo.ratings, repo.overrides) };
+    const d = deriveAll(repo);
 
-  const opened = [];
-  const root = new FakeEl("div");
-  setSortMode("A");
-  renderScorecard(root, { openMember: (key) => opened.push(key) });
+    const opened = [];
+    const root = new FakeEl("div");
+    setSortMode("A");
+    renderScorecard(root, { openMember: (key) => opened.push(key) });
 
-  const cardsA = all(root, (e) => hasClass(e, "member-card"));
-  assert.equal(cardsA.length, d.memberCards.length);
-
-  for (let i = 0; i < cardsA.length; i++) {
-    const btn = all(cardsA[i], (e) => e instanceof FakeEl && e.tag === "button")[0];
-    assert.ok(btn, `member card ${d.memberCards[i].key} has a button`);
-    assert.equal(btn.attrs.type, "button");
-    assert.equal(btn.attrs["aria-label"], `${d.memberCards[i].displayName} 노래 모음 보기`);
-    btn.click();
+    const cards = all(root, (e) => hasClass(e, "member-card"));
+    assert.equal(cards.length, d.memberCards.length);
+    for (let i = 0; i < cards.length; i++) {
+      const btn = all(cards[i], (e) => e instanceof FakeEl && e.tag === "button")[0];
+      assert.ok(btn, `member card ${d.memberCards[i].key} has a button`);
+      assert.ok(hasClass(btn, "member-card-btn"), "first button is .member-card-btn");
+      assert.equal(btn.attrs.type, "button");
+      assert.equal(btn.attrs["aria-label"], `${d.memberCards[i].displayName} 노래 모음 보기`);
+      btn.click();
+    }
+    assert.deepEqual(opened, d.memberCards.map((c) => c.key));
+  } finally {
+    if (prevLoc !== undefined) globalThis.location = prevLoc;
   }
-  assert.deepEqual(opened, d.memberCards.map((c) => c.key));
+});
 
-  // Switching to B sort mode preserves openMember across re-renders
-  opened.length = 0;
-  const rankedB = d.memberCards.filter((c) => c.rankB !== null).sort((a, b) => a.rankB - b.rankB);
-  const sortSelect = all(root, (e) => e instanceof FakeEl && e.tag === "select" && all(e, (o) => o instanceof FakeEl && (o.value ?? o.attrs.value) === "B").length > 0)[0];
-  sortSelect.listeners.change[0]({ target: { value: "B" } });
+test("?admin=1 mode: clicking a scorecard member card invokes openMember in both A and B sort modes", async () => {
+  setupDom();
+  const prevLoc = globalThis.location;
+  globalThis.location = { search: "?admin=1" };
+  try {
+    const { state } = await import("../app/store.js");
+    const { renderScorecard, setSortMode } = await import("../app/scorecard.js");
 
-  const cardsB = all(root, (e) => hasClass(e, "member-card"));
-  assert.equal(cardsB.length, rankedB.length);
-  for (let i = 0; i < cardsB.length; i++) {
-    const btnB = all(cardsB[i], (e) => e instanceof FakeEl && e.tag === "button")[0];
-    assert.ok(btnB, `member card ${rankedB[i].key} has a button`);
-    assert.equal(btnB.attrs.type, "button");
-    assert.equal(btnB.attrs["aria-label"], `${rankedB[i].displayName} 노래 모음 보기`);
-    btnB.click();
+    const repo = loadRealRepo();
+    state.repo = { ...repo, fingerprint: fingerprintRepo(repo.ratings, repo.overrides) };
+    const d = deriveAll(repo);
+
+    const opened = [];
+    const root = new FakeEl("div");
+    setSortMode("A");
+    renderScorecard(root, { openMember: (key) => opened.push(key) });
+
+    const cardsA = all(root, (e) => hasClass(e, "member-card"));
+    assert.equal(cardsA.length, d.memberCards.length);
+
+    for (let i = 0; i < cardsA.length; i++) {
+      const btn = all(cardsA[i], (e) => e instanceof FakeEl && e.tag === "button")[0];
+      assert.ok(btn, `member card ${d.memberCards[i].key} has a button`);
+      assert.equal(btn.attrs.type, "button");
+      assert.equal(btn.attrs["aria-label"], `${d.memberCards[i].displayName} 노래 모음 보기`);
+      btn.click();
+    }
+    assert.deepEqual(opened, d.memberCards.map((c) => c.key));
+
+    // Switching to B sort mode preserves openMember across re-renders
+    opened.length = 0;
+    const rankedB = d.memberCards.filter((c) => c.rankB !== null).sort((a, b) => a.rankB - b.rankB);
+    const sortSelect = all(root, (e) => e instanceof FakeEl && e.tag === "select" && all(e, (o) => o instanceof FakeEl && (o.value ?? o.attrs.value) === "B").length > 0)[0];
+    sortSelect.listeners.change[0]({ target: { value: "B" } });
+
+    const cardsB = all(root, (e) => hasClass(e, "member-card"));
+    assert.equal(cardsB.length, rankedB.length);
+    for (let i = 0; i < cardsB.length; i++) {
+      const btnB = all(cardsB[i], (e) => e instanceof FakeEl && e.tag === "button")[0];
+      assert.ok(btnB, `member card ${rankedB[i].key} has a button`);
+      assert.equal(btnB.attrs.type, "button");
+      assert.equal(btnB.attrs["aria-label"], `${rankedB[i].displayName} 노래 모음 보기`);
+      btnB.click();
+    }
+    assert.deepEqual(opened, rankedB.map((c) => c.key));
+
+    setSortMode("A");
+  } finally {
+    if (prevLoc === undefined) delete globalThis.location;
+    else globalThis.location = prevLoc;
   }
-  assert.deepEqual(opened, rankedB.map((c) => c.key));
-
-  setSortMode("A");
 });
 
 test("renderScorecard works without options and selectMember + renderMembers displays the chosen member", async () => {
