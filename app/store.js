@@ -62,6 +62,8 @@ function loadDraft() {
   } catch { /* corrupt draft: ignore */ }
 }
 
+const isAdminMode = () => new URLSearchParams(globalThis.location?.search ?? "").has("admin");
+
 async function getJson(url, fallback) {
   try {
     const res = await fetch(url, { cache: "no-cache" });
@@ -74,9 +76,13 @@ async function getJson(url, fallback) {
 }
 
 export async function loadAll() {
+  const loadVideos = () =>
+    isAdminMode()
+      ? getJson("./data/videos.json")
+      : getJson("./data/public-catalog.json", null).then((c) => c ?? getJson("./data/videos.json"));
   const [channels, videos, overrides, ratings, baseline, aiScores] = await Promise.all([
     getJson("./data/channels-lock.json"),
-    getJson("./data/videos.json"),
+    loadVideos(),
     getJson("./data/overrides.json", { schemaVersion: 1, videos: {} }),
     getJson("./data/ratings.json", { schemaVersion: 1, memberRubric: {}, videoRatings: {} }),
     getJson("./data/baseline/baseline-2026-11-17.json", null),
