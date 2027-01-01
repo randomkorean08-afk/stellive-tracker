@@ -22,7 +22,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import {
   parseAtomFeed, mergeEntries, applyStatusAndAuthor, pickStatusTargets, checkOembed, httpGet,
-  parseVideoStats, pickViewTargets, applyViewCounts, redactKey, formatYoutubeApiError, checkShortFormat, pickShortTargets, applyShortFormat,
+  parseVideoDetails, pickViewTargets, applyVideoDetails, redactKey, formatYoutubeApiError, checkShortFormat, pickShortTargets, applyShortFormat,
   validatePlaylists, collectPlaylists, mergePlaylistEntries, formatCoverageLine,
   videosEqual, serializeVideosDoc,
 }from "../lib/collector.mjs";
@@ -110,19 +110,22 @@ async function fetchBackfill(channel, apiKey, longform = false) {
   return out;
 }
 
-/** videos.list?part=statistics in batches of 50 (1 quota unit per call). Never prints the URL (contains key). */
+/** videos.list?part=statistics,contentDetails in batches of 50 (1 quota unit per call). Never prints the URL (contains key). */
 async function fetchViewCounts(ids, apiKey) {
-  const stats = {};
+  const viewCounts = {};
+  const durations = {};
   for (let i = 0; i < ids.length; i += 50) {
     const batch = ids.slice(i, i + 50);
-    const url = "https://www.googleapis.com/youtube/v3/videos?part=statistics" +
+    const url = "https://www.googleapis.com/youtube/v3/videos?part=statistics,contentDetails" +
       `&id=${batch.map(encodeURIComponent).join(",")}&key=${encodeURIComponent(apiKey)}`;
     const res = await httpGet(url);
     if (res.status !== 200) throw new Error(await formatYoutubeApiError("videos.list", res, apiKey));
-    Object.assign(stats, parseVideoStats(await res.json()));
+    const parsed = parseVideoDetails(await res.json());
+    Object.assign(viewCounts, parsed.viewCounts);
+    Object.assign(durations, parsed.durations);
     await sleep(DELAY_MS);
   }
-  return stats;
+  return { viewCounts, durations };
 }
 
 async function main() {
@@ -201,8 +204,9 @@ async function main() {
     }
   }
 
-  // ---- 3b) view counts (needs YOUTUBE_API_KEY; music videos only, max once per 24h) ----
+  // ---- 3b) view counts & durations (needs YOUTUBE_API_KEY; music videos only, max once per 24h) ----
   let viewsUpdated = 0;
+  let durationsUpdated = 0;
   let viewTargetsCount = 0;
   if (opts.views && apiKey && opts.viewsLimit > 0) {
     let overridesVideos = {};
@@ -210,9 +214,10 @@ async function main() {
     const targets = pickViewTargets(videos, { overrides: overridesVideos, now, limit: opts.viewsLimit, ...(opts.forceViews ? { refreshHours: 0 } : {}) });
     viewTargetsCount = targets.length;
     try {
-      const stats = await fetchViewCounts(targets, apiKey);
-      videos = applyViewCounts(videos, stats, now);
-      viewsUpdated = Object.keys(stats).length;
+      const details = await fetchViewCounts(targets, apiKey);
+      videos = applyVideoDetails(videos, details, now);
+      viewsUpdated = Object.keys(details.viewCounts).length;
+      durationsUpdated = Object.keys(details.durations).length;
     } catch (e) {
       feedErrors.push(`view counts: ${redactKey(e.message, apiKey)}`);
     }
@@ -244,6 +249,7 @@ async function main() {
   if (plFailed) console.log(`playlist errors: ${plFailed} (see ERROR lines above)`);
   if (shortsChecked) console.log(`shorts check: ${shortsChecked} checked, ${shortsFound} are Shorts (excluded)`);
   if (viewsUpdated) console.log(`view counts updated: ${viewsUpdated}`);
+  if (durationsUpdated) console.log(`durations updated: ${durationsUpdated}`);
   const reviewNew = [...merged.added, ...plMerged.added].filter((id) => videos[id].auto.reviewRequired).length;
   console.log(`new needing review: ${reviewNew}`);
   if (statusLog.length) {
