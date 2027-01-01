@@ -10,11 +10,15 @@ function title(text) {
 }
 
 /** 10-axis radar. Each axis = value / item max (0..1). */
-export function radarChart(card) {
+export function radarChart(card, compareCard = null) {
+  const cmp = compareCard && compareCard.key !== card?.key && compareCard.rubricItems ? compareCard : null;
+  const styleVars = card?.key
+    ? `--radar: var(--c-${card.key}); --radar-edge: var(--e-${card.key})${cmp ? `; --radar-cmp: var(--c-${cmp.key}); --radar-cmp-edge: var(--e-${cmp.key})` : ""}`
+    : null;
   const wrap = h("figure", {
     class: "chart",
-    style: card?.key ? `--radar: var(--c-${card.key}); --radar-edge: var(--e-${card.key})` : null,
-  }, title(`${card.displayName} 루브릭 레이더`));
+    style: styleVars,
+  }, title(cmp ? `${card.displayName} vs ${cmp.displayName} 루브릭 레이더` : `${card.displayName} 루브릭 레이더`));
   if (!card.rubricItems) {
     wrap.append(h("p", { class: "muted" }, "루브릭 10항목이 모두 입력되지 않아 표시할 수 없습니다."));
     return wrap;
@@ -25,7 +29,12 @@ export function radarChart(card) {
     const a = -Math.PI / 2 + (i * 2 * Math.PI) / n;
     return [cx + Math.cos(a) * R * f, cy + Math.sin(a) * R * f];
   };
-  const svg = s("svg", { viewBox: `0 0 ${size} ${size + 8}`, role: "img", "aria-label": `${card.displayName} 루브릭 레이더 차트`, class: "svg-chart" });
+  const svg = s("svg", {
+    viewBox: `0 0 ${size} ${size + 8}`,
+    role: "img",
+    "aria-label": cmp ? `${card.displayName} vs ${cmp.displayName} 루브릭 레이더 차트` : `${card.displayName} 루브릭 레이더 차트`,
+    class: "svg-chart",
+  });
   for (const f of [0.25, 0.5, 0.75, 1]) {
     svg.append(s("polygon", { class: "gridline", points: RUBRIC_ITEMS.map((_, i) => pt(i, f).join(",")).join(" ") }));
   }
@@ -42,7 +51,23 @@ export function radarChart(card) {
       s("circle", { class: "radar-dot", cx: pts[i][0], cy: pts[i][1], r: 4 }, s("title", {}, `${it.label}: ${fmt1(card.rubricItems[it.key])} / ${it.max}`)),
     );
   });
+  if (cmp) {
+    const cPts = RUBRIC_ITEMS.map((it, i) => pt(i, Math.max(0, Math.min(1, cmp.rubricItems[it.key] / it.max))));
+    svg.append(s("polygon", { class: "radar-compare-area", points: cPts.map((p) => p.join(",")).join(" ") }));
+    RUBRIC_ITEMS.forEach((it, i) => {
+      svg.append(
+        s("circle", { class: "radar-compare-dot", cx: cPts[i][0], cy: cPts[i][1], r: 3.5 }, s("title", {}, `${cmp.displayName} ${it.label}: ${fmt1(cmp.rubricItems[it.key])} / ${it.max}`)),
+      );
+    });
+  }
   wrap.append(svg);
+  if (cmp) {
+    wrap.append(
+      h("p", { class: "legend" },
+        h("i", { class: "sw", style: "background:var(--radar-edge, var(--radar))" }), card.displayName,
+        h("i", { class: "sw", style: "background:var(--radar-cmp-edge, var(--radar-cmp))" }), cmp.displayName),
+    );
+  }
   return wrap;
 }
 
