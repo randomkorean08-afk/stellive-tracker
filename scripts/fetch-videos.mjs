@@ -22,7 +22,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import {
   parseAtomFeed, mergeEntries, applyStatusAndAuthor, pickStatusTargets, checkOembed, httpGet,
-  parseVideoStats, pickViewTargets, applyViewCounts, redactKey, checkShortFormat, pickShortTargets, applyShortFormat,
+  parseVideoStats, pickViewTargets, applyViewCounts, redactKey, formatYoutubeApiError, checkShortFormat, pickShortTargets, applyShortFormat,
   validatePlaylists, collectPlaylists, mergePlaylistEntries, formatCoverageLine,
   videosEqual, serializeVideosDoc,
 }from "../lib/collector.mjs";
@@ -95,7 +95,7 @@ async function fetchBackfill(channel, apiKey, longform = false) {
       `&playlistId=${playlist}&key=${encodeURIComponent(apiKey)}` +
       (pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : "");
     const res = await httpGet(url);
-    if (res.status !== 200) throw new Error(`playlistItems HTTP ${res.status}`); // never print the URL (contains key)
+    if (res.status !== 200) throw new Error(await formatYoutubeApiError("playlistItems", res, apiKey)); // never print the URL (contains key)
     const j = await res.json();
     for (const it of j.items ?? []) {
       const id = normalizeVideoId(it.contentDetails?.videoId ?? "");
@@ -115,10 +115,10 @@ async function fetchViewCounts(ids, apiKey) {
   const stats = {};
   for (let i = 0; i < ids.length; i += 50) {
     const batch = ids.slice(i, i + 50);
-    const url = "https://www.googleapis.com/youtube/v3/videos?part=statistics&maxResults=50" +
+    const url = "https://www.googleapis.com/youtube/v3/videos?part=statistics" +
       `&id=${batch.map(encodeURIComponent).join(",")}&key=${encodeURIComponent(apiKey)}`;
     const res = await httpGet(url);
-    if (res.status !== 200) throw new Error(`videos.list HTTP ${res.status}`);
+    if (res.status !== 200) throw new Error(await formatYoutubeApiError("videos.list", res, apiKey));
     Object.assign(stats, parseVideoStats(await res.json()));
     await sleep(DELAY_MS);
   }
@@ -140,7 +140,7 @@ async function main() {
   // ---- 1) collect feeds ----
   const incoming = [];
   const feedErrors = [];
-  const apiKey = process.env.YOUTUBE_API_KEY;
+  const apiKey = (process.env.YOUTUBE_API_KEY ?? "").trim();
   if (opts.backfill && !apiKey) console.warn("[warn] --backfill requested but YOUTUBE_API_KEY is not set; skipping backfill.");
   for (const ch of collectable) {
     try {
@@ -229,6 +229,7 @@ async function main() {
   }
   console.log(`== fetch-videos ${opts.dryRun ? "(dry-run) " : ""}${now} ==`);
   console.log(`channels collected: ${collectable.length}, feed entries: ${incoming.length}`);
+  console.log(`youtube api key: ${apiKey ? `set (${apiKey.length} chars)` : "not set"}`);
   for (const [k, v] of Object.entries(perChannel)) console.log(`  ${k}: new ${v.added.size}, updated ${v.updated.size}`);
   console.log(`new: ${merged.added.length}, updated(existing): ${merged.updated.length}, total videos: ${Object.keys(videos).length}`);
   console.log(`playlists: ${plResult.ok}/${plCheck.valid.length} ok, ${plResult.incoming.length} items seen, new from playlists: ${plMerged.added.length}` +
