@@ -13,7 +13,14 @@ import {
   pruneUsage,
   utcDayKey,
 } from "../lib/ai-score.mjs";
-import { RUBRIC_ITEMS, deriveAll } from "../lib/derive.mjs";
+import {
+  RUBRIC_ITEMS,
+  MIN_CALIBRATION_MEMBERS,
+  MIN_CALIBRATION_SONGS,
+  MAX_CALIBRATION_SCALE,
+  computeAiCalibration,
+  deriveAll,
+} from "../lib/derive.mjs";
 import { RUBRIC_ANCHORS } from "../lib/rubric-anchors.mjs";
 import { fingerprintRepo } from "../lib/draft-guard.mjs";
 import { readJson } from "./load.mjs";
@@ -23,6 +30,7 @@ const videos = readJson("data/videos.json");
 const overrides = readJson("data/overrides.json");
 const ratings = readJson("data/ratings.json");
 const baseline = readJson("data/baseline/baseline-2026-11-17.json");
+const realAiScores = readJson("data/ai-scores.json");
 
 const sampleItems = (v = 8.0) => ({
   vocalization: Math.min(15, v + 4),
@@ -324,8 +332,8 @@ test("pickScoreTargets: eligibility, priority, scoreSince cutoff, and promptVers
   const targets = pickScoreTargets(vDoc, ovDoc, channels, aiDoc);
   assert.deepEqual(
     targets.map((t) => t.videoId),
-    ["soloNewaaaa", "botV2aaaaaa", "stale1aaaaa", "staleSkipaa", "duetOldaaaa", "streamNewaa"],
-    "counted newest-first, then stream_song; respects scoreSince, promptVersion (incl. v2 bot & skipped retry on bump), import-v1, group, excluded, review, deleted/private",
+    ["duetOldaaaa", "soloNewaaaa", "botV2aaaaaa", "stale1aaaaa", "staleSkipaa", "streamNewaa"],
+    "counted fewest-scored-member-first (duetOldaaaa brings in 0-scored shirayuki-hina), then stream_song; respects scoreSince, promptVersion, import-v1, group, excluded, review, deleted/private",
   );
   assert.equal(targets.find((t) => t.videoId === "duetOldaaaa").members[1].displayName, "시라유키 히나");
   assert.equal(pickScoreTargets(vDoc, ovDoc, channels, aiDoc, { limit: 2 }).length, 2);
@@ -505,4 +513,209 @@ test("UI: scorecard shows 'AI 평가 N곡 반영', disclaimer updated, and galle
   } finally {
     delete globalThis.location;
   }
+});
+
+test("computeAiCalibration & calibrated blendRubric: thresholds, scale bounds, equal-member means, and clamping", () => {
+  const mkItems = (base) =>
+    Object.fromEntries(
+      RUBRIC_ITEMS.map((it) => [it.key, Math.min(it.max, Math.max(0, (base * it.max) / 10))]),
+    );
+  const memberKeys = ["m1", "m2", "m3", "m4", "m5"];
+  const priorBases = [7.6, 8.0, 8.4, 8.8, 9.2]; // totals: 76, 80, 84, 88, 92 -> std = sqrt(32)
+  const testRatings = {
+    memberRubric: Object.fromEntries(memberKeys.map((k, i) => [k, { items: mkItems(priorBases[i]) }])),
+  };
+
+  // < 5 overlap members -> null
+  const underMembers = new Map(
+    memberKeys.slice(0, MIN_CALIBRATION_MEMBERS - 1).map((k, i) => [
+      k,
+      Array.from({ length: MIN_CALIBRATION_SONGS }, () => mkItems(8 + i * 0.2)),
+    ]),
+  );
+  assert.equal(computeAiCalibration(underMembers, testRatings), null);
+
+  // 5th member has < 5 songs -> null
+  const underSongs = new Map(underMembers);
+  underSongs.set("m5", Array.from({ length: MIN_CALIBRATION_SONGS - 1 }, () => mkItems(8.8)));
+  assert.equal(computeAiCalibration(underSongs, testRatings), null);
+
+  // Zero variance in AI or prior -> null
+  const zeroAiVar = new Map(
+    memberKeys.map((k) => [k, Array.from({ length: MIN_CALIBRATION_SONGS }, () => mkItems(8.5))]),
+  );
+  assert.equal(computeAiCalibration(zeroAiVar, testRatings), null);
+  const flatRatings = {
+    memberRubric: Object.fromEntries(memberKeys.map((k) => [k, { items: mkItems(8.5) }])),
+  };
+  const validSpread = new Map(
+    memberKeys.map((k, i) => [k, Array.from({ length: MIN_CALIBRATION_SONGS }, () => mkItems(8.0 + i * 0.2))]),
+  );
+  assert.equal(computeAiCalibration(validSpread, flatRatings), null);
+
+  // Normal compression (2x): priorBases step 0.4, aiBases step 0.2 => scale = 2.0
+  const aiBases = [8.2, 8.4, 8.6, 8.8, 9.0];
+  const compressedMap = new Map(
+    memberKeys.map((k, i) => [
+      k,
+      Array.from({ length: MIN_CALIBRATION_SONGS }, () => mkItems(aiBases[i])),
+    ]),
+  );
+  const cal2 = computeAiCalibration(compressedMap, testRatings);
+  assert.ok(cal2);
+  assert.equal(cal2.overlapCount, 5);
+  assert.ok(Math.abs(cal2.scale - 2.0) < 1e-12, `expected scale 2.0, got ${cal2.scale}`);
+  for (const it of RUBRIC_ITEMS) {
+    assert.ok(Math.abs(cal2.priorMean[it.key] - (8.4 * it.max) / 10) < 1e-12);
+    assert.ok(Math.abs(cal2.aiMean[it.key] - (8.6 * it.max) / 10) < 1e-12);
+  }
+
+  // Unequal song counts: aiMean stays equal-member weighted (8.6), while aiSongStd weights across songs
+  const unequalMap = new Map(
+    memberKeys.map((k, i) => [
+      k,
+      Array.from({ length: i === 4 ? 10 : MIN_CALIBRATION_SONGS }, () => mkItems(aiBases[i])),
+    ]),
+  );
+  const calUnequal = computeAiCalibration(unequalMap, testRatings);
+  assert.ok(calUnequal);
+  for (const it of RUBRIC_ITEMS) {
+    assert.ok(Math.abs(calUnequal.aiMean[it.key] - (8.6 * it.max) / 10) < 1e-12);
+  }
+
+  // Compression > 3x -> capped at MAX_CALIBRATION_SCALE (3.0)
+  const hyperCompressed = new Map(
+    memberKeys.map((k, i) => [
+      k,
+      Array.from({ length: MIN_CALIBRATION_SONGS }, () => mkItems(8.5 + (i - 2) * 0.05)),
+    ]),
+  );
+  const calCap = computeAiCalibration(hyperCompressed, testRatings);
+  assert.equal(calCap.scale, MAX_CALIBRATION_SCALE);
+
+  // AI spread >= prior spread -> floored at 1.0
+  const wideAi = new Map(
+    memberKeys.map((k, i) => [
+      k,
+      Array.from({ length: MIN_CALIBRATION_SONGS }, () => mkItems(6.0 + i * 0.8)),
+    ]),
+  );
+  const calFloor = computeAiCalibration(wideAi, testRatings);
+  assert.equal(calFloor.scale, 1.0);
+
+  // blendRubric with calibration: expands compressed top member, handles n=0, no-prior, and clamping [0, max]
+  const prior5 = testRatings.memberRubric.m5.items;
+  const exactCopy = blendRubric(prior5, [], 5, cal2);
+  assert.deepEqual(exactCopy, prior5);
+  assert.notEqual(exactCopy, prior5);
+
+  const m5Songs = [mkItems(9.0)];
+  const calBlended = blendRubric(prior5, m5Songs, 5, cal2);
+  // calMean for m5 (raw 9.0, aiMean 8.6, priorMean 8.4, scale 2.0) = 8.4 + (9.0 - 8.6)*2 = 9.2 == prior5!
+  for (const it of RUBRIC_ITEMS) {
+    assert.ok(Math.abs(calBlended[it.key] - prior5[it.key]) < 1e-12, `m5 calibrated matches prior on ${it.key}`);
+  }
+
+  // No-prior case returns calMean directly, clamped to [0, it.max]
+  const extremeHigh = blendRubric(null, [mkItems(10.0)], 5, cal2);
+  const extremeLow = blendRubric(null, [mkItems(0.0)], 5, cal2);
+  for (const it of RUBRIC_ITEMS) {
+    assert.equal(extremeHigh[it.key], it.max, `${it.key} clamped to max`);
+    assert.equal(extremeLow[it.key], 0, `${it.key} clamped to 0`);
+  }
+});
+
+test("deriveAll with real data/ai-scores.json: calibration activates and produces valid calibrated scorecard", () => {
+  const derived = deriveAll({
+    channels,
+    videos,
+    overrides,
+    ratings,
+    baseline,
+    aiScores: realAiScores,
+  });
+  assert.equal(derived.memberCards.length, 15);
+
+  const byKey = new Map(derived.memberCards.map((c) => [c.key, c]));
+  const lize = byKey.get("akane-lize");
+  const riko = byKey.get("yuzuha-riko");
+  const hina = byKey.get("shirayuki-hina");
+
+  assert.equal(lize.rankA, 1);
+  assert.equal(lize.grade, "S+");
+  assert.ok(lize.rubricTotal >= 95.0, `akane-lize rubricTotal ${lize.rubricTotal} >= 95.0`);
+
+  assert.equal(riko.grade, "S");
+  assert.ok(riko.rubricTotal >= 90.0, `yuzuha-riko rubricTotal ${riko.rubricTotal} >= 90.0`);
+
+  assert.equal(hina.grade, "S");
+  assert.ok(hina.rubricTotal >= 90.0, `shirayuki-hina rubricTotal ${hina.rubricTotal} >= 90.0`);
+
+  for (const c of derived.memberCards) {
+    for (const it of RUBRIC_ITEMS) {
+      const v = c.rubricItems[it.key];
+      assert.ok(v >= 0 && v <= it.max, `${c.key}.${it.key} = ${v} within [0, ${it.max}]`);
+    }
+    assert.ok(
+      Math.abs(c.rubricTotal - (c.physical + c.interpretive)) < 1e-9,
+      `${c.key}: rubricTotal (${c.rubricTotal}) === physical (${c.physical}) + interpretive (${c.interpretive})`,
+    );
+  }
+});
+
+test("pickScoreTargets: member-first greedy round-robin balancing, duet increments, limit, and tier ordering", () => {
+  const mk = (id, cat, members, publishedAt) => ({
+    videoId: id,
+    title: id,
+    publishedAt,
+    firstSeenAt: "2026-12-01T00:00:00Z",
+    status: "active",
+    auto: { category: cat, members, reviewRequired: false, reviewReasons: [] },
+  });
+
+  const vDoc = {
+    videos: {
+      // mA already has 2 scored songs, mB has 0, mC has 1
+      scoredA1aaa: mk("scoredA1aaa", "solo_cover", ["mA"], "2026-11-01"),
+      scoredA2aaa: mk("scoredA2aaa", "solo_cover", ["mA"], "2026-11-02"),
+      scoredC1aaa: mk("scoredC1aaa", "solo_cover", ["mC"], "2026-11-03"),
+      // Unscored counted candidates
+      aNew1aaaaaa: mk("aNew1aaaaaa", "solo_cover", ["mA"], "2026-12-10"),
+      bOld1aaaaaa: mk("bOld1aaaaaa", "solo_cover", ["mB"], "2026-12-01"),
+      cMid1aaaaaa: mk("cMid1aaaaaa", "original", ["mC"], "2026-12-05"),
+      duetBCaaaaa: mk("duetBCaaaaa", "collab_cover", ["mB", "mC"], "2026-12-02"),
+      bOld2aaaaaa: mk("bOld2aaaaaa", "solo_cover", ["mB"], "2026-11-20"),
+      // Unscored stream_song for 0-count member mD -> still stays after ALL tier-0 counted songs!
+      dStreamaaaa: mk("dStreamaaaa", "stream_song", ["mD"], "2026-12-20"),
+    },
+  };
+  const aiDoc = {
+    scoreSince: "2026-11-28T00:00:00Z",
+    videos: {
+      scoredA1aaa: { scoredAt: "2026-12-01T00:00:00Z", promptVersion: PROMPT_VERSION, members: { mA: { items: sampleItems(8) } } },
+      scoredA2aaa: { scoredAt: "2026-12-01T00:00:00Z", promptVersion: PROMPT_VERSION, members: { mA: { items: sampleItems(8) } } },
+      scoredC1aaa: { scoredAt: "2026-12-01T00:00:00Z", promptVersion: PROMPT_VERSION, members: { mC: { items: sampleItems(8) } } },
+    },
+  };
+  const lockDoc = {
+    channels: ["mA", "mB", "mC", "mD"].map((k) => ({ key: k, type: "member", displayName: k })),
+  };
+
+  // Initial counts: mA=2, mB=0, mC=1, mD=0
+  // Tier 0 greedy picks:
+  // 1. min=0: duetBCaaaaa (2026-12-02) vs bOld1aaaaaa (2026-12-01) vs bOld2aaaaaa (2026-11-20) -> duetBCaaaaa! Counts -> mB=1, mC=2
+  // 2. min=1: bOld1aaaaaa (mB=1, 2026-12-01) vs bOld2aaaaaa (mB=1, 2026-11-20) -> bOld1aaaaaa! Counts -> mB=2
+  // 3. min=2: all remaining tier-0 have min=2 (mA=2, mB=2, mC=2) -> newest first: aNew1aaaaaa (12-10), cMid1aaaaaa (12-05), bOld2aaaaaa (11-20)
+  // Tier 1:
+  // 6. dStreamaaaa
+  const allTargets = pickScoreTargets(vDoc, {}, lockDoc, aiDoc);
+  assert.deepEqual(
+    allTargets.map((t) => t.videoId),
+    ["duetBCaaaaa", "bOld1aaaaaa", "aNew1aaaaaa", "cMid1aaaaaa", "bOld2aaaaaa", "dStreamaaaa"],
+  );
+  assert.deepEqual(
+    pickScoreTargets(vDoc, {}, lockDoc, aiDoc, { limit: 3 }).map((t) => t.videoId),
+    ["duetBCaaaaa", "bOld1aaaaaa", "aNew1aaaaaa"],
+  );
+  assert.deepEqual(pickScoreTargets(vDoc, {}, lockDoc, aiDoc, { limit: 0 }), []);
 });
