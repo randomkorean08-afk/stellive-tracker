@@ -6,12 +6,220 @@ import { songSearchSection } from "./song-search.js";
 
 let sortMode = "A";
 let radarMember = null;
+let radarCompare = "";
 
 /** Test hook to switch dashboard sort mode ("A" | "B"). */
 export function setSortMode(mode) { sortMode = mode === "B" ? "B" : "A"; }
 
 function unitLabel(key) {
   return state.repo.channels.units.find((u) => u.key === key)?.label ?? "";
+}
+
+function buildShareUrl(key) {
+  const loc = globalThis.location;
+  if (!loc) return `#tab=members&member=${encodeURIComponent(key)}`;
+  const base = loc.origin && loc.origin !== "null" && loc.pathname !== undefined
+    ? `${loc.origin}${loc.pathname}${loc.search ?? ""}`
+    : String(loc.href ?? "").split("#")[0];
+  return `${base}#tab=members&member=${encodeURIComponent(key)}`;
+}
+
+function aiSummaryText(c) {
+  if (c.aiSongsN > 0 && c.priorRubricTotal != null && c.aiRubricTotal != null) {
+    return `AI 평가 ${c.aiSongsN}곡 반영 · 기준 ${fmt1(c.priorRubricTotal)} · AI ${fmt1(c.aiRubricTotal)} → 통합 ${fmt1(c.rubricTotal)}`;
+  }
+  if (c.aiSongsN > 0) return `AI 평가 ${c.aiSongsN}곡 반영`;
+  if (c.aiSongsN === 0 && c.priorRubricTotal != null) return `기준 ${fmt1(c.priorRubricTotal)} (AI 미반영)`;
+  return null;
+}
+
+function resolveMemberColors(key) {
+  const fallback = { accent: "#a855f7", edge: "#c084fc", on: "#090b16" };
+  try {
+    const cs = globalThis.getComputedStyle?.(document.documentElement);
+    if (!cs) return fallback;
+    const accent = cs.getPropertyValue(`--c-${key}`).trim() || fallback.accent;
+    const edge = cs.getPropertyValue(`--e-${key}`).trim() || accent;
+    const on = cs.getPropertyValue(`--on-${key}`).trim() || fallback.on;
+    return { accent, edge, on };
+  } catch {
+    return fallback;
+  }
+}
+
+function exportMemberCardPng(c) {
+  const canvas = document.createElement?.("canvas");
+  const ctx = canvas?.getContext?.("2d");
+  if (!ctx) return;
+  const W = 680, H = 440, DPR = 2;
+  canvas.width = W * DPR;
+  canvas.height = H * DPR;
+  ctx.scale(DPR, DPR);
+
+  const { accent, edge, on } = resolveMemberColors(c.key);
+
+  // Dark Starlight background
+  ctx.fillStyle = "#090b16";
+  ctx.fillRect(0, 0, W, H);
+  const glow = ctx.createRadialGradient(130, 70, 10, 130, 70, 320);
+  glow.addColorStop(0, `${accent}44`);
+  glow.addColorStop(1, "transparent");
+  ctx.fillStyle = glow;
+  ctx.fillRect(0, 0, W, H);
+
+  // Glass card frame
+  ctx.fillStyle = "rgba(20, 24, 42, 0.85)";
+  ctx.strokeStyle = edge;
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.roundRect(18, 18, W - 36, H - 36, 18);
+  ctx.fill();
+  ctx.stroke();
+
+  const fontSans = '"Pretendard Variable", Pretendard, system-ui, sans-serif';
+
+  // Header: Rank, Name, Unit, Score, Grade
+  ctx.fillStyle = edge;
+  ctx.font = `800 26px ${fontSans}`;
+  ctx.fillText(c.rankA ? `#${c.rankA}` : "-", 38, 66);
+
+  ctx.fillStyle = "#ffffff";
+  ctx.font = `800 24px ${fontSans}`;
+  ctx.fillText(c.displayName, 96, 65);
+
+  ctx.fillStyle = "#9aa4c4";
+  ctx.font = `600 13px ${fontSans}`;
+  const subUnit = [unitLabel(c.unit), c.status === "graduated" ? "졸업" : null].filter(Boolean).join(" · ");
+  ctx.fillText(subUnit, 96, 86);
+
+  ctx.textAlign = "right";
+  ctx.fillStyle = "#ffffff";
+  ctx.font = `800 32px ${fontSans}`;
+  ctx.fillText(c.rubricTotal === null ? "-" : fmt1(c.rubricTotal), W - 40, 68);
+
+  if (c.grade) {
+    const gw = 44, gh = 22, gx = W - 40 - gw, gy = 76;
+    ctx.fillStyle = accent;
+    ctx.beginPath();
+    ctx.roundRect(gx, gy, gw, gh, 11);
+    ctx.fill();
+    ctx.fillStyle = on;
+    ctx.font = `800 13px ${fontSans}`;
+    ctx.textAlign = "center";
+    ctx.fillText(c.grade, gx + gw / 2, gy + 15.5);
+  }
+  ctx.textAlign = "left";
+
+  // Prior / AI / Blended summary
+  const summaryLine = aiSummaryText(c) ?? `물리 ${fmt1(c.physical)}/55 · 해석 ${fmt1(c.interpretive)}/45`;
+  ctx.fillStyle = "#cbd5f5";
+  ctx.font = `600 12.5px ${fontSans}`;
+  ctx.fillText(summaryLine, 38, 116);
+
+  // 10-axis radar on left
+  const cx = 195, cy = 266, R = 96;
+  const n = RUBRIC_ITEMS.length;
+  const pt = (i, f) => {
+    const a = -Math.PI / 2 + (i * 2 * Math.PI) / n;
+    return [cx + Math.cos(a) * R * f, cy + Math.sin(a) * R * f];
+  };
+  ctx.strokeStyle = "rgba(255,255,255,0.14)";
+  ctx.lineWidth = 1;
+  for (const f of [0.25, 0.5, 0.75, 1]) {
+    ctx.beginPath();
+    RUBRIC_ITEMS.forEach((_, i) => {
+      const [x, y] = pt(i, f);
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    });
+    ctx.closePath();
+    ctx.stroke();
+  }
+  RUBRIC_ITEMS.forEach((it, i) => {
+    const [x, y] = pt(i, 1);
+    ctx.beginPath();
+    ctx.moveTo(cx, cy);
+    ctx.lineTo(x, y);
+    ctx.stroke();
+    const [lx, ly] = pt(i, 1.22);
+    ctx.fillStyle = "#cbd5f5";
+    ctx.font = `600 11px ${fontSans}`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(it.label, lx, ly);
+  });
+  ctx.textAlign = "left";
+  ctx.textBaseline = "alphabetic";
+
+  if (c.rubricItems) {
+    const pts = RUBRIC_ITEMS.map((it, i) => pt(i, Math.max(0, Math.min(1, c.rubricItems[it.key] / it.max))));
+    ctx.beginPath();
+    pts.forEach(([x, y], i) => { if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y); });
+    ctx.closePath();
+    ctx.save();
+    ctx.globalAlpha = 0.28;
+    ctx.fillStyle = accent;
+    ctx.fill();
+    ctx.restore();
+    ctx.strokeStyle = edge;
+    ctx.lineWidth = 2.2;
+    ctx.stroke();
+    ctx.fillStyle = edge;
+    for (const [x, y] of pts) {
+      ctx.beginPath();
+      ctx.arc(x, y, 3.5, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  // Right column metrics
+  const rx = 380;
+  ctx.fillStyle = "#eef2ff";
+  ctx.font = `700 14px ${fontSans}`;
+  ctx.fillText(`물리 ${fmt1(c.physical)} / 55   ·   해석 ${fmt1(c.interpretive)} / 45`, rx, 165);
+
+  ctx.fillStyle = "#9aa4c4";
+  ctx.font = `600 12px ${fontSans}`;
+  RUBRIC_ITEMS.forEach((it, i) => {
+    const col = i < 5 ? 0 : 1;
+    const row = i % 5;
+    const ix = rx + col * 135;
+    const iy = 196 + row * 24;
+    const val = c.rubricItems?.[it.key];
+    ctx.fillStyle = "#9aa4c4";
+    ctx.fillText(it.label, ix, iy);
+    ctx.fillStyle = "#eef2ff";
+    ctx.fillText(val == null ? "-" : `${fmt1(val)}/${it.max}`, ix + 44, iy);
+  });
+
+  const bStr = c.songAvg === null ? "B. 곡 평균 없음 (미채점)" : `B. 곡 평균 ${fmt1(c.songAvg)} (${c.songAvgN}곡)`;
+  ctx.fillStyle = "#eef2ff";
+  ctx.font = `700 13px ${fontSans}`;
+  ctx.fillText(bStr, rx, 336);
+  ctx.fillStyle = "#9aa4c4";
+  ctx.font = `500 12px ${fontSans}`;
+  ctx.fillText(`아카이브 슬롯 합계 ${c.slots.total} · 미채점 ${c.unratedCount}`, rx, 358);
+
+  // Footer
+  ctx.fillStyle = "#9aa4c4";
+  ctx.font = `500 11px ${fontSans}`;
+  ctx.fillText("STELLIVE VOCAL ARCHIVE · 비공식 Gemini AI 평가", 38, H - 34);
+
+  const triggerDownload = (href) => {
+    const a = document.createElement("a");
+    a.href = href;
+    a.download = `${c.key}-scorecard.png`;
+    a.click?.();
+  };
+  if (typeof canvas.toBlob === "function") {
+    canvas.toBlob((blob) => {
+      if (!blob) return;
+      const url = URL.createObjectURL(blob);
+      triggerDownload(url);
+      setTimeout(() => URL.revokeObjectURL?.(url), 1000);
+    }, "image/png");
+  } else if (typeof canvas.toDataURL === "function") {
+    triggerDownload(canvas.toDataURL("image/png"));
+  }
 }
 
 function statIcon(kind) {
@@ -81,6 +289,39 @@ function memberCard(c, openMember) {
     c.songAvg === null
       ? "B. 곡 평균 없음 (미채점)"
       : `B. 곡 평균 ${fmt1(c.songAvg)} (${c.songAvgN}곡)`;
+  const aiText = aiSummaryText(c);
+  const statusEl = h("span", { class: "share-status tiny muted", role: "status", "aria-live": "polite" });
+  const shareBtn = h("button", {
+    type: "button",
+    class: "small-btn share-btn",
+    onclick: async (e) => {
+      e?.stopPropagation?.();
+      const url = buildShareUrl(c.key);
+      if (globalThis.navigator?.share) {
+        try {
+          await globalThis.navigator.share({ title: `${c.displayName} · 스텔라이브 보컬 아카이브`, url });
+          statusEl.textContent = "공유됨";
+          return;
+        } catch (err) {
+          if (err?.name === "AbortError") return;
+        }
+      }
+      try {
+        await globalThis.navigator?.clipboard?.writeText?.(url);
+        statusEl.textContent = "링크 복사됨";
+      } catch {
+        statusEl.textContent = "복사 실패";
+      }
+    },
+  }, "공유");
+  const pngBtn = h("button", {
+    type: "button",
+    class: "small-btn png-btn",
+    onclick: (e) => {
+      e?.stopPropagation?.();
+      exportMemberCardPng(c);
+    },
+  }, "카드 저장");
   return h(
     "article",
     { class: "card member-card", style: `--accent: var(--c-${c.key}); --accent-edge: var(--e-${c.key}); --grade-fg: var(--on-${c.key}, #090b16)` },
@@ -101,7 +342,7 @@ function memberCard(c, openMember) {
         c.grade ? h("span", { class: `grade g-${c.grade.replace("+", "p")}` }, c.grade) : null),
     ),
     h("p", { class: "small" }, h("strong", {}, "A. 루브릭 총점"), ` (Gemini AI 평가) · 물리 ${fmt1(c.physical)}/55 · 해석 ${fmt1(c.interpretive)}/45`),
-    c.aiSongsN > 0 ? h("p", { class: "small muted ai-blended" }, `AI 평가 ${c.aiSongsN}곡 반영`) : null,
+    aiText ? h("p", { class: "small muted ai-blended" }, aiText) : null,
     h("div", { class: "bars" }, bars),
     h("p", { class: "b-line" }, h("strong", {}, bText),
       c.rankB !== null ? [" ", h("span", { class: "badge" }, `B 순위 #${c.rankB}`)] : null),
@@ -113,6 +354,7 @@ function memberCard(c, openMember) {
       h("p", { class: "tiny muted member-card-note" }, "A = 멤버 루브릭(10항목 · Gemini AI 반영), B = 채점된 영상 평균. 비공식 평가."),
       h("span", { class: "member-card-hint", "aria-hidden": "true" }, "노래 모음 보기 →"),
     ),
+    h("div", { class: "card-actions" }, shareBtn, pngBtn, statusEl),
   );
 }
 
@@ -120,7 +362,7 @@ export function renderScorecard(root, opts = {}) {
   const { openMember } = opts ?? {};
   clear(root);
   const d = derived();
-  const totalVideos = Object.keys(state.repo?.videos?.videos ?? {}).length;
+  const totalVideos = state.repo?.videos?.totalCollectedVideos ?? Object.keys(state.repo?.videos?.videos ?? {}).length;
   const listedSongs = d.videoRows.filter((r) => r.listed).length;
   const reviewN = d.reviewQueue.length;
   add(root,
@@ -146,10 +388,18 @@ export function renderScorecard(root, opts = {}) {
   radarMember ??= d.memberCards[0]?.key;
   const sel = h("select", { onchange: (e) => { radarMember = e.target.value; renderScorecard(root, opts); } },
     d.memberCards.map((c) => h("option", { value: c.key, selected: c.key === radarMember }, c.displayName)));
+  const cmpSel = h("select", { "aria-label": "비교 멤버", onchange: (e) => { radarCompare = e.target.value; renderScorecard(root, opts); } },
+    h("option", { value: "", selected: radarCompare === "" }, "비교 안 함"),
+    d.memberCards.map((c) => h("option", { value: c.key, selected: c.key === radarCompare }, c.displayName)));
+  const primaryCard = d.memberCards.find((c) => c.key === radarMember) ?? d.memberCards[0];
+  const compareCard = radarCompare ? (d.memberCards.find((c) => c.key === radarCompare) ?? null) : null;
   const charts = h("section", { class: "charts" },
     h("h2", {}, "차트 ", h("span", { class: "tag" }, "Gemini AI 평가")),
-    h("label", { class: "inline" }, "레이더 멤버 ", sel),
-    radarChart(d.memberCards.find((c) => c.key === radarMember) ?? d.memberCards[0]),
+    h("div", { class: "radar-controls" },
+      h("label", { class: "inline" }, "레이더 멤버 ", sel),
+      h("label", { class: "inline" }, "비교 멤버 ", cmpSel),
+    ),
+    radarChart(primaryCard, compareCard),
     abChart(d.memberCards),
     categoryChart(d.memberCards));
   add(root, charts);

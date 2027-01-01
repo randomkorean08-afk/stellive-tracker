@@ -11,6 +11,7 @@ const states = new Map(); // member -> browser state (kept while switching)
 const statsCache = new WeakMap(); // derived() object -> Map<memberKey, { allListed, collapsed, rows, songs, videos }>
 
 export function selectMember(key) { current = key; }
+export function getSelectedMember() { return current; }
 
 function getStatsByMember(d, members) {
   let cached = statsCache.get(d);
@@ -40,14 +41,15 @@ function groupUnitsByGeneration(units, members) {
   return groups;
 }
 
-export function renderMembers(root) {
+export function renderMembers(root, opts = {}) {
+  const { onMemberChange = null, onSelectVideo = null, initialCategory = undefined, initialVideoId = undefined } = opts ?? {};
   clear(root);
   const d = derived();
   const lock = state.repo?.channels ?? {};
   const units = lock.units ?? [];
   const unitLabel = new Map(units.map((u) => [u.key, u.label]));
   const members = (lock.channels ?? []).filter((c) => c.type === "member");
-  current ??= members[0]?.key ?? null;
+  if (!current || !members.some((m) => m.key === current)) current = members[0]?.key ?? null;
 
   const statsByMember = getStatsByMember(d, members);
 
@@ -70,7 +72,11 @@ export function renderMembers(root) {
                 type: "button",
                 class: `member-btn${isSelected ? " on" : ""}`,
                 "aria-pressed": String(isSelected),
-                onclick: () => { current = m.key; renderMembers(root); },
+                onclick: () => {
+                  current = m.key;
+                  onMemberChange?.(m.key);
+                  renderMembers(root, { onMemberChange, onSelectVideo });
+                },
               }, m.displayName),
               m.status === "graduated" ? h("span", { class: "badge grad" }, "졸업") : null,
             ),
@@ -90,6 +96,9 @@ export function renderMembers(root) {
   const curMember = members.find((m) => m.key === current);
   const curName = memberName(current);
   const curInitial = curName.trim().charAt(0);
+  const breakdownLine = card?.aiSongsN > 0 && card.priorRubricTotal != null && card.aiRubricTotal != null
+    ? `기준 ${fmt1(card.priorRubricTotal)} · AI ${fmt1(card.aiRubricTotal)} (${card.aiSongsN}곡) → 통합 ${fmt1(card.rubricTotal)}`
+    : null;
 
   add(root, h("section", { class: "card member-summary", style: `--accent: var(--c-${current}); --accent-edge: var(--e-${current})` },
     h("div", { class: "member-summary-head" },
@@ -98,6 +107,7 @@ export function renderMembers(root) {
         h("h3", {}, curName,
           curMember?.unit ? h("span", { class: "tag" }, unitLabel.get(curMember.unit) ?? curMember.unit) : null,
           card?.grade ? h("span", { class: "tag accent-tag" }, `루브릭 ${fmt1(card.rubricTotal)} · ${card.grade}`) : null),
+        breakdownLine ? h("p", { class: "tiny muted member-ai-breakdown" }, breakdownLine) : null,
       ),
     ),
     h("div", { class: "summary summary-5" },
@@ -110,9 +120,20 @@ export function renderMembers(root) {
   ));
 
   if (!states.has(current)) states.set(current, newBrowserState(current));
-  renderSongBrowser(root, states.get(current), {
+  const memberState = states.get(current);
+  if (initialCategory !== undefined && initialCategory !== null) memberState.f.category = initialCategory;
+  if (initialVideoId) {
+    if (initialCategory === undefined && memberState.f.category === "official") {
+      const row = d.videoRows.find((r) => r.videoId === initialVideoId);
+      if (row?.category === "stream_song") memberState.f.category = "";
+    }
+    memberState.selectedId = initialVideoId;
+    memberState.playing = false;
+  }
+  renderSongBrowser(root, memberState, {
     fixedMember: current,
     precomputed: statsByMember.get(current),
     note: "이 멤버가 실제로 참여한 곡만 표시합니다. 단체곡은 참여 멤버 명단에 있는 멤버의 창에만 나타납니다.",
+    onSelectVideo,
   });
 }

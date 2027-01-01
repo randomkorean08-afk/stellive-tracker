@@ -7,6 +7,27 @@ import { CATEGORIES } from "../lib/derive.mjs";
 import { CATEGORY_FILTERS, SORT_OPTIONS, filterSongs, sortSongs, formatDateOnly, formatViews } from "../lib/song-search.mjs";
 import { collapseDuplicateClips } from "../lib/clip-dedupe.mjs";
 
+const FAV_KEY = "stellive-tracker:favorites:v1";
+
+function loadFavorites() {
+  try {
+    const raw = globalThis.localStorage?.getItem(FAV_KEY);
+    if (!raw) return new Set();
+    const arr = JSON.parse(raw);
+    return Array.isArray(arr) ? new Set(arr.filter((x) => typeof x === "string")) : new Set();
+  } catch {
+    return new Set();
+  }
+}
+
+function saveFavorites(set) {
+  try {
+    if (typeof localStorage !== "undefined") localStorage.setItem(FAV_KEY, JSON.stringify([...set]));
+  } catch {
+    // ignore storage errors in restricted contexts
+  }
+}
+
 export const memberName = (k) => state.repo?.channels?.channels?.find((c) => c.key === k)?.displayName ?? k;
 const memberAliases = (k) => {
   const c = state.repo?.channels?.channels?.find((x) => x.key === k);
@@ -20,7 +41,7 @@ const isAdmin = () => new URLSearchParams(globalThis.location?.search ?? "").has
 const sortOptions = () => (isAdmin() ? SORT_OPTIONS : SORT_OPTIONS.filter((o) => o.key !== "score"));
 
 /** Per-view state, kept across re-renders. */
-export const newBrowserState = (member = "", category = "") => ({ f: { member, category, query: "", sort: "newest" }, selectedId: null, playing: false, showDups: false });
+export const newBrowserState = (member = "", category = "") => ({ f: { member, category, query: "", sort: "newest" }, selectedId: null, playing: false, showDups: false, favOnly: false });
 const galleryState = newBrowserState("", "official");
 
 /** Open a specific video in the gallery preview (e.g. from another tab). */
@@ -33,12 +54,32 @@ export function openInGallery(id) {
   galleryState.playing = false;
 }
 
+/** Apply URL hash parameters to galleryState safely. */
+export function applyGalleryHash({ member, category, videoId } = {}) {
+  if (member !== undefined) galleryState.f.member = member || "";
+  if (category !== undefined && category !== null && CATEGORY_FILTERS.some((c) => c.key === category)) {
+    galleryState.f.category = category;
+  }
+  if (videoId) {
+    if (state.repo) {
+      const row = derived().videoRows.find((r) => r.videoId === videoId);
+      if (galleryState.f.category === "official" && row?.category === "stream_song") galleryState.f.category = "";
+      if (member === undefined && galleryState.f.member && row && !row.members.includes(galleryState.f.member)) {
+        galleryState.f.member = "";
+      }
+    }
+    galleryState.selectedId = videoId;
+    galleryState.playing = false;
+  }
+}
+
 /**
  * Song browser: preview + filters + card grid. opts.fixedMember locks the member filter (멤버별 보기);
  * group songs then appear only if that member is in the song's members array.
  */
-export function renderSongBrowser(root, st, { fixedMember = null, precomputed = null, note = null } = {}) {
+export function renderSongBrowser(root, st, { fixedMember = null, precomputed = null, note = null, onSelectVideo = null, onFilterChange = null } = {}) {
   const d = derived();
+  const favs = loadFavorites();
   const vids = state.repo?.videos?.videos ?? {};
   const views = {};
   const altTitles = {};
@@ -53,6 +94,8 @@ export function renderSongBrowser(root, st, { fixedMember = null, precomputed = 
   const preview = h("section", { class: "card preview", "aria-live": "polite" });
   const count = h("p", { class: "muted small" });
   const grid = h("div", { class: "gallery" });
+  let currentRows = [];
+  const starOf = new Map();
 
   const metaLine = (r) => {
     const v = formatViews(views[r.videoId]);
@@ -73,9 +116,49 @@ export function renderSongBrowser(root, st, { fixedMember = null, precomputed = 
     const ne = noEvalLabel(r);
     const scoreBadges = ne ? [h("span", { class: "badge muted", title: "단체곡·방송노래는 개별 보컬 평가 대상이 아닙니다 (감상·조회수 정렬용)" }, `${ne} · 평가 제외`)] : [];
     const v = vids[id];
+    const isFav = favs.has(id);
+    const favBtn = h("button", {
+      type: "button",
+      class: `small-btn fav-btn${isFav ? " on" : ""}`,
+      "aria-pressed": String(isFav),
+      onclick: () => {
+        if (favs.has(id)) favs.delete(id);
+        else favs.add(id);
+        saveFavorites(favs);
+        if (st.favOnly) {
+          paintGrid();
+        } else {
+          const nowFav = favs.has(id);
+          favBtn.textContent = nowFav ? "★ 즐겨찾기됨" : "☆ 즐겨찾기";
+          favBtn.setAttribute("aria-pressed", String(nowFav));
+          favBtn.setAttribute("class", `small-btn fav-btn${nowFav ? " on" : ""}`);
+          favBtn.classList?.toggle("on", nowFav);
+          const starEl = starOf.get(id);
+          if (starEl) {
+            starEl.textContent = nowFav ? "★" : "";
+            starEl.setAttribute("class", `fav-star${nowFav ? " on" : ""}`);
+            starEl.classList?.toggle("on", nowFav);
+          }
+        }
+      },
+    }, isFav ? "★ 즐겨찾기됨" : "☆ 즐겨찾기");
+
+    const aiMembers = state.repo?.aiScores?.videos?.[id]?.members;
+    const rationales = aiMembers
+      ? r.members
+          .map((m) => {
+            const txt = aiMembers[m]?.rationale;
+            return typeof txt === "string" && txt.trim() ? { member: m, text: txt.trim() } : null;
+          })
+          .filter(Boolean)
+      : [];
+
     add(preview,
       h("div", { class: `player-wrap${st.playing ? " is-playing" : ""}` }, player),
-      h("h3", { class: "ptitle" }, r.title),
+      h("div", { class: "preview-head" },
+        h("h3", { class: "ptitle" }, r.title),
+        favBtn,
+      ),
       h("div", { class: "chips" }, r.members.map((m) => {
         const c = cardOf.get(m);
         return h("span", { class: "chip", title: c?.rubricTotal != null ? `루브릭 A ${fmt1(c.rubricTotal)} (${c.grade}) · Gemini AI 평가` : null },
@@ -84,6 +167,14 @@ export function renderSongBrowser(root, st, { fixedMember = null, precomputed = 
       h("p", { class: "small muted" }, metaLine(r)),
       v?.manual?.uploader ? h("p", { class: "tiny muted" }, `클립 출처: ${v.manual.uploader}${v.manual.song ? ` · 곡: ${v.manual.song}` : ""}`) : null,
       scoreBadges.length ? h("div", { class: "badges" }, scoreBadges) : null,
+      rationales.length
+        ? h("details", { class: "rationale-box" },
+            h("summary", {}, "Gemini AI 보컬 감상평"),
+            rationales.map((item) => h("p", { class: "rationale-item small" },
+              h("strong", {}, memberName(item.member)),
+              " · ",
+              item.text)))
+        : null,
       h("p", { class: "small" }, h("a", { href: `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`, target: "_blank", rel: "noopener" }, "YouTube에서 보기 ↗")),
     );
   }
@@ -94,6 +185,7 @@ export function renderSongBrowser(root, st, { fixedMember = null, precomputed = 
     paintPreview();
     for (const el of grid.children) el.classList?.toggle("on", el.dataset?.id === id);
     preview.scrollIntoView?.({ behavior: "smooth", block: "nearest" });
+    onSelectVideo?.(id, st);
   }
 
   function cardBadges(r) {
@@ -106,22 +198,45 @@ export function renderSongBrowser(root, st, { fixedMember = null, precomputed = 
     return out;
   }
 
+  const pickRandom = () => {
+    if (!currentRows.length) return;
+    const pool = currentRows.length > 1
+      ? currentRows.filter((r) => r.videoId !== st.selectedId)
+      : currentRows;
+    const picked = pool[Math.floor(Math.random() * pool.length)];
+    if (picked) select(picked.videoId);
+  };
+  const randomBtn = h("button", { type: "button", class: "small-btn random-btn", onclick: pickRandom }, "🎲 랜덤 곡");
+
   function paintGrid() {
     if (!isAdmin() && st.f.sort === "score") st.f.sort = "newest";
-    const usePre = precomputed && st.f.category === "" && st.f.query === "";
-    const filtered = usePre ? precomputed.allListed : filterSongs(d.videoRows, { ...st.f, altTitles });
+    const usePre = precomputed && st.f.category === "" && st.f.query === "" && !st.favOnly;
+    const baseFiltered = usePre ? precomputed.allListed : filterSongs(d.videoRows, { ...st.f, altTitles });
+    const filtered = st.favOnly ? baseFiltered.filter((r) => favs.has(r.videoId)) : baseFiltered;
     const { rows: collapsed, hidden } = usePre ? precomputed.collapsed : collapseDuplicateClips(filtered, { views, aliasesOf: memberAliases });
     const rows = sortSongs(st.showDups ? filtered : collapsed, st.f.sort, views);
+    currentRows = rows;
+    randomBtn.disabled = rows.length === 0;
     count.textContent = `노래 영상 ${rows.length}곡${hidden.size ? ` · 같은 무대 중복 클립 ${hidden.size}개 ${st.showDups ? "포함" : "접음"}` : ""}`;
     clear(grid);
-    if (!rows.length) { add(grid, h("p", { class: "muted" }, "조건에 맞는 노래 영상이 없습니다.")); return; }
+    starOf.clear();
+    if (!rows.length) {
+      add(grid, h("p", { class: "muted" }, "조건에 맞는 노래 영상이 없습니다."));
+      clear(preview);
+      add(preview, h("p", { class: "muted" }, "조건에 맞는 노래 영상이 없습니다. 필터를 변경해 보세요."));
+      return;
+    }
     if (!st.selectedId || !rows.some((r) => r.videoId === st.selectedId)) { st.selectedId = rows[0].videoId; st.playing = false; }
     add(grid, rows.map((r) => {
       const badges = cardBadges(r);
+      const isFav = favs.has(r.videoId);
+      const starEl = h("span", { class: `fav-star${isFav ? " on" : ""}`, "aria-hidden": "true" }, isFav ? "★" : null);
+      starOf.set(r.videoId, starEl);
       return h("button", { type: "button", class: `gcard${r.videoId === st.selectedId ? " on" : ""}`, "data-id": r.videoId, onclick: () => select(r.videoId) },
         h("span", { class: "gthumb-wrap" },
           h("img", { class: "gthumb", loading: "lazy", alt: "", src: thumb(r.videoId, "mqdefault") }),
           h("span", { class: "gplay", "aria-hidden": "true" }, "▶"),
+          starEl,
         ),
         h("span", { class: "gtitle" }, r.title),
         h("span", { class: "gmembers small" }, r.members.map(memberName).join(", ")),
@@ -134,30 +249,36 @@ export function renderSongBrowser(root, st, { fixedMember = null, precomputed = 
 
   const controls = h("div", { class: "filters" },
     fixedMember ? null : h("label", {}, "멤버 ",
-      h("select", { "aria-label": "멤버", onchange: (e) => { st.f.member = e.target.value; paintGrid(); } },
+      h("select", { "aria-label": "멤버", onchange: (e) => { st.f.member = e.target.value; paintGrid(); onFilterChange?.(st); } },
         h("option", { value: "", selected: st.f.member === "" }, "전체"),
         d.memberCards.map((c) => h("option", { value: c.key, selected: st.f.member === c.key }, c.displayName)))),
     h("label", {}, "카테고리 ",
-      h("select", { "aria-label": "카테고리", onchange: (e) => { st.f.category = e.target.value; paintGrid(); } },
+      h("select", { "aria-label": "카테고리", onchange: (e) => { st.f.category = e.target.value; paintGrid(); onFilterChange?.(st); } },
         CATEGORY_FILTERS.map((c) => h("option", { value: c.key, selected: st.f.category === c.key }, c.label)))),
     h("label", {}, "정렬 ",
-      h("select", { "aria-label": "정렬", onchange: (e) => { st.f.sort = e.target.value; paintGrid(); } },
+      h("select", { "aria-label": "정렬", onchange: (e) => { st.f.sort = e.target.value; paintGrid(); onFilterChange?.(st); } },
         sortOptions().map((o) => h("option", { value: o.key, selected: st.f.sort === o.key }, o.label)))),
     h("label", {}, "곡 검색 ",
       h("input", { type: "search", value: st.f.query, placeholder: "곡명 입력…", "aria-label": "곡 검색",
-        oninput: (e) => { st.f.query = e.target.value; paintGrid(); } })),
+        oninput: (e) => { st.f.query = e.target.value; paintGrid(); onFilterChange?.(st); } })),
     h("label", {},
-      h("input", { type: "checkbox", checked: st.showDups, onchange: (e) => { st.showDups = e.target.checked; paintGrid(); } }),
+      h("input", { type: "checkbox", checked: st.showDups, onchange: (e) => { st.showDups = e.target.checked; paintGrid(); onFilterChange?.(st); } }),
       " 중복 클립 모두 보기"),
+    h("label", {},
+      h("input", { type: "checkbox", checked: st.favOnly, "aria-label": "즐겨찾기만", onchange: (e) => { st.favOnly = e.target.checked; paintGrid(); onFilterChange?.(st); } }),
+      " ★ 즐겨찾기만"),
+    randomBtn,
   );
 
   add(root, preview, controls, count, grid, note ? h("p", { class: "tiny muted" }, note) : null);
   paintGrid();
 }
 
-export function renderGallery(root) {
+export function renderGallery(root, opts = {}) {
   clear(root);
   renderSongBrowser(root, galleryState, {
     note: "기본으로 정식 투고만(개인커버·협동커버·오리지널·3D/라이브)을 표시하며, 카테고리에서 전체나 방송노래(방송에서 부른 노래 클립)를 선택할 수 있습니다. 쇼츠·잡담 클립·방송 다시보기·제외/검토 대기 영상은 나오지 않습니다. 같은 멤버가 같은 곡을 3일 이내에 부른 방송노래 클립이 여러 개면 조회수가 가장 높은 1개만 보입니다.",
+    onSelectVideo: opts?.onSelectVideo,
+    onFilterChange: opts?.onFilterChange,
   });
 }
