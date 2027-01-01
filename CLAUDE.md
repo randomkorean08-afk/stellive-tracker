@@ -12,7 +12,7 @@
 2. The specialist reports to the lead via `reports/vocal/*.md` in its sandbox. Nothing from the sandbox is copied
    into this project except what the lead reviews.
 3. The specialist never writes, deletes or migrates anything in `data/`.
-4. Every change to the app is reviewed by the lead (diff + `npm test` green, currently 152/152).
+4. Every change to the app is reviewed by the lead (diff + `npm test` green, all tests passing).
 5. Protected data — never modify without explicit user approval:
    `data/ratings.json`, `data/overrides.json`, `data/channels-lock.json`, `data/playlists.json`, `data/baseline/**`, `tests/fixtures/**`.
    The 604-track figure lives in `data/baseline/baseline-2026-11-17.json` (member-slot count, read-only reference).

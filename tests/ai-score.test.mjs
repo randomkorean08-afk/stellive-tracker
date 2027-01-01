@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
   PROMPT_VERSION,
+  isAiScoreEligible,
   buildScoringRequest,
   parseScoringResponse,
   blendRubric,
@@ -342,11 +343,12 @@ test("pickScoreTargets: eligibility, priority, scoreSince cutoff, and promptVers
   aiDoc.videos.done1aaaaaa.members = { "akane-lize": { items: sampleItems(8) } };
   aiDoc.videos.imp1aaaaaaa.members = { "akane-lize": { items: sampleItems(8) } };
 
+  assert.equal(isAiScoreEligible(vDoc.videos.streamNewaa), false, "stream_song is never AI-eligible");
   const targets = pickScoreTargets(vDoc, ovDoc, channels, aiDoc);
   assert.deepEqual(
     targets.map((t) => t.videoId),
-    ["duetOldaaaa", "soloNewaaaa", "botV2aaaaaa", "stale1aaaaa", "staleSkipaa", "streamNewaa"],
-    "counted fewest-scored-member-first (duetOldaaaa brings in 0-scored shirayuki-hina), then stream_song; respects scoreSince, promptVersion, import-v1, group, excluded, review, deleted/private",
+    ["duetOldaaaa", "soloNewaaaa", "botV2aaaaaa", "stale1aaaaa", "staleSkipaa"],
+    "counted fewest-scored-member-first (duetOldaaaa brings in 0-scored shirayuki-hina); excludes stream_song; respects scoreSince, promptVersion, import-v1, group, excluded, review, deleted/private",
   );
   assert.equal(targets.find((t) => t.videoId === "duetOldaaaa").members[1].displayName, "시라유키 히나");
   assert.equal(pickScoreTargets(vDoc, ovDoc, channels, aiDoc, { limit: 2 }).length, 2);
@@ -393,7 +395,7 @@ test("deriveAll: absent aiScores is byte-identical; provided aiScores blends eli
   }
 
   // Pick a real eligible solo video for ayatsuno-yuni and a group song (STAR TRAIL)
-  const yuniRow = withoutAi.videoRows.find((r) => r.listed && !r.groupSong && r.members.length === 1 && r.members[0] === "ayatsuno-yuni" && r.status !== "deleted" && r.status !== "private");
+  const yuniRow = withoutAi.videoRows.find((r) => r.counted && !r.groupSong && r.members.length === 1 && r.members[0] === "ayatsuno-yuni" && r.status !== "deleted" && r.status !== "private");
   assert.ok(yuniRow, "real repo has an eligible song for yuni");
   const aiScores = {
     schemaVersion: 1,
@@ -430,7 +432,7 @@ test("deriveAll: absent aiScores is byte-identical; provided aiScores blends eli
   assert.equal(withAi.memberCards.find((c) => c.key === "tokino-meri").aiSongsN, 0, "excluded video ignored");
 
   // Precision test: blended items with repeating decimals (e.g. 1/6) must sum accurately without 0.1-per-item rounding drift
-  const lizeRow = withoutAi.videoRows.find((r) => r.listed && !r.groupSong && r.members.length === 1 && r.members[0] === "akane-lize" && r.status !== "deleted");
+  const lizeRow = withoutAi.videoRows.find((r) => r.counted && !r.groupSong && r.members.length === 1 && r.members[0] === "akane-lize" && r.status !== "deleted");
   const fractionalSong = { vocalization: 14.5, pitch: 9.8, rhythm: 9.8, range: 10.0, volume: 9.6, tone: 9.6, technique: 9.5, expression: 9.6, breath: 9.4, live: 5.0 };
   const fracAi = {
     schemaVersion: 1,
@@ -483,7 +485,7 @@ test("UI: scorecard shows 'AI 평가 N곡 반영', disclaimer updated, and galle
   const { renderGallery } = await import("../app/gallery.js");
 
   const d0 = deriveAll({ channels, videos, overrides, ratings, baseline });
-  const lizeSong = d0.videoRows.find((r) => r.listed && !r.groupSong && r.members.includes("akane-lize") && r.status !== "deleted");
+  const lizeSong = d0.videoRows.find((r) => r.counted && !r.groupSong && r.members.includes("akane-lize") && r.status !== "deleted");
   state.repo = {
     channels,
     videos,
@@ -698,7 +700,7 @@ test("pickScoreTargets: member-first greedy round-robin balancing, duet incremen
       cMid1aaaaaa: mk("cMid1aaaaaa", "original", ["mC"], "2026-12-05"),
       duetBCaaaaa: mk("duetBCaaaaa", "collab_cover", ["mB", "mC"], "2026-12-02"),
       bOld2aaaaaa: mk("bOld2aaaaaa", "solo_cover", ["mB"], "2026-11-20"),
-      // Unscored stream_song for 0-count member mD -> still stays after ALL tier-0 counted songs!
+      // Unscored stream_song for 0-count member mD -> excluded (stream_song is never AI-scored)
       dStreamaaaa: mk("dStreamaaaa", "stream_song", ["mD"], "2026-12-20"),
     },
   };
@@ -719,12 +721,11 @@ test("pickScoreTargets: member-first greedy round-robin balancing, duet incremen
   // 1. min=0: duetBCaaaaa (2026-12-02) vs bOld1aaaaaa (2026-12-01) vs bOld2aaaaaa (2026-11-20) -> duetBCaaaaa! Counts -> mB=1, mC=2
   // 2. min=1: bOld1aaaaaa (mB=1, 2026-12-01) vs bOld2aaaaaa (mB=1, 2026-11-20) -> bOld1aaaaaa! Counts -> mB=2
   // 3. min=2: all remaining tier-0 have min=2 (mA=2, mB=2, mC=2) -> newest first: aNew1aaaaaa (12-10), cMid1aaaaaa (12-05), bOld2aaaaaa (11-20)
-  // Tier 1:
-  // 6. dStreamaaaa
+  // stream_song (dStreamaaaa) is excluded.
   const allTargets = pickScoreTargets(vDoc, {}, lockDoc, aiDoc);
   assert.deepEqual(
     allTargets.map((t) => t.videoId),
-    ["duetBCaaaaa", "bOld1aaaaaa", "aNew1aaaaaa", "cMid1aaaaaa", "bOld2aaaaaa", "dStreamaaaa"],
+    ["duetBCaaaaa", "bOld1aaaaaa", "aNew1aaaaaa", "cMid1aaaaaa", "bOld2aaaaaa"],
   );
   assert.deepEqual(
     pickScoreTargets(vDoc, {}, lockDoc, aiDoc, { limit: 3 }).map((t) => t.videoId),
@@ -765,4 +766,80 @@ test("pickScoreTargets & serializeAiScoresDoc: live_special not_singing re-queue
   assert.equal(serialized.videos.liveRetryaa.retriedWindow, undefined);
   assert.equal(serialized.videos.liveDoneaaa.retriedWindow, true);
   assert.equal(serialized.videos.soloSkipaaa.retriedWindow, undefined);
+});
+
+test("deriveAll: ignores stream_song entries in aiScores and filters mismatched promptVersion", () => {
+  const baseArgs = { channels, videos, overrides, ratings, baseline };
+  const withoutAi = deriveAll(baseArgs);
+
+  // 1) stream_song entry present in aiScores MUST be ignored in A-rubric blending
+  const streamRow = withoutAi.videoRows.find(
+    (r) => r.listed && !r.counted && !r.groupSong && r.members.length === 1 && r.status !== "deleted" && r.status !== "private",
+  );
+  assert.ok(streamRow, "real repo has a listed solo stream_song");
+  const streamMember = streamRow.members[0];
+  const streamOnlyAi = deriveAll({
+    ...baseArgs,
+    aiScores: {
+      schemaVersion: 1,
+      promptVersion: PROMPT_VERSION,
+      videos: {
+        [streamRow.videoId]: {
+          scoredAt: "2026-12-01T00:00:00Z",
+          model: "gemini-2.5-flash",
+          promptVersion: PROMPT_VERSION,
+          members: { [streamMember]: { items: sampleItems(1.0), confidence: "high" } },
+        },
+      },
+    },
+  });
+  const cardBefore = withoutAi.memberCards.find((c) => c.key === streamMember);
+  const cardStream = streamOnlyAi.memberCards.find((c) => c.key === streamMember);
+  assert.equal(cardStream.aiSongsN, 0, "stream_song must not increment aiSongsN");
+  assert.equal(cardStream.rubricTotal, cardBefore.rubricTotal, "stream_song must not change rubricTotal");
+
+  // 2) promptVersion filtering: when top-level aiScores.promptVersion is set, only matching version or import-v1 are included
+  const countedRows = withoutAi.videoRows.filter(
+    (r) => r.counted && !r.groupSong && r.members.length === 1 && r.members[0] === "akane-lize" && r.status !== "deleted" && r.status !== "private",
+  );
+  assert.ok(countedRows.length >= 4, "at least 4 counted solo songs for akane-lize");
+  const [rMatch, rOldVideo, rOldMember, rImport] = countedRows;
+  const versionedAi = {
+    schemaVersion: 1,
+    promptVersion: 3,
+    videos: {
+      [rMatch.videoId]: {
+        scoredAt: "2026-12-01T00:00:00Z",
+        model: "gemini-2.5-flash",
+        promptVersion: 3,
+        members: { "akane-lize": { items: sampleItems(9.0), confidence: "high" } },
+      },
+      [rOldVideo.videoId]: {
+        scoredAt: "2026-11-28T00:00:00Z",
+        model: "gemini-flash-latest",
+        promptVersion: 2,
+        members: { "akane-lize": { items: sampleItems(1.0), confidence: "high" } },
+      },
+      [rOldMember.videoId]: {
+        scoredAt: "2026-12-01T00:00:00Z",
+        model: "gemini-2.5-flash",
+        promptVersion: 3,
+        members: { "akane-lize": { items: sampleItems(1.0), confidence: "high", promptVersion: 2 } },
+      },
+      [rImport.videoId]: {
+        scoredAt: "2026-11-28T00:00:00Z",
+        model: "external-import",
+        promptVersion: "import-v1",
+        members: { "akane-lize": { items: sampleItems(9.0), confidence: "high" } },
+      },
+    },
+  };
+  const dVersioned = deriveAll({ ...baseArgs, aiScores: versionedAi });
+  const lizeVersioned = dVersioned.memberCards.find((c) => c.key === "akane-lize");
+  assert.equal(lizeVersioned.aiSongsN, 2, "keeps promptVersion 3 and import-v1 only; excludes mismatched v2 entries");
+
+  // When top-level promptVersion is absent/null (minimal mock), all valid counted entries remain accepted
+  const { promptVersion: _omitted, ...mockAiNoTopVersion } = versionedAi;
+  const dMock = deriveAll({ ...baseArgs, aiScores: mockAiNoTopVersion });
+  assert.equal(dMock.memberCards.find((c) => c.key === "akane-lize").aiSongsN, 4);
 });

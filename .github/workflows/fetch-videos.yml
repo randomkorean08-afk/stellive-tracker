@@ -53,13 +53,24 @@ jobs:
           node scripts/fetch-videos.mjs $ARGS
 
       - name: Score songs
+        id: score
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
           GEMINI_FALLBACK_MODEL: ${{ vars.GEMINI_FALLBACK_MODEL }}
           SCORE_LIMIT: ${{ github.event.inputs.score_limit || '15' }}
         run: node scripts/score-songs.mjs
+
+      - name: Warn on score-songs failure
+        if: steps.score.outcome == 'failure'
+        run: |
+          echo "::warning::score-songs.mjs failed — inspect the Score songs step logs"
+          {
+            echo "### ⚠️ score-songs failed"
+            echo ""
+            echo "score-songs.mjs failed — inspect the **Score songs** step logs."
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Build public catalog
         run: |

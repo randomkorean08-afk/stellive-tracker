@@ -151,13 +151,18 @@ test("dryRun and overwrite behavior: existing entries preserved unless --overwri
   );
 });
 
-test("importer rejects ineligible videos (group songs, non-music, excluded) and preserves bot provenance on duet second-member import", () => {
+test("importer rejects ineligible videos (group songs, non-music, stream_song, excluded) and preserves bot provenance on duet second-member import", () => {
   const nonMusicId = Object.keys(videos.videos).find((id) => videos.videos[id].auto?.category === "non_music");
+  const streamRow = deriveAll({ channels: lock, videos, overrides, ratings, baseline }).videoRows.find(
+    (r) => r.listed && !r.counted && !r.groupSong && r.members.length >= 1,
+  );
+  assert.ok(streamRow, "repo has a stream_song row");
   const groupId = "v094-E3Pmtk"; // 9-member STAR TRAIL
   const resIneligible = importAiScores({
     records: [
       sampleRow(groupId, "akane-lize", 9.0),
       sampleRow(nonMusicId, videos.videos[nonMusicId].auto.members[0] ?? "akane-lize", 9.0),
+      sampleRow(streamRow.videoId, streamRow.members[0], 9.0),
     ],
     videos,
     overrides,
@@ -167,11 +172,11 @@ test("importer rejects ineligible videos (group songs, non-music, excluded) and 
     warn: () => {},
   });
   assert.equal(resIneligible.imported, 0);
-  assert.deepEqual(resIneligible.rejected.map((r) => r.reason), ["not_eligible", "not_eligible"]);
+  assert.deepEqual(resIneligible.rejected.map((r) => r.reason), ["not_eligible", "not_eligible", "not_eligible"]);
 
   // Duet video where bot already scored member 1; importing member 2 keeps bot video & member 1 provenance
   const duetRow = deriveAll({ channels: lock, videos, overrides, ratings, baseline }).videoRows.find(
-    (r) => r.listed && r.members.length === 2 && r.status !== "deleted" && r.status !== "private",
+    (r) => r.counted && r.members.length === 2 && r.status !== "deleted" && r.status !== "private",
   );
   assert.ok(duetRow, "repo has an eligible duet song");
   const [m1, m2] = duetRow.members;

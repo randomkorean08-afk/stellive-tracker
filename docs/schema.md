@@ -1,6 +1,6 @@
 # 데이터 계약 (0단계 확정본 v1)
 
-> 모든 점수는 **큐레이터 개인 평가(Personal Curated Ratings)** 이며 공식 평가가 아니다.
+> 모든 루브릭 점수(`2026-11-17` 기준선 및 곡별 Gemini 평가)는 **AI 기반 보컬 평가(AI-based evaluations)** 이며, 사람(큐레이터) 개인 평가나 공식 평가가 아니다.
 > 이 문서가 Sonnet(수집)·Antigravity(UI)·Opus(검수) 공통 기준이다. 변경 시 `schemaVersion`을 올린다.
 
 ## 0. 저장소 구조와 파일 소유권
@@ -104,7 +104,7 @@ needsReview = video.auto.reviewRequired && override.reviewed !== true
   "schemaVersion": 1,
   "disclaimer": "모든 점수는 큐레이터 개인 평가이며 공식 평가가 아닙니다.",
   "exportedAt": "2026-11-20T10:00:00+09:00",
-  "memberRubric": {                       // A: 멤버 10항목 루브릭 (직접 평가)
+  "memberRubric": {                       // A: 멤버 10항목 루브릭 (2026-11-17 AI 기반 기준 평가)
     "akane-lize": {
       "items": { "vocalization": 14.3, "pitch": 9.5, "rhythm": 9.5, "range": 9.7, "volume": 9.3,
                  "tone": 9.9, "technique": 9.8, "expression": 9.9, "breath": 9.1, "live": 4.8 },
@@ -252,12 +252,13 @@ contribution(m, v)     = memberVideoScore(m, v) ?? songScore(v)          // 둘 
 - 선택: `--backfill` + `YOUTUBE_API_KEY`(playlistItems, 1유닛/50개)로 과거 전체 수집. 기본 비활성.
 - 주기: 3시간마다(`17 */3 * * *`, 정각 혼잡 회피). 변경이 있을 때만 커밋.
 
-## 부록: 조회수 필드 (2026-11-22)
+## 부록: 조회수·영상 길이 필드 (2026-11-22, durationSec 추가)
 
-- `videos.<id>.viewCount` (number, 선택): YouTube `videos.list` `statistics.viewCount`. 영상 1개의 원시 값이며 집계값이 아니다.
+- `videos.<id>.viewCount` (number, 선택): YouTube `videos.list?part=statistics,contentDetails`의 `statistics.viewCount`. 영상 1개의 원시 값이며 집계값이 아니다.
 - `videos.<id>.viewCountAt` (ISO 시각, 선택): 마지막 조회수 갱신 시각.
-- 수집: `YOUTUBE_API_KEY`가 있을 때 노출되는 모든 노래 영상(정식 음악·단체곡·방송노래, override 우선)을 매시간 실행마다 갱신한다(55분 쿨타임, `--force-views`·수동 실행은 즉시 전체; 50개당 1 quota). `--no-views`로 끔, `--views-limit N`으로 상한 조정.
-- 표시 전용: 점수·순위 계산(`lib/derive.mjs`)에는 쓰지 않는다.
+- `videos.<id>.durationSec` (number, 선택): 같은 `videos.list?part=statistics,contentDetails` 응답의 `contentDetails.duration`(ISO-8601)을 `parseIsoDuration()`으로 초 단위 정수로 변환해 저장한다(추가 API quota 없음). `buildPublicCatalog()`도 `durationSec`가 숫자면 공개 카탈로그에 보존한다.
+- 수집: `YOUTUBE_API_KEY`가 있을 때 노출되는 모든 노래 영상(정식 음악·단체곡·방송노래, override 우선)을 매시간 실행마다 갱신한다(45분 쿨타임, `--force-views`·수동 실행은 즉시 전체; 50개당 1 quota). `--no-views`로 끔, `--views-limit N`으로 상한 조정.
+- 표시 전용: 점수·순위 계산(`lib/derive.mjs`)에는 쓰지 않는다(AI 채점 시 장시간 영상 600초 윈도우 판정에만 활용).
 
 ## 부록: 수집 파이프라인 범위 (2026-11-22)
 
@@ -273,7 +274,7 @@ contribution(m, v)     = memberVideoScore(m, v) ?? songScore(v)          // 둘 
 
 ## 부록: 방송노래 (stream_song, 2026-11-22)
 
-- 방송에서 부른 노래 컷·클립. 목록·검색·미리보기에는 노출(`listed`)하지만 슬롯·고유 영상 수·B 평가에는 넣지 않는다(`counted: false`).
+- 방송에서 부른 노래 컷·클립. 목록·검색·미리보기에는 노출(`listed`)하지만 슬롯·고유 영상 수·B 평가·AI 채점(`pickScoreTargets`)·A 루브릭 블렌딩(`deriveAll`)에는 넣지 않는다(`counted: false`).
 - 자동 분류: 강한 키워드(노래방송·가창·열창·sing·노래 클립 등) → R45 자동. 약한 키워드(노래·歌·부른·불러) → R46 후보 + `stream_song_weak` 검토 대기(관리자 승인 후 노출). 노래방송 풀 VOD는 계속 `excluded_stream`(D4).
 - R25(클립+노래 맥락, 노래방송 컷·하이라이트) → `stream_song` (픽스처 T07 변경 사용자 승인 2026-11-22).
 - 수동 추가: `node scripts/add-clip.mjs <URL|ID> --members <키|이름>[,...] [--song 곡명]`. 어느 채널이든 가능하며 `source: "manual"`로 저장되고 재분류하지 않는다. 쇼츠는 거부한다.
@@ -307,9 +308,10 @@ contribution(m, v)     = memberVideoScore(m, v) ?? songScore(v)          // 둘 
 
 ## 부록: Gemini AI 곡별 평가 및 점진 반영 (`data/ai-scores.json`)
 
+- **평가 성격**: `2026-11-17` 기준선 루브릭(`baseline-2026-11-17`)과 곡별 Gemini 평가는 모두 **AI 기반 평가**(사람의 개인 평가가 아님)이다.
 - **파일 소유권**: `data/ai-scores.json`은 봇(`scripts/score-songs.mjs`)과 일괄 가져오기(`scripts/import-ai-scores.mjs`)가 소유한다. 병합 시 기존 항목은 삭제하지 않는다.
-- **모델 설정**: 기본 모델은 `"gemini-flash-latest"`이며, GitHub Actions 저장소 변수 `vars.GEMINI_MODEL`(예: `gemini-2.5-flash`)로 특정 안정 버전을 고정(pin)할 수 있다.
-- **대상 영상 (`pickScoreTargets`)**: 유효 상태(`deleted`/`private` 아님), `exclude !== true`, `needsReview !== true`, 유효 카테고리가 `solo_cover` · `collab_cover` · `live_special` · `original` · `stream_song`이고 유효 멤버 수가 `1–2`명인 곡(단체곡 ≥ 3명 제외). 정식 집계 곡(`solo_cover` · `collab_cover` · `live_special` · `original`)을 `stream_song`보다 먼저 선택하며, 각 계층 내에서는 유효 미스킵 곡 중 현재 버전(`PROMPT_VERSION` 또는 `"import-v1"`) 채점 곡 수가 가장 적은 멤버의 곡부터 탐욕적 라운드 로빈(greedy round-robin)으로 정렬한다(동률 시 `publishedAt DESC`, `videoId ASC`).
+- **모델 설정**: 워크플로(`.github/workflows/fetch-videos.yml`)에서는 `vars.GEMINI_MODEL`이 비어 있을 때 기본 모델을 `"gemini-2.5-flash"`로 고정하며(`score-songs.mjs` 단독 실행 기본값 `"gemini-flash-latest"`), 저장소 변수 `vars.GEMINI_MODEL`로 변경할 수 있다.
+- **대상 영상 (`pickScoreTargets`)**: 유효 상태(`deleted`/`private` 아님), `exclude !== true`, `needsReview !== true`, 유효 카테고리가 정식 집계 곡(`COUNTED_CATEGORIES`: `solo_cover` · `collab_cover` · `live_special` · `original`)이고 유효 멤버 수가 `1–2`명인 곡만 대상이다(`stream_song` 및 단체곡 ≥ 3명 제외). 유효 미스킵 곡 중 현재 버전(`PROMPT_VERSION` 또는 `"import-v1"`) 채점 곡 수가 가장 적은 멤버의 곡부터 탐욕적 라운드 로빈(greedy round-robin)으로 정렬한다(동률 시 `publishedAt DESC`, `videoId ASC`).
 - **`scoreSince` 컷오프**: `scripts/score-songs.mjs`는 `videos.json`의 `firstSeenAt`이 `ai-scores.json`의 `scoreSince`(초기값 `"2026-11-28T00:00:00Z"`)보다 엄격히 이후(`>`)인 신규 곡만 Gemini API로 채점한다. 기존 곡은 `scripts/import-ai-scores.mjs`로 외부 채점 결과를 가져온다.
 - **일일 영상 길이 예산**: `usage["YYYY-MM-DD"]` (UTC 기준, 최근 7일만 유지)에 `{ seconds, requests }`를 누적한다. 장시간 영상(`durationSec > 720` 또는 `live_special`이면서 길이 미상)은 `0s–600s` 구간만 전송하고 600초로 계산하며, 그 외에는 `durationSec`(미상 시 600초 가정)을 사용한다. `SCORE_DAILY_SECONDS`(기본 `25200` = 7시간)을 넘기면 요청 전 중단한다.
 
@@ -347,7 +349,8 @@ contribution(m, v)     = memberVideoScore(m, v) ?? songScore(v)          // 둘 
 }
 ```
 
-- **점진 반영 (`lib/derive.mjs`)**: `aiScores`가 주어지면 현재 유효 대상 곡의 멤버별 10항목 점수를 경험적 스케일 보정 후 기존 기준 루브릭(`prior = ratings.json memberRubric[member].items`)과 가중치 `K = 5`로 결합한다.
+- **점진 반영 (`lib/derive.mjs`)**: `aiScores`가 주어지면 `counted` 상태인 유효 대상 곡(`stream_song`·단체곡·삭제/비공개·제외·검토대기 제외)의 멤버별 10항목 점수를 경험적 스케일 보정 후 기존 기준 루브릭(`prior = ratings.json memberRubric[member].items`)과 가중치 `K = 5`로 결합한다.
+  - **`promptVersion` 혼용 방지**: 최상위 `aiScores.promptVersion`이 설정(`!== null`)되어 있으면 각 멤버 항목의 유효 버전(`memberEntry.promptVersion ?? videoEntry.promptVersion`)이 `aiScores.promptVersion` 또는 `"import-v1"`과 일치할 때만 반영한다(`aiScores.promptVersion`이 없는 최소 테스트 목에서는 기존처럼 모두 허용).
   - **경험적 스케일 보정 (`computeAiCalibration`)**: 유효한 10항목 `memberRubric` prior가 있고 유효 AI 채점 곡이 `≥ 5`곡(`MIN_CALIBRATION_SONGS`)인 중첩 멤버가 `≥ 5`명(`MIN_CALIBRATION_MEMBERS`) 모이면 활성화된다(미달 또는 표준편차 0이면 `null`, 보정 미적용).
     - 중첩 멤버들의 prior 총점 모표준편차(`priorStd`)와 중첩 멤버별 개별 AI 곡 총점들의 모표준편차(`aiSongStd`)로 균일 스케일 `scale = clamp(priorStd / aiSongStd, 1.0, 3.0)`(`MAX_CALIBRATION_SCALE = 3.0`)을 계산한다.
     - 항목별로 중첩 멤버 균등 가중 평균 `priorMean[item]`과 `aiMean[item]`(각 멤버의 raw AI 평균의 중첩 멤버 평균)을 구한다.

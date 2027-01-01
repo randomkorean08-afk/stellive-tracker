@@ -1,7 +1,7 @@
 // View counts: collection helpers (collector) + Korean formatting and sorting (song search).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { parseVideoStats, pickViewTargets, applyViewCounts, VIEW_REFRESH_HOURS } from "../lib/collector.mjs";
+import { parseVideoStats, parseIsoDuration, parseVideoDetails, pickViewTargets, applyViewCounts, applyVideoDetails, VIEW_REFRESH_HOURS } from "../lib/collector.mjs";
 import { formatViews, sortSongs } from "../lib/song-search.mjs";
 
 const NOW = "2026-11-22T00:00:00Z";
@@ -79,4 +79,51 @@ test("applyViewCounts: sets viewCount + viewCountAt, leaves others untouched", (
   assert.equal(out.b, videos.b);
   assert.ok(!("zz" in out));
   assert.ok(!("viewCount" in videos.a), "input not mutated");
+});
+
+test("parseIsoDuration: parses YouTube ISO-8601 durations and returns null on invalid/missing", () => {
+  assert.equal(parseIsoDuration("PT3M45S"), 225);
+  assert.equal(parseIsoDuration("PT1H2M3S"), 3723);
+  assert.equal(parseIsoDuration("P1DT2H"), 93600);
+  assert.equal(parseIsoDuration("PT0S"), 0);
+  assert.equal(parseIsoDuration("P2D"), 172800);
+  assert.equal(parseIsoDuration("PT10M"), 600);
+
+  for (const bad of [null, undefined, "", " ", "P", "PT", "P1DT", "invalid", "123", "-PT5S", 120]) {
+    assert.equal(parseIsoDuration(bad), null, `expected null for ${String(bad)}`);
+  }
+});
+
+test("parseVideoDetails: parses viewCounts and durations independently from videos.list", () => {
+  const j = {
+    items: [
+      { id: "R_B4tmy2DVA", statistics: { viewCount: "16000000" }, contentDetails: { duration: "PT3M45S" } },
+      { id: "CyOAmEihVHs", statistics: {}, contentDetails: { duration: "PT1H2M3S" } },
+      { id: "v094-E3Pmtk", statistics: { viewCount: "500" }, contentDetails: { duration: "PT" } },
+      { id: "bad", statistics: { viewCount: "5" }, contentDetails: { duration: "PT10S" } },
+    ],
+  };
+  assert.deepEqual(parseVideoDetails(j), {
+    viewCounts: { R_B4tmy2DVA: 16000000, "v094-E3Pmtk": 500 },
+    durations: { R_B4tmy2DVA: 225, CyOAmEihVHs: 3723 },
+  });
+});
+
+test("applyVideoDetails: sets viewCount/viewCountAt and durationSec without mutating inputs", () => {
+  const videos = {
+    a: { videoId: "a", title: "x" },
+    b: { videoId: "b", title: "y" },
+    c: { videoId: "c", title: "z" },
+  };
+  const details = {
+    viewCounts: { a: 42, zz: 99 },
+    durations: { a: 225, b: 180, zz: 10 },
+  };
+  const out = applyVideoDetails(videos, details, NOW);
+  assert.deepEqual(out.a, { videoId: "a", title: "x", viewCount: 42, viewCountAt: NOW, durationSec: 225 });
+  assert.deepEqual(out.b, { videoId: "b", title: "y", durationSec: 180 });
+  assert.equal(out.c, videos.c);
+  assert.ok(!("zz" in out));
+  assert.ok(!("viewCount" in videos.a) && !("durationSec" in videos.a), "input videos.a not mutated");
+  assert.ok(!("durationSec" in videos.b), "input videos.b not mutated");
 });

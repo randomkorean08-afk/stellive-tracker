@@ -43,6 +43,7 @@ function trimEntry(id, v) {
   if (v?.isShort !== undefined) entry.isShort = v.isShort;
   if (v?.playlistId !== undefined) entry.playlistId = v.playlistId;
   if (typeof v?.viewCount === "number") entry.viewCount = v.viewCount;
+  if (typeof v?.durationSec === "number") entry.durationSec = v.durationSec;
   const auto = trimAuto(v?.auto);
   if (auto !== undefined) entry.auto = auto;
   if (v?.manual !== undefined) entry.manual = v.manual;
