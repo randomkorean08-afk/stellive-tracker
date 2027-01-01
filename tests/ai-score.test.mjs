@@ -135,6 +135,19 @@ test("buildScoringRequest: YouTube fileData, generationConfig, schema, long-vide
     durationSec: null,
   });
   assert.deepEqual(liveReq.contents[0].parts[0].videoMetadata, { startOffset: "0s", endOffset: "600s" });
+  assert.match(liveReq.contents[0].parts[1].text, /first 600s window/);
+
+  // Long video with windowOffsetSec: 1200 gets 1200s-1800s window and matching note
+  const retryReq = buildScoringRequest({
+    videoId: "LiveVid1234",
+    title: "3D 라이브",
+    members: [{ key: "akane-lize", displayName: "아카네 리제" }],
+    category: "live_special",
+    durationSec: null,
+    windowOffsetSec: 1200,
+  });
+  assert.deepEqual(retryReq.contents[0].parts[0].videoMetadata, { startOffset: "1200s", endOffset: "1800s" });
+  assert.match(retryReq.contents[0].parts[1].text, /1200s-1800s/);
 });
 
 test("parseScoringResponse: validates, clamps, rounds to 1 decimal, handles notSinging and rejects bad data", () => {
@@ -718,4 +731,38 @@ test("pickScoreTargets: member-first greedy round-robin balancing, duet incremen
     ["duetBCaaaaa", "bOld1aaaaaa", "aNew1aaaaaa"],
   );
   assert.deepEqual(pickScoreTargets(vDoc, {}, lockDoc, aiDoc, { limit: 0 }), []);
+});
+
+test("pickScoreTargets & serializeAiScoresDoc: live_special not_singing re-queues once until retriedWindow is true", () => {
+  const mk = (id, cat, members, publishedAt, durationSec = null) => ({
+    videoId: id,
+    title: id,
+    publishedAt,
+    firstSeenAt: "2026-12-01T00:00:00Z",
+    status: "active",
+    durationSec,
+    auto: { category: cat, members, reviewRequired: false, reviewReasons: [] },
+  });
+  const vDoc = {
+    videos: {
+      liveRetryaa: mk("liveRetryaa", "live_special", ["akane-lize"], "2026-12-03"),
+      liveDoneaaa: mk("liveDoneaaa", "live_special", ["akane-lize"], "2026-12-02"),
+      soloSkipaaa: mk("soloSkipaaa", "solo_cover", ["akane-lize"], "2026-12-01", 240),
+    },
+  };
+  const aiDoc = {
+    scoreSince: "2026-11-28T00:00:00Z",
+    videos: {
+      liveRetryaa: { scoredAt: "2026-12-03T01:00:00Z", promptVersion: PROMPT_VERSION, skipped: "not_singing" },
+      liveDoneaaa: { scoredAt: "2026-12-02T01:00:00Z", promptVersion: PROMPT_VERSION, skipped: "not_singing", retriedWindow: true },
+      soloSkipaaa: { scoredAt: "2026-12-01T01:00:00Z", promptVersion: PROMPT_VERSION, skipped: "not_singing" },
+    },
+  };
+  const targets = pickScoreTargets(vDoc, {}, channels, aiDoc);
+  assert.deepEqual(targets.map((t) => t.videoId), ["liveRetryaa"]);
+
+  const serialized = JSON.parse(serializeAiScoresDoc({ model: "gemini-flash-latest", videos: aiDoc.videos }));
+  assert.equal(serialized.videos.liveRetryaa.retriedWindow, undefined);
+  assert.equal(serialized.videos.liveDoneaaa.retriedWindow, true);
+  assert.equal(serialized.videos.soloSkipaaa.retriedWindow, undefined);
 });

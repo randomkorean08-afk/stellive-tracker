@@ -15,9 +15,11 @@ import { redactKey } from "../lib/collector.mjs";
 import {
   PROMPT_VERSION,
   DEFAULT_DAILY_SECONDS,
+  LONG_VIDEO_RETRY_OFFSET_SEC,
   buildScoringRequest,
   canSpendBudget,
   estimateVideoRequestSeconds,
+  isLongScoringVideo,
   parseScoringResponse,
   pickScoreTargets,
   pruneUsage,
@@ -363,6 +365,125 @@ export async function scoreSongs({
   let consecutive503 = 0;
   let stoppedReason = null;
 
+  const sendWithFallback = async (body, videoId, backoffOpts) => {
+    let usedModel = model;
+    let usedFallback = false;
+    let res = await postWithBackoff(url, body, backoffOpts);
+
+    if (res.kind === "transient" && res.status === 503 && fallbackModel && fallbackModel !== model) {
+      if (maxRunMs > 0 && clockMs() - startedAtMs >= maxRunMs) {
+        return { res: { kind: "time_budget" }, usedModel, usedFallback };
+      }
+      warn(`[warn] primary model ${model} returned 503 on ${videoId}; trying fallback ${fallbackModel} once.`);
+      usedModel = fallbackModel;
+      usedFallback = true;
+      res = await postWithBackoff(endpointUrl(fallbackModel), body, {
+        ...backoffOpts,
+        maxRetries: 0,
+        maxRateLimitWaits: 0,
+      });
+    }
+    return { res, usedModel, usedFallback };
+  };
+
+  const saveScoredEntry = (t, scores, usedModel) => {
+    const prevVideo = prevVideos[t.videoId];
+    const mergedMembers = { ...scores };
+    for (const [mKey, mEntry] of Object.entries(prevVideo?.members ?? {})) {
+      const ver = mEntry?.promptVersion ?? prevVideo?.promptVersion;
+      if (ver === "import-v1") {
+        mergedMembers[mKey] = mEntry;
+      }
+    }
+    nextVideos[t.videoId] = {
+      scoredAt: now,
+      model: usedModel,
+      promptVersion: PROMPT_VERSION,
+      members: mergedMembers,
+    };
+    videosChanged = true;
+    scored++;
+    log(`scored ${t.videoId} (${t.members.map((m) => m.key).join(",")})`);
+  };
+
+  const handleNonOkResult = (res, videoId, { usedFallback, retryPermanent = false }) => {
+    if (res.kind === "time_budget") {
+      log("time budget reached");
+      stoppedReason = "time_budget";
+      return true;
+    }
+    if (res.kind === "quota_exhausted") {
+      warn(`[warn] quota exhausted (429 RESOURCE_EXHAUSTED${res.quotaInfo ? `; ${res.quotaInfo}` : ""}) on ${videoId}; stopping cleanly.`);
+      stoppedReason = "quota_exhausted";
+      return true;
+    }
+    if (res.kind === "rate_limited") {
+      if (usedFallback) {
+        errors++;
+        warn(`[warn] fallback model ${fallbackModel} rate limited (429${res.quotaInfo ? `; ${res.quotaInfo}` : ""}) on ${videoId} after primary 503; counting as transient.`);
+        consecutive503++;
+        if (consecutive503 >= MAX_CONSECUTIVE_503) {
+          warn(`[warn] ${consecutive503} consecutive 503 errors; stopping cleanly.`);
+          stoppedReason = "model_unavailable";
+          return true;
+        }
+        return false;
+      }
+      warn(`[warn] rate limited (429${res.quotaInfo ? `; ${res.quotaInfo}` : ""}) cap reached on ${videoId}; stopping cleanly.`);
+      stoppedReason = "rate_limited";
+      return true;
+    }
+    if (res.kind === "auth_error" || res.kind === "config_error") {
+      if (usedFallback && res.kind === "config_error") {
+        warn(`[warn] fallback model config error (${fallbackModel}, ${res.status}) on ${videoId}: ${res.detail}`);
+      } else {
+        warn(`[warn] Gemini API ${res.kind} (${res.status}) on ${videoId}: ${res.detail}`);
+      }
+      stoppedReason = res.kind;
+      return true;
+    }
+    if (res.kind === "transient") {
+      errors++;
+      warn(`[warn] transient error on ${videoId} (${res.status ?? "network"}): ${res.detail}`);
+      if (res.status === 503) {
+        consecutive503++;
+        if (consecutive503 >= MAX_CONSECUTIVE_503) {
+          warn(`[warn] ${consecutive503} consecutive 503 errors; stopping cleanly.`);
+          stoppedReason = "model_unavailable";
+          return true;
+        }
+      } else {
+        consecutive503 = 0;
+      }
+      return false;
+    }
+    if (res.kind === "permanent") {
+      consecutive503 = 0;
+      if (retryPermanent) {
+        nextVideos[videoId] = { scoredAt: now, promptVersion: PROMPT_VERSION, skipped: "not_singing", retriedWindow: true };
+        videosChanged = true;
+        skipped++;
+        log(`skipped ${videoId}: not_singing (window2 ${res.reason}, HTTP ${res.status})`);
+      } else {
+        nextVideos[videoId] = { scoredAt: now, promptVersion: PROMPT_VERSION, skipped: res.reason };
+        videosChanged = true;
+        skipped++;
+        log(`skipped ${videoId}: ${res.reason} (HTTP ${res.status})`);
+      }
+      return false;
+    }
+    if (res.kind === "unparseable") {
+      consecutive503 = 0;
+      const outcome = recordUnparseableFailure(nextVideos, videoId, now);
+      videosChanged = true;
+      if (outcome.permanent) skipped++;
+      else errors++;
+      warn(`[warn] unparseable JSON response on ${videoId} (fail ${outcome.failCount}/${MAX_UNPARSEABLE_FAILS}): ${res.detail}`);
+      return false;
+    }
+    return false;
+  };
+
   for (let i = 0; i < targets.length; i++) {
     try {
       if (maxRunMs > 0 && clockMs() - startedAtMs >= maxRunMs) {
@@ -395,86 +516,11 @@ export async function scoreSongs({
           warn(`[warn] rate limited (429${quotaInfo ? `; ${quotaInfo}` : ""}) on ${t.videoId}; waiting ${Math.round(waitMs / 1000)}s before retry (${attempt}/${maxAttempts}).`);
         },
       };
-      let usedModel = model;
-      let usedFallback = false;
-      let res = await postWithBackoff(url, body, backoffOpts);
+      const { res, usedModel, usedFallback } = await sendWithFallback(body, t.videoId, backoffOpts);
 
-      if (res.kind === "transient" && res.status === 503 && fallbackModel && fallbackModel !== model) {
-        if (maxRunMs > 0 && clockMs() - startedAtMs >= maxRunMs) {
-          log("time budget reached");
-          stoppedReason = "time_budget";
-          break;
-        }
-        warn(`[warn] primary model ${model} returned 503 on ${t.videoId}; trying fallback ${fallbackModel} once.`);
-        usedModel = fallbackModel;
-        usedFallback = true;
-        res = await postWithBackoff(endpointUrl(fallbackModel), body, {
-          ...backoffOpts,
-          maxRetries: 0,
-          maxRateLimitWaits: 0,
-        });
-      }
-
-      if (res.kind === "time_budget") {
-        log("time budget reached");
-        stoppedReason = "time_budget";
-        break;
-      }
-      if (res.kind === "quota_exhausted") {
-        warn(`[warn] quota exhausted (429 RESOURCE_EXHAUSTED${res.quotaInfo ? `; ${res.quotaInfo}` : ""}) on ${t.videoId}; stopping cleanly.`);
-        stoppedReason = "quota_exhausted";
-        break;
-      }
-      if (res.kind === "rate_limited") {
-        if (usedFallback) {
-          errors++;
-          warn(`[warn] fallback model ${fallbackModel} rate limited (429${res.quotaInfo ? `; ${res.quotaInfo}` : ""}) on ${t.videoId} after primary 503; counting as transient.`);
-          consecutive503++;
-          if (consecutive503 >= MAX_CONSECUTIVE_503) {
-            warn(`[warn] ${consecutive503} consecutive 503 errors; stopping cleanly.`);
-            stoppedReason = "model_unavailable";
-            break;
-          }
-        } else {
-          warn(`[warn] rate limited (429${res.quotaInfo ? `; ${res.quotaInfo}` : ""}) cap reached on ${t.videoId}; stopping cleanly.`);
-          stoppedReason = "rate_limited";
-          break;
-        }
-      } else if (res.kind === "auth_error" || res.kind === "config_error") {
-        if (usedFallback && res.kind === "config_error") {
-          warn(`[warn] fallback model config error (${fallbackModel}, ${res.status}) on ${t.videoId}: ${res.detail}`);
-        } else {
-          warn(`[warn] Gemini API ${res.kind} (${res.status}) on ${t.videoId}: ${res.detail}`);
-        }
-        stoppedReason = res.kind;
-        break;
-      } else if (res.kind === "transient") {
-        errors++;
-        warn(`[warn] transient error on ${t.videoId} (${res.status ?? "network"}): ${res.detail}`);
-        if (res.status === 503) {
-          consecutive503++;
-          if (consecutive503 >= MAX_CONSECUTIVE_503) {
-            warn(`[warn] ${consecutive503} consecutive 503 errors; stopping cleanly.`);
-            stoppedReason = "model_unavailable";
-            break;
-          }
-        } else {
-          consecutive503 = 0;
-        }
-      } else if (res.kind === "permanent") {
-        consecutive503 = 0;
-        nextVideos[t.videoId] = { scoredAt: now, promptVersion: PROMPT_VERSION, skipped: res.reason };
-        videosChanged = true;
-        skipped++;
-        log(`skipped ${t.videoId}: ${res.reason} (HTTP ${res.status})`);
-      } else if (res.kind === "unparseable") {
-        consecutive503 = 0;
-        const outcome = recordUnparseableFailure(nextVideos, t.videoId, now);
-        videosChanged = true;
-        if (outcome.permanent) skipped++;
-        else errors++;
-        warn(`[warn] unparseable JSON response on ${t.videoId} (fail ${outcome.failCount}/${MAX_UNPARSEABLE_FAILS}): ${res.detail}`);
-      } else if (res.kind === "ok") {
+      if (res.kind !== "ok") {
+        if (handleNonOkResult(res, t.videoId, { usedFallback })) break;
+      } else {
         consecutive503 = 0;
         nextUsage = recordUsage(nextUsage, todayKey, reqSeconds);
         usageChanged = true;
@@ -485,29 +531,49 @@ export async function scoreSongs({
           if (outcome.permanent) skipped++;
           else errors++;
           warn(`[warn] invalid scoring payload on ${t.videoId} (fail ${outcome.failCount}/${MAX_UNPARSEABLE_FAILS}): ${parsed.error}`);
-        } else if (parsed.notSinging) {
+        } else if (!parsed.notSinging) {
+          saveScoredEntry(t, parsed.scores, usedModel);
+        } else if (!isLongScoringVideo(t)) {
           nextVideos[t.videoId] = { scoredAt: now, promptVersion: PROMPT_VERSION, skipped: "not_singing" };
           videosChanged = true;
           skipped++;
           log(`skipped ${t.videoId}: not_singing`);
         } else {
-          const prevVideo = prevVideos[t.videoId];
-          const mergedMembers = { ...parsed.scores };
-          for (const [mKey, mEntry] of Object.entries(prevVideo?.members ?? {})) {
-            const ver = mEntry?.promptVersion ?? prevVideo?.promptVersion;
-            if (ver === "import-v1") {
-              mergedMembers[mKey] = mEntry;
+          if (maxRunMs > 0 && clockMs() - startedAtMs >= maxRunMs) {
+            log("time budget reached");
+            stoppedReason = "time_budget";
+            break;
+          }
+          if (!canSpendBudget(nextUsage, todayKey, reqSeconds, dailySeconds)) {
+            log("daily budget reached");
+            stoppedReason = "daily_budget";
+            break;
+          }
+          log(`retrying ${t.videoId} at ${LONG_VIDEO_RETRY_OFFSET_SEC}s window (window1 was not_singing)`);
+          const retryBody = buildScoringRequest({ ...t, calibration, windowOffsetSec: LONG_VIDEO_RETRY_OFFSET_SEC });
+          const retryRes = await sendWithFallback(retryBody, t.videoId, backoffOpts);
+          if (retryRes.res.kind !== "ok") {
+            if (handleNonOkResult(retryRes.res, t.videoId, { usedFallback: retryRes.usedFallback, retryPermanent: true })) break;
+          } else {
+            consecutive503 = 0;
+            nextUsage = recordUsage(nextUsage, todayKey, reqSeconds);
+            usageChanged = true;
+            const parsed2 = parseScoringResponse(retryRes.res.json, t.members);
+            if (!parsed2.ok) {
+              const outcome = recordUnparseableFailure(nextVideos, t.videoId, now);
+              videosChanged = true;
+              if (outcome.permanent) skipped++;
+              else errors++;
+              warn(`[warn] invalid scoring payload on ${t.videoId} (fail ${outcome.failCount}/${MAX_UNPARSEABLE_FAILS}): ${parsed2.error}`);
+            } else if (parsed2.notSinging) {
+              nextVideos[t.videoId] = { scoredAt: now, promptVersion: PROMPT_VERSION, skipped: "not_singing", retriedWindow: true };
+              videosChanged = true;
+              skipped++;
+              log(`skipped ${t.videoId}: not_singing (retried ${LONG_VIDEO_RETRY_OFFSET_SEC}s window)`);
+            } else {
+              saveScoredEntry(t, parsed2.scores, retryRes.usedModel);
             }
           }
-          nextVideos[t.videoId] = {
-            scoredAt: now,
-            model: usedModel,
-            promptVersion: PROMPT_VERSION,
-            members: mergedMembers,
-          };
-          videosChanged = true;
-          scored++;
-          log(`scored ${t.videoId} (${t.members.map((m) => m.key).join(",")})`);
         }
       }
 
