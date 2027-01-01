@@ -22,18 +22,23 @@ export function getSelectedMember() { return current; }
 
 function buildAiByMember(videoRows, aiScores) {
   if (!aiScores?.videos) return null;
+  const activePromptVersion = aiScores.promptVersion ?? null;
   const map = new Map();
   for (const r of videoRows) {
-    if (!r.listed || r.status === "deleted" || r.status === "private" || !r.members?.length || r.groupSong) continue;
+    if (!r.counted || r.status === "deleted" || r.status === "private" || !r.members?.length || r.groupSong) continue;
     const ai = aiScores.videos[r.videoId];
     if (!ai || ai.skipped || !ai.members) continue;
     for (const m of r.members) {
-      const items = ai.members[m]?.items;
-      if (hasAllRubricItems(items)) {
-        let arr = map.get(m);
-        if (!arr) { arr = []; map.set(m, arr); }
-        arr.push(items);
+      const memEntry = ai.members[m];
+      const items = memEntry?.items;
+      if (!hasAllRubricItems(items)) continue;
+      if (activePromptVersion !== null) {
+        const ver = memEntry.promptVersion ?? ai.promptVersion;
+        if (ver !== activePromptVersion && ver !== "import-v1") continue;
       }
+      let arr = map.get(m);
+      if (!arr) { arr = []; map.set(m, arr); }
+      arr.push(items);
     }
   }
   return map;

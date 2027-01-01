@@ -26,17 +26,32 @@ class FakeEl extends FakeNode {
     this.listeners = {};
     this.namespaceURI = ns;
     const cls = new Set();
+    const syncClass = () => { this.attrs.class = [...cls].join(" "); };
+    this._cls = cls;
     this.classList = {
-      add: (c) => cls.add(c),
-      remove: (c) => cls.delete(c),
-      toggle: (c, on) => ((on ?? !cls.has(c)) ? cls.add(c) : cls.delete(c)),
+      add: (c) => { cls.add(c); syncClass(); },
+      remove: (c) => { cls.delete(c); syncClass(); },
+      toggle: (c, on) => {
+        const shouldAdd = on ?? !cls.has(c);
+        if (shouldAdd) cls.add(c);
+        else cls.delete(c);
+        syncClass();
+        return shouldAdd;
+      },
       contains: (c) => cls.has(c),
     };
   }
   append(...xs) { for (const x of xs) this.children.push(x instanceof FakeNode ? x : new FakeText(x)); }
   get firstChild() { return this.children[0] ?? null; }
   removeChild(c) { this.children.splice(this.children.indexOf(c), 1); }
-  setAttribute(k, v) { this.attrs[k] = v; if (k.startsWith("data-")) this.dataset[k.slice(5)] = v; }
+  setAttribute(k, v) {
+    this.attrs[k] = v;
+    if (k === "class") {
+      this._cls.clear();
+      for (const c of String(v ?? "").split(/\s+/).filter(Boolean)) this._cls.add(c);
+    }
+    if (k.startsWith("data-")) this.dataset[k.slice(5)] = v;
+  }
   addEventListener(type, fn) { (this.listeners[type] ??= []).push(fn); }
   click() { for (const fn of this.listeners.click ?? []) fn({ currentTarget: this, target: this, stopPropagation() {} }); }
   scrollIntoView() {}
@@ -142,7 +157,7 @@ test("renderScorecard renders Prior/AI/Blended text, keeps .member-card-btn firs
   const statNums = all(root, (e) => hasClass(e, "stat-num")).map((e) => e.textContent);
   assert.equal(statNums[0], "9,999");
 
-  assert.match(root.textContent, /AI 평가 \d+곡 반영 · 기준 \d+\.\d · AI \d+\.\d → 통합 \d+\.\d/);
+  assert.match(root.textContent, /AI 평가 \d+곡 반영 · 기준 AI \d+\.\d · 곡별 AI \d+\.\d → 통합 \d+\.\d/);
 
   const cards = all(root, (e) => hasClass(e, "member-card"));
   assert.equal(cards.length, 15);
@@ -222,14 +237,14 @@ test("renderGallery: empty search clears preview, Korean rationale drawer hides 
     assert.equal(favCards.length, 1);
     assert.equal(favCards[0].dataset.id, targetRow.videoId);
 
-    // Turn off favOnly, test Random Song picks a row in displayed list
+    // Turn off favOnly, test Random Song picks a row from all filtered official rows
     favOnlyInput.listeners.change[0]({ target: { checked: false } });
-    const displayedIds = new Set(all(root, (e) => hasClass(e, "gcard")).map((c) => c.dataset.id));
+    const officialIds = new Set(d0.videoRows.filter((r) => r.listed && r.category !== "stream_song").map((r) => r.videoId));
     const randomBtn = all(root, (e) => hasClass(e, "random-btn"))[0];
     assert.ok(randomBtn && !randomBtn.disabled);
     randomBtn.listeners.click[0]({ currentTarget: randomBtn, target: randomBtn });
     const selectedAfterRandom = all(root, (e) => hasClass(e, "gcard") && e.classList.contains("on"))[0];
-    assert.ok(selectedAfterRandom && displayedIds.has(selectedAfterRandom.dataset.id));
+    assert.ok(selectedAfterRandom && officialIds.has(selectedAfterRandom.dataset.id));
 
     // Empty search clears preview (no stale title)
     const searchInput = all(root, (e) => e instanceof FakeEl && e.tag === "input" && e.attrs["aria-label"] === "곡 검색")[0];

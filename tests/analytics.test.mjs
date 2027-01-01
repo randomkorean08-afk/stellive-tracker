@@ -98,6 +98,31 @@ test("computeMemberTimeline: half-year grouping, exclusions, calibration, <2 per
   assert.ok(lizeTl.totalSongs >= lizeTl.periods.length);
 });
 
+test("computeMemberTimeline filters by active promptVersion while keeping import-v1 entries", () => {
+  const videoRows = [
+    { videoId: "p1", counted: true, groupSong: false, status: "active", members: ["m1"], publishedAt: "2024-03-01T00:00:00Z" },
+    { videoId: "p2", counted: true, groupSong: false, status: "active", members: ["m1"], publishedAt: "2024-09-01T00:00:00Z" },
+    { videoId: "pOld", counted: true, groupSong: false, status: "active", members: ["m1"], publishedAt: "2025-03-01T00:00:00Z" },
+    { videoId: "pImp", counted: true, groupSong: false, status: "active", members: ["m1"], publishedAt: "2025-09-01T00:00:00Z" },
+  ];
+  const aiScores = {
+    promptVersion: 3,
+    videos: {
+      p1: { promptVersion: 3, scoredAt: "2026-01-01T00:00:00Z", members: { m1: { items: mkItems(8.0) } } },
+      p2: { promptVersion: 2, scoredAt: "2026-01-01T00:00:00Z", members: { m1: { promptVersion: 3, items: mkItems(8.5) } } },
+      pOld: { promptVersion: 2, scoredAt: "2026-01-01T00:00:00Z", members: { m1: { items: mkItems(5.0) } } },
+      pImp: { promptVersion: "import-v1", scoredAt: "2026-01-01T00:00:00Z", members: { m1: { items: mkItems(9.0) } } },
+    },
+  };
+  const tl = computeMemberTimeline("m1", { videoRows, aiScores, ratings: null, aiCalibration: null });
+  assert.ok(tl);
+  assert.deepEqual(
+    tl.periods.map((p) => p.period),
+    ["2024-H1", "2024-H2", "2025-H2"],
+  );
+  assert.equal(tl.totalSongs, 3);
+});
+
 test("computeMostCoveredSongs: anchored clustering, clean title, official sampleVideoId preference, and real data", () => {
   const rows = [
     { videoId: "s1", title: "만찬가 / 멤버A 노래클립", category: "stream_song", members: ["mA"], listed: true, groupSong: false, publishedAt: "2025-02-01" },
